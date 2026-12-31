@@ -10,8 +10,8 @@
 <link rel="alternate" hreflang="ar" href="https://owlvvl.github.io/try/">
 <link rel="alternate" hreflang="en" href="https://owlvvl.github.io/en/try/">
 <link rel="alternate" hreflang="x-default" href="https://owlvvl.github.io/try/">
-<link rel="alternate" hreflang="ar" href="https://owlvvl.github.io/en/try/">
-<link rel="alternate" hreflang="x-default" href="https://owlvvl.github.io/en/try/">
+<link rel="alternate" hreflang="ar" href="https://owlvvl.github.io/try/">
+<link rel="alternate" hreflang="x-default" href="https://owlvvl.github.io/try/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Try It Live: See Your Brand Menu or Store Before You Order | OWLVVL">
 <meta property="og:description" content="Type your brand name, pick your colour, and see a live menu or store preview in your identity instantly.">
@@ -77,32 +77,87 @@ input::placeholder{color:#8d87a3}
 .note{color:var(--muted);font-size:.88rem;margin-top:14px}
 .want{width:100%;margin-top:22px;padding:16px;font-size:1.08rem}
 .phonewrap{position:sticky;top:96px}
-.phone{width:100%;max-width:380px;margin:0 auto;background:#0b0b10;border:1px solid rgba(255,255,255,.16);border-radius:44px;padding:12px;box-shadow:0 34px 80px rgba(0,0,0,.55)}
-.screen{background:#fffaf2;color:#221a12;border-radius:34px;overflow:hidden;min-height:600px;display:flex;flex-direction:column;--brand:#e8590c;--onbrand:#fff}
-.p-head{background:var(--brand);color:var(--onbrand);padding:26px 20px 20px;text-align:center;transition:background .3s}
-.p-ava{width:64px;height:64px;margin:0 auto 10px;border-radius:20px;background:rgba(255,255,255,.22);display:flex;align-items:center;justify-content:center;font-size:1.7rem;font-weight:900;border:2px solid rgba(255,255,255,.5)}
-.p-name{font-size:1.45rem;font-weight:900;line-height:1.4;word-break:break-word}
-.p-tag{font-size:.88rem;opacity:.92}
-.p-open{display:inline-block;margin-top:10px;background:rgba(0,0,0,.18);padding:3px 14px;border-radius:999px;font-size:.8rem;font-weight:800}
-.p-cats{display:flex;gap:8px;padding:16px 16px 4px;overflow-x:auto;scrollbar-width:none}
+.phone{width:100%;max-width:392px;margin:0 auto;background:#0b0b10;border:1px solid rgba(255,255,255,.18);border-radius:46px;padding:11px;box-shadow:0 34px 80px rgba(0,0,0,.55),inset 0 0 0 2px rgba(255,255,255,.04)}
+.screen{position:relative;background:#fffaf3;color:#221a12;border-radius:36px;overflow:hidden;height:700px;--brand:#e8590c;--onbrand:#fff;font-size:15px}
+.p-scroll{height:100%;overflow-y:auto;overflow-x:hidden;scrollbar-width:none;padding-bottom:96px}
+.p-scroll::-webkit-scrollbar{display:none}
+.p-hero{position:relative;height:212px;flex:none}
+.p-hero img{width:100%;height:100%;object-fit:cover;display:block}
+.p-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,color-mix(in srgb,var(--brand) 26%,transparent),transparent 42%,rgba(10,6,2,.78) 92%)}
+.p-hero-in{position:absolute;inset-inline:0;bottom:0;z-index:2;padding:16px 18px 14px;color:#fff;display:flex;align-items:flex-end;gap:12px}
+.p-ava{width:56px;height:56px;flex:none;border-radius:18px;background:var(--brand);color:var(--onbrand);display:flex;align-items:center;justify-content:center;font-size:1.55rem;font-weight:900;border:2px solid rgba(255,255,255,.65);box-shadow:0 8px 22px rgba(0,0,0,.35);transition:background .3s}
+.p-name{font-size:1.42rem;font-weight:900;line-height:1.3;word-break:break-word;text-shadow:0 2px 12px rgba(0,0,0,.45)}
+.p-tag{font-size:.86rem;opacity:.94;line-height:1.55}
+.p-cartbtn{position:absolute;top:14px;inset-inline-end:14px;z-index:3;width:44px;height:44px;border-radius:50%;border:0;background:rgba(12,8,4,.55);backdrop-filter:blur(8px);color:#fff;font-size:1.15rem;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.p-cartbtn b{position:absolute;top:-4px;inset-inline-end:-4px;min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:var(--brand);color:var(--onbrand);font-size:.72rem;display:none;align-items:center;justify-content:center}
+.p-cartbtn.has b{display:flex}
+.p-meta{display:flex;gap:8px;padding:14px 16px 2px;flex-wrap:wrap}
+.p-chip{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1px solid #f0e2cc;border-radius:999px;padding:5px 12px;font-size:.79rem;font-weight:800;color:#6b5636}
+.p-chip .dot{width:8px;height:8px;border-radius:50%;background:#2b8a3e;box-shadow:0 0 0 3px rgba(43,138,62,.18)}
+.p-chip.acc{color:var(--brand);border-color:color-mix(in srgb,var(--brand) 40%,#fff)}
+.p-search{margin:12px 16px 2px;position:relative}
+.p-search input{width:100%;border:1.5px solid #eee0c8;background:#fff;border-radius:16px;padding:12px 42px 12px 16px;font-family:inherit;font-size:.95rem;color:#221a12;outline:none;transition:.2s}
+[dir=ltr] .p-search input{padding:12px 16px 12px 42px}
+.p-search input:focus{border-color:var(--brand);box-shadow:0 0 0 3px color-mix(in srgb,var(--brand) 18%,transparent)}
+.p-search span{position:absolute;top:50%;transform:translateY(-50%);inset-inline-start:15px;color:#b39a72;font-size:1rem;pointer-events:none}
+.p-cats{position:sticky;top:0;z-index:5;display:flex;gap:8px;padding:14px 16px 10px;overflow-x:auto;scrollbar-width:none;background:linear-gradient(180deg,#fffaf3 78%,rgba(255,250,243,0))}
 .p-cats::-webkit-scrollbar{display:none}
-.p-cat{flex:none;padding:7px 16px;border-radius:999px;border:1.5px solid #e8ddcb;background:#fff;font-weight:800;font-size:.88rem;cursor:pointer;font-family:inherit;color:#5c4a33;transition:.2s}
-.p-cat.on{background:var(--brand);border-color:var(--brand);color:var(--onbrand)}
-.p-sec{padding:14px 16px 2px;font-weight:900;font-size:1.05rem}
-.p-items{padding:8px 16px 14px;display:flex;flex-direction:column;gap:10px}
-.p-item{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid #f0e4d0;border-radius:18px;padding:10px}
-.p-thumb{width:58px;height:58px;flex:none;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.35rem;font-weight:900;color:#fff}
-.p-info{flex:1;min-width:0}
-.p-iname{font-weight:900;line-height:1.45}
+.p-cat{flex:none;padding:8px 17px;border-radius:999px;border:1.5px solid #e8ddcb;background:#fff;font-weight:800;font-size:.88rem;cursor:pointer;font-family:inherit;color:#5c4a33;transition:.2s}
+.p-cat.on{background:var(--brand);border-color:var(--brand);color:var(--onbrand);box-shadow:0 8px 18px color-mix(in srgb,var(--brand) 38%,transparent)}
+.p-sec{padding:6px 18px 2px;font-weight:900;font-size:1.12rem;display:flex;align-items:center;gap:9px}
+.p-sec::after{content:"";flex:1;height:1px;background:#efe1c9}
+.p-items{padding:10px 16px 16px;display:flex;flex-direction:column;gap:12px}
+.p-item{display:flex;gap:13px;background:#fff;border:1px solid #f3e7d2;border-radius:22px;padding:11px;box-shadow:0 6px 18px rgba(90,58,20,.06);animation:pin .45s cubic-bezier(.2,.9,.3,1.2) both}
+@keyframes pin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.p-thumb{position:relative;width:96px;height:96px;flex:none;border-radius:17px;overflow:hidden}
+.p-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.p-badge{position:absolute;top:7px;inset-inline-start:7px;background:var(--brand);color:var(--onbrand);font-size:.66rem;font-weight:900;padding:2px 9px;border-radius:999px;transition:background .3s}
+.p-info{flex:1;min-width:0;display:flex;flex-direction:column}
+.p-iname{font-weight:900;line-height:1.4;font-size:1rem}
 .p-idesc{font-size:.8rem;color:#8a755a;line-height:1.6}
-.p-price{font-weight:900;color:var(--brand);white-space:nowrap}
-.p-add{flex:none;width:38px;height:38px;border-radius:50%;border:0;background:var(--brand);color:var(--onbrand);font-size:1.25rem;font-weight:900;cursor:pointer;line-height:1;transition:.15s}
-.p-add:active{transform:scale(.88)}
-.p-bar{margin-top:auto;padding:12px 16px 18px}
-.p-order{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--brand);color:var(--onbrand);border-radius:18px;padding:15px 18px;font-weight:900;transition:background .3s}
-.p-order small{display:block;font-weight:700;font-size:.78rem;opacity:.9}
-.p-total{font-size:1.15rem;white-space:nowrap}
+.p-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:6px}
+.p-price{font-weight:900;color:var(--brand);white-space:nowrap;font-size:1.02rem;transition:color .3s}
+.p-price s{color:#c2ab86;font-size:.8rem;font-weight:700;margin-inline-start:5px}
+.p-add{flex:none;min-width:44px;height:38px;padding:0 16px;border-radius:999px;border:0;background:var(--brand);color:var(--onbrand);font-family:inherit;font-size:.9rem;font-weight:900;cursor:pointer;transition:.2s;box-shadow:0 8px 18px color-mix(in srgb,var(--brand) 35%,transparent)}
+.p-add:active{transform:scale(.92)}
+.p-step{display:inline-flex;align-items:center;gap:2px;background:color-mix(in srgb,var(--brand) 12%,#fff);border-radius:999px;padding:3px}
+.p-step button{width:32px;height:32px;border-radius:50%;border:0;background:var(--brand);color:var(--onbrand);font-size:1.05rem;font-weight:900;cursor:pointer;line-height:1;transition:.15s}
+.p-step button:active{transform:scale(.88)}
+.p-step b{min-width:26px;text-align:center;font-size:.95rem}
+.p-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:10px 16px 16px}
+.p-card{background:#fff;border:1px solid #f3e7d2;border-radius:22px;overflow:hidden;box-shadow:0 6px 18px rgba(90,58,20,.06);animation:pin .45s cubic-bezier(.2,.9,.3,1.2) both;display:flex;flex-direction:column}
+.p-card .p-thumb{width:100%;height:148px;border-radius:0}
+.p-card .p-info{padding:11px 13px 13px}
+.p-sizes{display:flex;gap:5px;flex-wrap:wrap;margin-top:8px}
+.p-size{padding:3px 10px;border-radius:9px;border:1.5px solid #eadfc9;background:#fffaf3;font-family:inherit;font-size:.76rem;font-weight:800;color:#6b5636;cursor:pointer;transition:.15s}
+.p-size.on{background:var(--brand);border-color:var(--brand);color:var(--onbrand)}
+.p-empty{text-align:center;color:#a68c64;padding:34px 20px;font-weight:700}
+.p-bar{position:absolute;inset-inline:14px;bottom:14px;z-index:8;transform:translateY(130%);transition:transform .45s cubic-bezier(.2,.9,.3,1.15)}
+.p-bar.show{transform:none}
+.p-order{width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--brand);color:var(--onbrand);border:0;border-radius:20px;padding:15px 19px;font-family:inherit;font-weight:900;font-size:1rem;cursor:pointer;box-shadow:0 16px 34px color-mix(in srgb,var(--brand) 45%,transparent);transition:background .3s}
+.p-order small{display:block;font-weight:700;font-size:.77rem;opacity:.92;text-align:start}
+.p-total{font-size:1.16rem;white-space:nowrap}
+.p-sheet{position:absolute;inset:0;z-index:10;background:rgba(16,10,4,.5);backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:.3s}
+.p-sheet.open{opacity:1;pointer-events:auto}
+.p-sheet-in{position:absolute;inset-inline:0;bottom:0;max-height:88%;overflow-y:auto;scrollbar-width:none;background:#fffdf8;border-radius:28px 28px 0 0;padding:14px 18px 20px;transform:translateY(105%);transition:transform .45s cubic-bezier(.2,.9,.3,1.05)}
+.p-sheet-in::-webkit-scrollbar{display:none}
+.p-sheet.open .p-sheet-in{transform:none}
+.p-grab{width:46px;height:5px;border-radius:99px;background:#e6d5b8;margin:0 auto 14px}
+.p-sheet h3{font-size:1.14rem;font-weight:900;margin-bottom:12px}
+.p-line{display:flex;gap:11px;align-items:center;padding:10px 0;border-bottom:1px dashed #efe1c9}
+.p-line img{width:52px;height:52px;border-radius:13px;object-fit:cover;flex:none}
+.p-line .p-info{gap:1px}
+.p-line .p-iname{font-size:.93rem}
+.p-ltotal{font-weight:900;white-space:nowrap}
+.p-sums{padding:14px 2px 4px;display:flex;flex-direction:column;gap:7px;font-size:.93rem;color:#6b5636}
+.p-sums div{display:flex;justify-content:space-between}
+.p-sums .grand{font-size:1.08rem;font-weight:900;color:#221a12;border-top:1px solid #efe1c9;padding-top:11px;margin-top:4px}
+.p-sums .free{color:#2b8a3e;font-weight:900}
+.p-checkout{width:100%;margin-top:14px;display:flex;align-items:center;justify-content:center;gap:9px;background:#1faa55;color:#fff;border-radius:18px;padding:16px;font-weight:900;font-size:1.02rem;box-shadow:0 14px 30px rgba(31,170,85,.35)}
+.p-sheet .p-hint2{text-align:center;color:#a68c64;font-size:.8rem;margin-top:10px}
 .p-hint{text-align:center;color:var(--muted);font-size:.88rem;margin-top:14px}
+@media(max-width:900px){.screen{height:660px}}
+@media(prefers-reduced-motion:reduce){.p-item,.p-card{animation:none}.p-bar,.p-sheet,.p-sheet-in{transition:none}}
 section{padding:30px 0 6px}
 h2.sec{font-size:clamp(1.35rem,3.4vw,1.9rem);font-weight:900;line-height:1.45;margin-bottom:14px}
 .steps{counter-reset:st;list-style:none;margin:10px 0 16px}
@@ -115,7 +170,7 @@ h2.sec{font-size:clamp(1.35rem,3.4vw,1.9rem);font-weight:900;line-height:1.45;ma
 footer{border-top:1px solid var(--line);margin-top:44px;padding:28px 0 40px;color:var(--muted);font-size:.9rem}
 .flinks{display:flex;gap:18px;flex-wrap:wrap;margin-top:10px}
 .flinks a:hover{color:var(--acc)}
-@media(max-width:900px){.stage{grid-template-columns:1fr}.phonewrap{position:static;order:-1}.screen{min-height:560px}}
+@media(max-width:900px){.stage{grid-template-columns:1fr}.phonewrap{position:static;order:-1}}
 @media(max-width:640px){.nav nav{display:none}.panel{padding:20px}}
 
 .burger{display:none;font-size:1.55rem;background:none;border:0;color:var(--ink);cursor:pointer;line-height:1;padding:6px}
@@ -128,11 +183,42 @@ header:has(nav.open){backdrop-filter:none;-webkit-backdrop-filter:none;backgroun
 @media(min-width:1100px){header .wrap{max-width:1180px}}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-3476M00YE2"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-3476M00YE2");document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a||typeof gtag!=="function")return;var h=a.getAttribute("href")||"";var p={link_url:h,link_text:(a.textContent||"").trim().slice(0,80),page_path:location.pathname};if(h.indexOf("wa.me/")>-1){gtag("event","whatsapp_click",p);gtag("event","generate_lead",p)}else if(a.classList.contains("btn")){gtag("event","cta_click",p)}else if(/^https?:/.test(h)&&h.indexOf(location.host)===-1){gtag("event","outbound_click",p)}})</script>
-</head>
+<script defer src="/assets/meta-pixel.js"></script><style id="owl-menu-v2">
+.burger{display:grid!important;place-items:center;width:44px;height:44px;flex:none;border:1px solid rgba(255,255,255,.16)!important;border-radius:50%;background:rgba(255,255,255,.04)!important;font-size:1.22rem;line-height:1;position:relative;z-index:82;cursor:pointer;transition:border-color .25s,color .25s,background .25s}
+.burger:hover{border-color:rgba(200,255,46,.65);color:var(--acc);background:rgba(200,255,46,.08)!important}
+header:has(nav.open){backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+@media(min-width:901px) and (max-width:1180px){.nav nav:not(.open),.links:not(.open){display:none!important}}
+@media(min-width:901px){
+header nav.open,header .links.open{position:fixed!important;top:80px;inset-inline-end:22px;width:min(440px,calc(100vw - 44px));display:grid!important;grid-template-columns:1fr 1fr;gap:6px;padding:16px;border:1px solid rgba(200,255,46,.3);border-radius:22px;background:rgba(10,9,16,.97);box-shadow:0 28px 70px rgba(0,0,0,.55);z-index:81;font-size:.98rem;font-weight:800;color:var(--ink);animation:owlMenuIn .28s cubic-bezier(.2,.9,.3,1.15) both}
+header nav.open a,header .links.open a{display:block!important;padding:11px 14px;border-radius:13px;background:rgba(255,255,255,.035);white-space:nowrap}
+header nav.open a:hover,header .links.open a:hover{background:rgba(200,255,46,.13);color:var(--acc)}
+header .links.open .d-only{display:none!important}
+header .links.open a::after{display:none}
+}
+header:has(nav.open) .burger{margin-inline-start:auto}
+@keyframes owlMenuIn{from{opacity:0;transform:translateY(-10px) scale(.98)}to{opacity:1;transform:none}}
+@media(max-width:900px){
+header nav.open,header .links.open{gap:.5rem!important;padding:92px 24px calc(34px + env(safe-area-inset-bottom,0px))!important;font-size:1.2rem!important}
+header nav.open a,header .links.open a{padding:7px 20px;border-radius:999px}
+header nav.open a:active,header .links.open a:active{background:rgba(200,255,46,.14);color:var(--acc)}
+}
+@media(prefers-reduced-motion:reduce){header nav.open,header .links.open{animation:none}}
+</style></head>
 <body>
 <header><div class="wrap nav">
 <a class="logo" href="/en/">OWL<i>V</i>VL</a>
-<nav><a href="/en/#work">Our Work</a><a href="/en/library/">Work Library</a><a href="/en/services/">Services</a><a href="/en/try/">Try It Live</a><a href="/en/tools/">Free Tools</a><a href="/en/fonts/">Arabic Fonts</a><a href="/en/ai-tools-guide/">AI Tools Guide</a><a href="/en/blog/">Articles</a><a href="/en/me/">About Magdy</a><a href="/try/" hreflang="ar" lang="ar">العربية</a></nav><button class="burger" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+<nav>
+      <a href="/en/#work">Our Work</a>
+      <a href="/en/services/">Services</a>
+      <a href="/en/library/">Work Library</a>
+      <a href="/en/tools/">Free Tools</a>
+      <a href="/en/try/">Try It Live</a>
+      <a href="/en/blog/">Articles</a>
+      <a href="/en/fonts/">Arabic Fonts</a>
+      <a href="/en/ai-tools-guide/">AI Tools Guide</a>
+      <a href="/en/me/">About Magdy</a>
+      <a href="/try/" hreflang="ar" lang="ar">العربية</a>
+    </nav><button class="burger" type="button" aria-label="Menu" aria-expanded="false">☰</button>
 <a class="btn btn-acc" href="https://wa.me/201027745990?text=Hi%20OWLVVL%2C%20I%20want%20a%20menu%20or%20store%20for%20my%20brand" target="_blank" rel="noopener">WhatsApp Us</a>
 </div></header>
 <main class="wrap">
@@ -176,23 +262,31 @@ header:has(nav.open){backdrop-filter:none;-webkit-backdrop-filter:none;backgroun
 
 <div class="phonewrap">
 <div class="phone"><div class="screen" id="screen">
-<div class="p-head">
-<div class="p-ava" id="pAva">O</div>
-<div class="p-name" id="pName">Your Restaurant</div>
-<div class="p-tag" id="pTag">Hot homemade food, delivered to your door</div>
-<span class="p-open" id="pOpen">Open now · Fast delivery</span>
+<div class="p-scroll" id="pScroll">
+<div class="p-hero">
+<img id="pHero" src="/assets/try/menu-hero.webp" alt="Restaurant menu preview with real food photos" width="680" height="448">
+<button type="button" class="p-cartbtn" id="pCartBtn" aria-label="Order cart">🛒<b id="pCartN">0</b></button>
+<div class="p-hero-in"><div class="p-ava" id="pAva">A</div>
+<div><div class="p-name" id="pName">Your Restaurant</div><div class="p-tag" id="pTag">Hot home-style food, delivered to your door</div></div></div>
 </div>
+<div class="p-meta" id="pMeta"></div>
+<div class="p-search"><span>⌕</span><input type="search" id="pSearch" placeholder="Search the menu…" aria-label="Search the preview"></div>
 <div class="p-cats" id="pCats"></div>
 <div class="p-sec" id="pSec">Most Ordered</div>
-<div class="p-items" id="pItems"></div>
-<div class="p-bar">
-<a class="p-order" id="pOrder" href="#" target="_blank" rel="noopener">
-<span><span id="pOrderTxt">Order on WhatsApp</span><small id="pOrderSub">Add items and order right away</small></span>
-<span class="p-total" id="pTotal">0 EGP</span>
-</a>
+<div id="pItems"></div>
 </div>
+<div class="p-bar" id="pBar"><button type="button" class="p-order" id="pOrder">
+<span><span id="pOrderTxt">View cart &amp; order on WhatsApp</span><small id="pOrderSub"></small></span>
+<span class="p-total" id="pTotal">EGP 0</span></button></div>
+<div class="p-sheet" id="pSheet"><div class="p-sheet-in">
+<div class="p-grab"></div><h3 id="pSheetT">Your Order</h3>
+<div id="pLines"></div>
+<div class="p-sums" id="pSums"></div>
+<a class="p-checkout" id="pCheckout" href="#" target="_blank" rel="noopener">Confirm order on WhatsApp</a>
+<p class="p-hint2" id="pSheetHint"></p>
 </div></div>
-<p class="p-hint">This is a live preview — the final version is built on your real items and photos.</p>
+</div></div>
+<p class="p-hint">A live preview with real photos from our work — yours is built on your items, photos and prices.</p>
 </div>
 </div>
 
@@ -213,66 +307,168 @@ header:has(nav.open){backdrop-filter:none;-webkit-backdrop-filter:none;backgroun
 </div></footer>
 <script>
 (function(){
+var LANG="en";
+var T={
+ar:{cur:" ج",add:"ضيف +",empty:"مفيش نتائج — جرّب كلمة تانية",cart:"طلبك",sub:"المجموع الفرعي",feeM:"التوصيل",feeS:"الشحن",free:"مجاني",grand:"الإجمالي",size:"مقاس",
+itemsN:function(n){return n===1?"صنف واحد":n+" أصناف"},viewCart:"عرض السلة واطلب واتساب",
+hintNoNum:"حط رقم واتساب الطلبات في الخانة اللي فوق عشان زر التأكيد يفتح عليه",
+hintNum:"الطلب هيوصلك واتساب مرتب بالصنف والكمية والإجمالي",
+hello:function(n){return "أهلاً "+n+"، عايز أطلب:"},totalLine:function(t){return "الإجمالي شامل التوصيل: "+t+" ج"},
+kindM:"منيو رقمي لمطعمي",kindS:"متجر لبراندي",
+want:function(k,n,c,num){return "أهلاً OWLVVL، جرّبت المعاينة الحية وعايز "+k+".\nاسم البراند: "+(n||"—")+"\nاللون اللي اخترته: "+c+(num?"\nرقم واتساب الطلبات: +"+num:"")}},
+en:{cur:" EGP",add:"Add +",empty:"No results — try another word",cart:"Your Order",sub:"Subtotal",feeM:"Delivery",feeS:"Shipping",free:"Free",grand:"Total",size:"Size",
+itemsN:function(n){return n===1?"1 item":n+" items"},viewCart:"View cart & order on WhatsApp",
+hintNoNum:"Add your orders WhatsApp number above so the confirm button opens on it",
+hintNum:"The order reaches you on WhatsApp, sorted by item, quantity and total",
+hello:function(n){return "Hi "+n+", I'd like to order:"},totalLine:function(t){return "Total incl. delivery: EGP "+t},
+kindM:"a digital menu for my restaurant",kindS:"a store for my brand",
+want:function(k,n,c,num){return "Hi OWLVVL, I tried the live preview and I want "+k+".\nBrand name: "+(n||"—")+"\nColour I picked: "+c+(num?"\nOrders WhatsApp: +"+num:"")}}
+}[LANG];
 var DATA={
-menu:{tag:"Hot homemade food, delivered to your door",open:"Open now · Fast delivery",sec:"Most Ordered",ph:"Your Restaurant",cats:["Most Ordered","Crêpe","Pizza","Grills","Desserts"],items:[
-["Crispy Chicken Crêpe","Crispy chicken, ranch sauce, fries",145,"#e8590c"],
-["Margherita Pizza","Wood-fired dough, mozzarella, basil",180,"#c92a2a"],
-["Mixed Grill","Kofta and charcoal-grilled chicken",320,"#8a4718"],
-["Om Ali With Nuts","Clotted cream and roasted nuts",75,"#b07d2b"]]},
-store:{tag:"Original products, shipped nationwide",open:"Open now · Cash on delivery",sec:"Best Sellers",ph:"Your Store",cats:["Best Sellers","New","Offers","Categories"],items:[
-["Oversize Hoodie","Heavy fabric, sizes M to 2XL",650,"#364fc7"],
-["Sport Sneakers","Comfortable sole for daily wear",1200,"#0b7285"],
-["Backpack","Water-resistant, laptop pocket",480,"#7048e8"],
-["Classic Watch","One-year warranty, gift box",950,"#8a4718"]]}
+menu:{hero:"/assets/try/menu-hero.webp",fee:30,freeOver:500,
+ar:{tag:"أكل بيتي سخن، يوصل لحد بابك",ph:"اسم مطعمك",meta:["مفتوح دلوقتي","توصيل 30–45 دقيقة","الحد الأدنى 100 ج"],cats:["الكل","الأكثر طلباً","كريب","بيتزا وبرجر","مشويات","إضافات"]},
+en:{tag:"Hot home-style food, delivered to your door",ph:"Your Restaurant",meta:["Open now","Delivery 30–45 min","Minimum EGP 100"],cats:["All","Most Ordered","Crepes","Pizza & Burgers","Grills","Sides"]},
+items:[
+{img:"m-crepe",price:145,was:170,cat:2,hot:1,ar:["كريب فراخ كريسبي","فراخ مقرمشة، صوص رانش، بطاطس"],en:["Crispy Chicken Crepe","Crunchy chicken, ranch sauce, fries"]},
+{img:"m-meatcrepe",price:165,cat:2,ar:["كريب لحمة بالموتزاريلا","لحمة متبلة، فلفل ألوان، جبنة سايحة"],en:["Beef Mozzarella Crepe","Seasoned beef, peppers, melted cheese"]},
+{img:"m-pizza",price:210,was:250,cat:3,hot:1,ar:["بيتزا فرن الحطب","عجينة طازة، موتزاريلا، خضار مشكل"],en:["Wood-Fired Pizza","Fresh dough, mozzarella, mixed veg"]},
+{img:"m-burger",price:185,cat:3,ar:["برجر دبل تشيز","لحم بقري، شيدر سايح، صوص البيت"],en:["Double Cheese Burger","Beef, melted cheddar, house sauce"]},
+{img:"m-shawarma",price:240,cat:4,hot:1,ar:["طبق شاورما فراخ","شاورما على الفحم، ثومية، بطاطس"],en:["Chicken Shawarma Platter","Charcoal shawarma, garlic sauce, fries"]},
+{img:"m-wrap",price:130,cat:4,ar:["ساندويتش شاورما","عيش صاج، مخلل، ثومية"],en:["Shawarma Wrap","Saj bread, pickles, garlic sauce"]},
+{img:"m-fries",price:95,cat:5,ar:["بطاطس لوديد","جبنة سايحة، فراخ مقرمشة، هالبينو"],en:["Loaded Fries","Melted cheese, crispy chicken, jalapeño"]}]},
+store:{hero:"/assets/try/store-hero.webp",fee:60,freeOver:1500,grid:1,
+ar:{tag:"منتجات أصلية، شحن لكل المحافظات",ph:"اسم متجرك",meta:["مفتوح دلوقتي","دفع عند الاستلام","استبدال خلال 14 يوم"],cats:["الكل","الأكثر مبيعاً","جواكت","قمصان","بناطيل","كوتشيات"]},
+en:{tag:"Original products, shipping nationwide",ph:"Your Store",meta:["Open now","Cash on delivery","14-day exchange"],cats:["All","Best Sellers","Jackets","Shirts","Pants","Sneakers"]},
+items:[
+{img:"s-puffer",price:1450,was:1750,cat:2,hot:1,sizes:["M","L","XL","2XL"],ar:["جاكيت بامب شتوي","حشو تقيل، ضد المية"],en:["Winter Puffer Jacket","Heavy fill, water resistant"]},
+{img:"s-denim",price:980,cat:2,sizes:["M","L","XL","2XL"],ar:["جاكيت جينز فاتح","خامة دنيم تقيلة، قصة مظبوطة"],en:["Light Denim Jacket","Heavy denim, clean fit"]},
+{img:"s-leather",price:2200,cat:2,hot:1,sizes:["M","L","XL"],ar:["جاكيت جلد طبيعي","جلد طري، بطانة دافية"],en:["Real Leather Jacket","Soft leather, warm lining"]},
+{img:"s-shirt",price:620,was:750,cat:3,sizes:["M","L","XL","2XL"],ar:["قميص أوفر شيرت نبيتي","يلبس فوق تيشيرت أو لوحده"],en:["Burgundy Overshirt","Wear it over a tee or solo"]},
+{img:"s-overshirt",price:580,cat:3,sizes:["M","L","XL"],ar:["قميص بيج كاجوال","قطن مريح لليوم كله"],en:["Beige Casual Shirt","All-day comfortable cotton"]},
+{img:"s-jeans",price:840,cat:4,sizes:["32","34","36","38"],ar:["بنطلون جينز وايد ليج","قصة واسعة، لون رمادي"],en:["Wide-Leg Jeans","Wide fit, grey wash"]},
+{img:"s-sweatpants",price:520,cat:4,sizes:["M","L","XL","2XL"],ar:["شروال وايد ليج أسود","خامة تقيلة، رباط خصر"],en:["Black Wide-Leg Sweatpants","Heavy fabric, drawstring waist"]},
+{img:"s-sneakers",price:1350,was:1600,cat:5,hot:1,sizes:["42","43","44","45"],ar:["كوتشي أبيض كلاسيك","نعل مريح للبس اليومي"],en:["Classic White Sneakers","Comfort sole for daily wear"]}]}
 };
-var type="menu",color="#e8590c",cart={},total=0;
+var type="menu",color="#e8590c",cat=0,query="",cart={},sizes={};
 var $=function(id){return document.getElementById(id)};
 var screen=$("screen"),nameIn=$("brandName"),waIn=$("brandWa");
+function L(){return DATA[type][LANG]}
+function money(n){return LANG==="ar"?n+T.cur:T.cur.trim()+" "+n}
 function onColor(hex){var n=parseInt(hex.slice(1),16),r=n>>16&255,g=n>>8&255,b=n&255;return (0.299*r+0.587*g+0.114*b)>165?"#1c1408":"#ffffff"}
 function waNum(){var d=waIn.value.replace(/\D/g,"");if(d.indexOf("00")===0)d=d.slice(2);if(d.charAt(0)==="0")d="20"+d.slice(1);return d.length>=10?d:""}
+function key(it){return it[LANG][0]+(it.sizes?"|"+(sizes[it.img]||it.sizes[0]):"")}
+function cartList(){var out=[];DATA[type].items.forEach(function(it){Object.keys(cart).forEach(function(k){if(k.split("|")[0]===it[LANG][0])out.push({it:it,k:k,size:k.split("|")[1]||"",q:cart[k]})})});return out}
+function totals(){var list=cartList(),n=0,sub=0;list.forEach(function(l){n+=l.q;sub+=l.q*l.it.price});var fee=sub===0?0:(sub>=DATA[type].freeOver?0:DATA[type].fee);return{n:n,sub:sub,fee:fee,grand:sub+fee,list:list}}
+function stepper(k,q){var s=document.createElement("span");s.className="p-step";
+var minus=document.createElement("button");minus.type="button";minus.textContent="−";minus.setAttribute("aria-label","-");
+var b=document.createElement("b");b.textContent=q;
+var plus=document.createElement("button");plus.type="button";plus.textContent="+";plus.setAttribute("aria-label","+");
+minus.onclick=function(){cart[k]--;if(cart[k]<=0)delete cart[k];render()};
+plus.onclick=function(){cart[k]++;render()};
+s.appendChild(minus);s.appendChild(b);s.appendChild(plus);return s}
 function render(){
-var d=DATA[type],name=nameIn.value.trim();
-$("pName").textContent=name||d.ph;
-$("pAva").textContent=(name||d.ph).replace(/^(restaurant|store)\s+/i,"").charAt(0)||"O";
-$("pTag").textContent=d.tag;$("pOpen").textContent=d.open;$("pSec").textContent=d.sec;
+var d=DATA[type],l=L(),name=nameIn.value.trim();
+$("pName").textContent=name||l.ph;
+$("pAva").textContent=(name||l.ph).replace(/^(مطعم|متجر)\s+/i,"").charAt(0).toUpperCase()||"ن";
+$("pTag").textContent=l.tag;
+var hero=$("pHero");if(hero.getAttribute("src")!==d.hero)hero.src=d.hero;
 screen.style.setProperty("--brand",color);
 screen.style.setProperty("--onbrand",onColor(color));
 $("hexOut").textContent=color.toUpperCase();
+var meta=$("pMeta");meta.innerHTML="";
+l.meta.forEach(function(m,i){var c=document.createElement("span");c.className="p-chip"+(i===1?" acc":"");
+if(i===0){var dot=document.createElement("span");dot.className="dot";c.appendChild(dot)}
+c.appendChild(document.createTextNode(m));meta.appendChild(c)});
 var cats=$("pCats");cats.innerHTML="";
-d.cats.forEach(function(c,i){var b=document.createElement("button");b.type="button";b.className="p-cat"+(i===0?" on":"");b.textContent=c;b.onclick=function(){cats.querySelectorAll(".p-cat").forEach(function(x){x.classList.remove("on")});b.classList.add("on");$("pSec").textContent=c};cats.appendChild(b)});
+l.cats.forEach(function(c,i){var b=document.createElement("button");b.type="button";b.className="p-cat"+(i===cat?" on":"");b.textContent=c;
+b.onclick=function(){cat=i;render()};cats.appendChild(b)});
+$("pSec").textContent=query?(LANG==="ar"?"نتائج البحث":"Search results"):l.cats[cat===0?1:cat];
 var box=$("pItems");box.innerHTML="";
-d.items.forEach(function(it){
-var row=document.createElement("div");row.className="p-item";
-var th=document.createElement("div");th.className="p-thumb";th.style.background=it[3];th.textContent=it[0].charAt(0);
+var wrap=document.createElement("div");wrap.className=d.grid?"p-grid":"p-items";
+var shown=0;
+d.items.forEach(function(it,idx){
+if(cat===1&&!it.hot)return;
+if(cat>1&&it.cat!==cat)return;
+if(query&&(it[LANG][0]+" "+it[LANG][1]).toLowerCase().indexOf(query)===-1)return;
+shown++;
+var card=document.createElement("div");card.className=d.grid?"p-card":"p-item";card.style.animationDelay=(shown*55)+"ms";
+var th=document.createElement("div");th.className="p-thumb";
+var img=document.createElement("img");img.src="/assets/try/"+it.img+".webp";img.alt=it[LANG][0];img.loading="lazy";img.width=360;img.height=d.grid?420:300;
+th.appendChild(img);
+if(it.hot){var bd=document.createElement("span");bd.className="p-badge";bd.textContent=l.cats[1];th.appendChild(bd)}
 var info=document.createElement("div");info.className="p-info";
-var nm=document.createElement("div");nm.className="p-iname";nm.textContent=it[0]+(cart[it[0]]?" × "+cart[it[0]]:"");
-var ds=document.createElement("div");ds.className="p-idesc";ds.textContent=it[1];
-var pr=document.createElement("div");pr.className="p-price";pr.textContent=it[2]+" EGP";
-info.appendChild(nm);info.appendChild(ds);info.appendChild(pr);
-var add=document.createElement("button");add.type="button";add.className="p-add";add.textContent="+";add.setAttribute("aria-label","Add "+it[0]);
-add.onclick=function(){cart[it[0]]=(cart[it[0]]||0)+1;total+=it[2];render()};
-row.appendChild(th);row.appendChild(info);row.appendChild(add);box.appendChild(row)});
-$("pTotal").textContent=total+" EGP";
-var n=Object.keys(cart).reduce(function(s,k){return s+cart[k]},0);
-$("pOrderSub").textContent=n?("Your order: "+n+" items · Total "+total+" EGP"):"Add items and order right away";
-var num=waNum(),lines=Object.keys(cart).map(function(k){return "- "+k+" × "+cart[k]});
-var orderTxt="Hi "+(name||d.ph)+", I want to order:\n"+(lines.join("\n")||"-")+"\nTotal: "+total+" EGP";
-$("pOrder").href=num?("https://wa.me/"+num+"?text="+encodeURIComponent(orderTxt)):"#";
-$("pOrderTxt").textContent=num?"Order on WhatsApp":"Order on WhatsApp (add your number)";
-var kind=type==="menu"?"a digital menu for my restaurant":"a store for my brand";
-var msg="Hi OWLVVL, I tried the live preview and I want "+kind+".\nBrand name: "+(name||"-")+"\nChosen colour: "+color.toUpperCase()+(num?"\nWhatsApp order number: +"+num:"");
-$("wantBtn").href="https://wa.me/201027745990?text=Hi%20OWLVVL%2C%20I%20want%20a%20menu%20or%20store%20for%20my%20brand"+encodeURIComponent(msg);
+var nm=document.createElement("div");nm.className="p-iname";nm.textContent=it[LANG][0];
+var ds=document.createElement("div");ds.className="p-idesc";ds.textContent=it[LANG][1];
+info.appendChild(nm);info.appendChild(ds);
+if(it.sizes){var sz=document.createElement("div");sz.className="p-sizes";
+it.sizes.forEach(function(s){var b=document.createElement("button");b.type="button";
+b.className="p-size"+(((sizes[it.img]||it.sizes[0])===s)?" on":"");b.textContent=s;
+b.onclick=function(){sizes[it.img]=s;render()};sz.appendChild(b)});
+info.appendChild(sz)}
+var foot=document.createElement("div");foot.className="p-foot";
+var pr=document.createElement("span");pr.className="p-price";pr.textContent=money(it.price);
+if(it.was){var was=document.createElement("s");was.textContent=money(it.was);pr.appendChild(was)}
+foot.appendChild(pr);
+var k=key(it);
+if(cart[k])foot.appendChild(stepper(k,cart[k]));
+else{var add=document.createElement("button");add.type="button";add.className="p-add";add.textContent=T.add;
+add.onclick=function(){cart[k]=1;render()};foot.appendChild(add)}
+info.appendChild(foot);
+card.appendChild(th);card.appendChild(info);wrap.appendChild(card)});
+if(!shown){var e=document.createElement("div");e.className="p-empty";e.textContent=T.empty;box.appendChild(e)}
+else box.appendChild(wrap);
+var t=totals();
+$("pBar").classList.toggle("show",t.n>0);
+$("pCartBtn").classList.toggle("has",t.n>0);
+$("pCartN").textContent=t.n;
+$("pOrderTxt").textContent=T.viewCart;
+$("pOrderSub").textContent=t.n?T.itemsN(t.n):"";
+$("pTotal").textContent=money(t.grand);
+var lines=$("pLines");lines.innerHTML="";
+t.list.forEach(function(l2){var row=document.createElement("div");row.className="p-line";
+var im=document.createElement("img");im.src="/assets/try/"+l2.it.img+".webp";im.alt=l2.it[LANG][0];im.loading="lazy";
+var info=document.createElement("div");info.className="p-info";
+var nm=document.createElement("div");nm.className="p-iname";nm.textContent=l2.it[LANG][0];
+var ds=document.createElement("div");ds.className="p-idesc";ds.textContent=(l2.size?T.size+" "+l2.size+" · ":"")+money(l2.it.price);
+info.appendChild(nm);info.appendChild(ds);
+var lt=document.createElement("span");lt.className="p-ltotal";lt.textContent=money(l2.q*l2.it.price);
+row.appendChild(im);row.appendChild(info);row.appendChild(stepper(l2.k,l2.q));row.appendChild(lt);
+lines.appendChild(row)});
+var sums=$("pSums");sums.innerHTML="";
+[[T.sub,money(t.sub)],[type==="menu"?T.feeM:T.feeS,t.fee===0?T.free:money(t.fee)]].forEach(function(r){
+var div=document.createElement("div");var a=document.createElement("span");a.textContent=r[0];
+var b=document.createElement("b");b.textContent=r[1];if(r[1]===T.free)b.className="free";
+div.appendChild(a);div.appendChild(b);sums.appendChild(div)});
+var g=document.createElement("div");g.className="grand";
+var ga=document.createElement("span");ga.textContent=T.grand;
+var gb=document.createElement("span");gb.textContent=money(t.grand);
+g.appendChild(ga);g.appendChild(gb);sums.appendChild(g);
+var num=waNum();
+var orderLines=t.list.map(function(l2){return "- "+l2.it[LANG][0]+(l2.size?" ("+T.size+" "+l2.size+")":"")+" × "+l2.q+" = "+money(l2.q*l2.it.price)});
+var orderTxt=T.hello(name||l.ph)+"\n"+orderLines.join("\n")+"\n"+T.totalLine(t.grand);
+$("pCheckout").href=num?("https://wa.me/"+num+"?text="+encodeURIComponent(orderTxt)):"#";
+$("pSheetHint").textContent=num?T.hintNum:T.hintNoNum;
+if(t.n===0)$("pSheet").classList.remove("open");
+var msg=T.want(type==="menu"?T.kindM:T.kindS,name,color.toUpperCase(),num);
+$("wantBtn").href="https://wa.me/201027745990?text="+encodeURIComponent(msg);
 }
-function setType(t){type=t;cart={};total=0;$("segMenu").classList.toggle("on",t==="menu");$("segStore").classList.toggle("on",t==="store");render()}
+function setType(t){type=t;cart={};cat=0;query="";$("pSearch").value="";
+$("segMenu").classList.toggle("on",t==="menu");$("segStore").classList.toggle("on",t==="store");
+$("pScroll").scrollTop=0;render()}
 $("segMenu").onclick=function(){setType("menu")};
 $("segStore").onclick=function(){setType("store")};
 nameIn.addEventListener("input",render);
 waIn.addEventListener("input",render);
+$("pSearch").addEventListener("input",function(){query=this.value.trim().toLowerCase();render()});
 $("swatches").addEventListener("click",function(e){var b=e.target.closest(".sw");if(!b)return;color=b.getAttribute("data-c");$("customColor").value=color;document.querySelectorAll(".sw").forEach(function(x){x.classList.toggle("on",x===b)});render()});
 $("customColor").addEventListener("input",function(){color=this.value;document.querySelectorAll(".sw").forEach(function(x){x.classList.remove("on")});render()});
-$("pOrder").addEventListener("click",function(e){if(!waNum()){e.preventDefault();waIn.focus();waIn.scrollIntoView({behavior:"smooth",block:"center"})}});
+function openSheet(){if(totals().n>0)$("pSheet").classList.add("open")}
+$("pOrder").onclick=openSheet;
+$("pCartBtn").onclick=openSheet;
+$("pSheet").addEventListener("click",function(e){if(e.target===this)this.classList.remove("open")});
+$("pCheckout").addEventListener("click",function(e){if(!waNum()){e.preventDefault();$("pSheet").classList.remove("open");waIn.focus();waIn.scrollIntoView({behavior:"smooth",block:"center"})}});
 render();
 })();
 </script>
-<script>(function(){var b=document.querySelector('.burger'),n=document.querySelector('.nav nav');if(!b||!n)return;b.addEventListener('click',function(){var o=n.classList.toggle('open');b.textContent=o?'✕':'☰';b.setAttribute('aria-expanded',o)});n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.textContent='☰'}})})();</script></body>
+<script>(function(){var b=document.querySelector('.burger'),n=document.querySelector('.nav nav');if(!b||!n)return;b.addEventListener('click',function(){var o=n.classList.toggle('open');b.textContent=o?'✕':'☰';b.setAttribute('aria-expanded',o)});n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.textContent='☰'}})})();</script><script id="owl-menu-close">(function(){function close(){var n=document.querySelector('header nav.open,header .links.open'),b=document.querySelector('.burger');if(n)n.classList.remove('open');if(b){b.textContent='☰';b.setAttribute('aria-expanded','false')}}document.addEventListener('click',function(e){if(!e.target.closest('header nav,header .links,.burger'))close()});document.addEventListener('keydown',function(e){if(e.key==='Escape')close()})})();</script></body>
 </html>

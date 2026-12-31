@@ -116,11 +116,42 @@ header:has(nav.open){backdrop-filter:none;-webkit-backdrop-filter:none;backgroun
 @media(min-width:1100px){:root{--maxw:1180px}}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-3476M00YE2"></script>
-</head>
+<script defer src="/assets/meta-pixel.js"></script><style id="owl-menu-v2">
+.burger{display:grid!important;place-items:center;width:44px;height:44px;flex:none;border:1px solid rgba(255,255,255,.16)!important;border-radius:50%;background:rgba(255,255,255,.04)!important;font-size:1.22rem;line-height:1;position:relative;z-index:82;cursor:pointer;transition:border-color .25s,color .25s,background .25s}
+.burger:hover{border-color:rgba(200,255,46,.65);color:var(--acc);background:rgba(200,255,46,.08)!important}
+header:has(nav.open){backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+@media(min-width:901px) and (max-width:1180px){.nav nav:not(.open),.links:not(.open){display:none!important}}
+@media(min-width:901px){
+header nav.open,header .links.open{position:fixed!important;top:80px;inset-inline-end:22px;width:min(440px,calc(100vw - 44px));display:grid!important;grid-template-columns:1fr 1fr;gap:6px;padding:16px;border:1px solid rgba(200,255,46,.3);border-radius:22px;background:rgba(10,9,16,.97);box-shadow:0 28px 70px rgba(0,0,0,.55);z-index:81;font-size:.98rem;font-weight:800;color:var(--ink);animation:owlMenuIn .28s cubic-bezier(.2,.9,.3,1.15) both}
+header nav.open a,header .links.open a{display:block!important;padding:11px 14px;border-radius:13px;background:rgba(255,255,255,.035);white-space:nowrap}
+header nav.open a:hover,header .links.open a:hover{background:rgba(200,255,46,.13);color:var(--acc)}
+header .links.open .d-only{display:none!important}
+header .links.open a::after{display:none}
+}
+header:has(nav.open) .burger{margin-inline-start:auto}
+@keyframes owlMenuIn{from{opacity:0;transform:translateY(-10px) scale(.98)}to{opacity:1;transform:none}}
+@media(max-width:900px){
+header nav.open,header .links.open{gap:.5rem!important;padding:92px 24px calc(34px + env(safe-area-inset-bottom,0px))!important;font-size:1.2rem!important}
+header nav.open a,header .links.open a{padding:7px 20px;border-radius:999px}
+header nav.open a:active,header .links.open a:active{background:rgba(200,255,46,.14);color:var(--acc)}
+}
+@media(prefers-reduced-motion:reduce){header nav.open,header .links.open{animation:none}}
+</style></head>
 <body>
 <header><div class="wrap nav">
 <a class="logo" href="/en/">OWL<i>V</i>VL</a>
-<nav><a href="/en/#work">Our Work</a><a href="/en/library/">Work Library</a><a href="/en/services/">Services</a><a href="/en/try/">Try It Live</a><a href="/en/tools/">Free Tools</a><a href="/en/fonts/">Arabic Fonts</a><a href="/en/ai-tools-guide/">AI Tools Guide</a><a href="/en/blog/">Articles</a><a href="/en/me/">About Magdy</a><a href="/me/" hreflang="ar" lang="ar">العربية</a></nav><button class="burger" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+<nav>
+      <a href="/en/#work">Our Work</a>
+      <a href="/en/services/">Services</a>
+      <a href="/en/library/">Work Library</a>
+      <a href="/en/tools/">Free Tools</a>
+      <a href="/en/try/">Try It Live</a>
+      <a href="/en/blog/">Articles</a>
+      <a href="/en/fonts/">Arabic Fonts</a>
+      <a href="/en/ai-tools-guide/">AI Tools Guide</a>
+      <a href="/en/me/">About Magdy</a>
+      <a href="/me/" hreflang="ar" lang="ar">العربية</a>
+    </nav><button class="burger" type="button" aria-label="Menu" aria-expanded="false">☰</button>
 <a class="btn btn-acc" href="https://wa.me/201027745990?text=Hi%20Magdy%2C%20I%20saw%20the%20Who%27s%20Behind%20OWLVVL%20page%20and%20I%20want%20to%20talk%20about%20my%20brand" target="_blank" rel="noopener">WhatsApp Me</a>
 </div></header>
 <main class="wrap">
@@ -139,9 +170,9 @@ header:has(nav.open){backdrop-filter:none;-webkit-backdrop-filter:none;backgroun
 </div>
 
 <div class="stats">
-<div class="stat"><b>100</b><span>Mawaeen store PageSpeed score</span></div>
-<div class="stat"><b>18</b><span>Real projects and works in the library</span></div>
-<div class="stat"><b>42</b><span>Real products on the AM8 store</span></div>
+<div class="stat"><b>100%</b><span>Speed across all our stores and work on PageSpeed</span></div>
+<div class="stat"><b>200+</b><span>Real projects and pieces of work delivered</span></div>
+<div class="stat"><b>8</b><span>Services in one system: content, store, ads and follow-up</span></div>
 <div class="stat"><b>9+</b><span>Brands worked with in Egypt and the Gulf</span></div>
 </div>
 
@@ -162,9 +193,9 @@ header:has(nav.open){backdrop-filter:none;-webkit-backdrop-filter:none;backgroun
 
 <section>
 <h2>Three Principles I Work By</h2>
-<div class="principle"><h3>1. See It Before You Pay</h3><p>No promises — you see a sample on your own brand: a reel or design sample, or a store preview with your products and identity before any payment.</p><p class="proof">Proof: the <a href="/en/try/">Try It Live page</a> — type your brand name and watch the menu or store run with it instantly.</p></div>
-<div class="principle"><h3>2. Speed Is Part of Selling</h3><p>A slow page loses the customer before they see the product. That is why everything we build is light and fast, and we measure after every change.</p><p class="proof">Proof: the Mawaeen store reached <a href="/en/blog/mawaeen-speed-100-case-study/">100 on PageSpeed</a>, mobile and desktop.</p></div>
-<div class="principle"><h3>3. Content Must End in an Order</h3><p>A beautiful reel with no path to purchase is entertainment at your expense. Every piece of content we make ends in a clear route to order.</p><p class="proof">Proof: the <a href="/en/library/">work library</a> — 18 real works, each with its own page and an “order one like this” WhatsApp button.</p></div>
+<div class="principle"><h3>1. See It Before You Pay</h3><p>No promises and no generic talk. Send us your brand and we will build you a real preview ourselves, on your products and identity — a reel or design sample, or a store or menu preview — so you see it with your own eyes and ask for changes before any payment.</p><p class="proof">Start here: <a href="https://wa.me/201027745990?text=Hi%20Magdy%2C%20I%20want%20to%20see%20a%20real%20preview%20for%20my%20brand%20before%20I%20start" target="_blank" rel="noopener">message us on WhatsApp and ask for your preview</a>. If you want to play first, the <a href="/en/try/">Try It Live page</a> is just a simple side experience — the real preview is made with us.</p></div>
+<div class="principle"><h3>2. Speed Is Part of Selling</h3><p>A slow page loses the customer before they see the product. That is why everything we build is light and fast, and we measure after every change.</p><p class="proof">Proof: our work itself — 100% speed across all our stores and pages, mobile and desktop, measured after every change before delivery.</p></div>
+<div class="principle"><h3>3. Content Must End in an Order</h3><p>A beautiful reel with no path to purchase is entertainment at your expense. Every piece of content we make ends in a clear route to order.</p><p class="proof">Proof: <a href="/en/library/">some of our work</a> — every piece has its own page and an “order one like this” WhatsApp button, not just a picture.</p></div>
 </section>
 
 <section>
@@ -178,11 +209,11 @@ header:has(nav.open){backdrop-filter:none;-webkit-backdrop-filter:none;backgroun
 </section>
 
 <section>
-<h2>From the Real Work</h2>
-<p>Eight selected projects out of 18 real projects and works in the library — stores, a menu, reels and stories. Tap any project to see its details and order one like it for your brand.</p>
+<h2>Some of Our Work</h2>
+<p>These are some of the projects we have worked on, out of more than 200 real projects and pieces of work: stores, a menu, reels, stories, covers, product pages and campaigns. Tap any project to see its details and order one like it for your brand.</p>
 <div class="proj">
-<a class="pcard" href="/en/library/mawaeen-store/"><img src="/assets/img30.webp" alt="Mawaeen — UAE" width="1200" height="750" loading="lazy" decoding="async"><div class="pb"><div class="tag">Shopify Store</div><h3>Mawaeen — UAE</h3><p>Arabic-first hospitality store, 100 PageSpeed score.</p></div></a>
-<a class="pcard" href="/en/library/am8-store/"><img src="/assets/img28.webp" alt="AM8 Menswear" width="1200" height="750" loading="lazy" decoding="async"><div class="pb"><div class="tag">Fashion Store</div><h3>AM8 Menswear</h3><p>Store with 42 real products and an outfit styling board.</p></div></a>
+<a class="pcard" href="/en/library/mawaeen-store/"><img src="/assets/img30.webp" alt="Mawaeen — UAE" width="1200" height="750" loading="lazy" decoding="async"><div class="pb"><div class="tag">Shopify Store</div><h3>Mawaeen — UAE</h3><p>Arabic-first hospitality store, fast and light on mobile.</p></div></a>
+<a class="pcard" href="/en/library/am8-store/"><img src="/assets/img28.webp" alt="AM8 Menswear" width="1200" height="750" loading="lazy" decoding="async"><div class="pb"><div class="tag">Fashion Store</div><h3>AM8 Menswear</h3><p>Fashion store with real products and an outfit styling board.</p></div></a>
 <a class="pcard" href="/en/library/montato/"><img src="/assets/img29.webp" alt="MONTATO" width="1200" height="750" loading="lazy" decoding="async"><div class="pb"><div class="tag">Accessories Showcase</div><h3>MONTATO</h3><p>Accessories showcase in a navy and gold identity.</p></div></a>
 <a class="pcard" href="/en/library/laffa-menu/"><img src="/assets/img25.webp" alt="Laffa w Furn" width="900" height="428" loading="lazy" decoding="async"><div class="pb"><div class="tag">Digital Menu</div><h3>Laffa w Furn</h3><p>Interactive menu (demo) that builds the order and sends it on WhatsApp.</p></div></a>
 <a class="pcard" href="/en/library/shay-wshwayat/"><img src="/assets/img22.webp" alt="Shay w Shwayat" width="420" height="747" loading="lazy" decoding="async"><div class="pb"><div class="tag">Ad Reel</div><h3>Shay w Shwayat</h3><p>Reel for a gallery with a warm, clear presence.</p></div></a>
@@ -190,12 +221,12 @@ header:has(nav.open){backdrop-filter:none;-webkit-backdrop-filter:none;backgroun
 <a class="pcard" href="/en/library/reel-perfume/"><img src="/assets/img10.webp" alt="Does Your Brand Look Cheaper Than Its Price?" width="340" height="605" loading="lazy" decoding="async"><div class="pb"><div class="tag">Ad Reel</div><h3>Does Your Brand Look Cheaper Than Its Price?</h3><p>A reel on brand perception and pricing.</p></div></a>
 <a class="pcard" href="/en/library/story-tree/"><img src="/assets/img12.webp" alt="The Man Who Planted a Tree" width="340" height="605" loading="lazy" decoding="async"><div class="pb"><div class="tag">Short Story</div><h3>The Man Who Planted a Tree</h3><p>A short human story with a hook in seconds and a memorable ending.</p></div></a>
 </div>
-<div class="rel"><a href="/en/library/">All work in the library (18 works)</a><a href="/en/#work">Our work on the homepage</a></div>
+<div class="rel"><a href="/en/library/">See some of our work in the library</a><a href="/en/#work">Our work on the homepage</a></div>
 </section>
 
 <section>
 <h2>My Take on the Market</h2>
-<div class="opinion"><p>The market does not lack content, it lacks a system. A reel that brings views without a fast store and a page that leads to WhatsApp loses the customer at the last step. The winner is not who posts more, it is who closes the loop: content people watch, a fast page, and an order that arrives.</p></div>
+<div class="opinion"><p>Your brand’s most dangerous competitor is not the brand next to you, it is the customer’s thumb mid-scroll. You get a three-second trial: either they understand what you sell and why you, or they keep scrolling and forget you. That is why the winner is not the cheapest or the prettiest, it is the clearest at the moment of decision.</p><p>AI made producing content cheap for everyone, so the value is no longer in “who can make a reel”, it is in “who picks the right idea and closes the sale after it”: a hook that stops the thumb, a fast page that does not waste the moment, and one button that leads to an order. A reel that brings views without that loop is entertainment at the brand owner’s expense, not marketing.</p></div>
 </section>
 
 <div class="cta-box">
@@ -210,5 +241,5 @@ header:has(nav.open){backdrop-filter:none;-webkit-backdrop-filter:none;backgroun
 <div class="flinks"><a href="/en/">Home</a><a href="/en/services/">Services</a><a href="/en/library/">Work Library</a><a href="/en/try/">Try It Live</a><a href="/en/tools/">Free Tools</a><a href="/en/blog/">Articles</a><a href="/en/me/">About Magdy</a><a href="/me/" hreflang="ar" lang="ar">العربية</a><a href="https://wa.me/201027745990?text=Hi%20Magdy%2C%20I%20saw%20the%20Who%27s%20Behind%20OWLVVL%20page%20and%20I%20want%20to%20talk%20about%20my%20brand" target="_blank" rel="noopener">WhatsApp</a></div>
 </div></footer>
 <a class="fab btn btn-acc" href="https://wa.me/201027745990?text=Hi%20Magdy%2C%20I%20saw%20the%20Who%27s%20Behind%20OWLVVL%20page%20and%20I%20want%20to%20talk%20about%20my%20brand" target="_blank" rel="noopener">Get Your Free Sample on WhatsApp</a>
-<script>(function(){var b=document.querySelector('.burger'),n=document.querySelector('.nav nav');if(!b||!n)return;b.addEventListener('click',function(){var o=n.classList.toggle('open');b.textContent=o?'✕':'☰';b.setAttribute('aria-expanded',o)});n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.textContent='☰'}})})();</script></body>
+<script>(function(){var b=document.querySelector('.burger'),n=document.querySelector('.nav nav');if(!b||!n)return;b.addEventListener('click',function(){var o=n.classList.toggle('open');b.textContent=o?'✕':'☰';b.setAttribute('aria-expanded',o)});n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.textContent='☰'}})})();</script><script id="owl-menu-close">(function(){function close(){var n=document.querySelector('header nav.open,header .links.open'),b=document.querySelector('.burger');if(n)n.classList.remove('open');if(b){b.textContent='☰';b.setAttribute('aria-expanded','false')}}document.addEventListener('click',function(e){if(!e.target.closest('header nav,header .links,.burger'))close()});document.addEventListener('keydown',function(e){if(e.key==='Escape')close()})})();</script></body>
 </html>
