@@ -23,6 +23,9 @@
 <meta name="twitter:image" content="https://owlvvl.github.io/og-image.jpg?v=2">
 <meta name="twitter:image:alt" content="OWLVVL — نصنع حضوراً يُلاحَظ في كل شاشة">
 <link rel="canonical" href="https://owlvvl.github.io/">
+<link rel="alternate" hreflang="ar" href="https://owlvvl.github.io/">
+<link rel="alternate" hreflang="en" href="https://owlvvl.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://owlvvl.github.io/">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon.png">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"OWLVVL","telephone":"+201027745990","description":"Creative studio and digital marketing for brands in Egypt and the Gulf: social media, design, ads, advanced Shopify stores with preview before payment, product photography and AI reels","sameAs":["https://www.instagram.com/owlvvl/","https://www.tiktok.com/@owlvvl","https://www.youtube.com/channel/UCMco1Ft0vqRBIgtosNZGbiw"],"areaServed":["Egypt","Saudi Arabia","United Arab Emirates","Kuwait","Qatar","Bahrain","Oman"]}</script>
@@ -72,6 +75,7 @@ header.scrolled{background:rgba(8,7,12,.78);backdrop-filter:blur(16px);border-bo
 .logo{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.45rem;letter-spacing:.26em}
 .logo i{color:var(--acc);font-style:normal}
 .links{display:flex;gap:28px;font-size:.95rem;color:var(--muted)}
+.links .m-only{display:none}
 .links a{position:relative;transition:.3s}
 .links a:hover{color:var(--ink)}
 .links a::after{content:"";position:absolute;bottom:-6px;right:0;width:0;height:2px;background:var(--acc);transition:.3s}
@@ -292,7 +296,10 @@ body.nodemo .tile::before,body.nodemo .quote::after,body.nodemo .demo-note{displ
 .st-in{grid-template-columns:1fr;gap:1rem;padding-top:74px;align-content:center}.st-vis{order:-1;max-width:340px;margin:0 auto;width:100%}.story-wrap{height:230vh}
 .visual{height:300px}.owlw svg{width:74%}.cf1{top:-3%;right:0}.cf2{bottom:-3%;left:0}.cf3{display:none}.card-float{padding:11px 14px;font-size:.78rem}.cf .k{font-size:1.2rem}header.scrolled{backdrop-filter:none;background:rgba(8,7,12,.98)}
 .logo{font-size:1.05rem;letter-spacing:.2em}.lm{width:36px}.nav>.btn{padding:9px 16px;font-size:.85rem}
-.links.open{display:flex;position:fixed;inset:0;z-index:60;flex-direction:column;align-items:center;justify-content:center;gap:1.8rem;background:rgba(8,7,12,.985);font-size:1.7rem;color:var(--ink)}
+header:has(.links.open){backdrop-filter:none;-webkit-backdrop-filter:none;background:transparent;border-color:transparent;box-shadow:none}
+.links.open{display:flex;flex-wrap:nowrap;position:fixed;inset:0;z-index:60;flex-direction:column;align-items:center;justify-content:safe center;gap:1.05rem;background:rgba(8,7,12,.985);font-size:1.35rem;font-weight:800;color:var(--ink);overflow-y:auto;padding:96px 20px 44px;z-index:75}
+.links.open .m-only{display:block}
+.links.open .d-only{display:none}
 .logo,.burger,.nav>.btn{position:relative;z-index:61}.caps li{padding:.75rem 1rem}
 .fab{display:block;position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));translate:-50% 0;z-index:55;opacity:0;pointer-events:none;transition:opacity .4s}.fab.on{opacity:1;pointer-events:auto}}
 @media(max-width:560px){.nav>.btn{display:none}}
@@ -524,10 +531,18 @@ section:not(.hero){content-visibility:auto;contain-intrinsic-size:auto 900px}bod
     <a href="#top" class="logo" aria-label="OWLVVL"><svg class="lm" viewBox="0 0 921 513" aria-hidden="true"><use href="#owl"/></svg><span>OWL<i>V</i>VL</span></a>
     <nav class="links" id="lnk">
       <a href="#cases">من أعمالنا</a>
-      <a href="#work">ريلزنا</a>
+      <a href="#work" class="d-only">ريلزنا</a>
       <a href="#services">الخدمات</a>
-      <a href="#offer">العرض</a>
-      <a href="#faq">أسئلة شائعة</a>
+      <a href="#offer" class="d-only">العرض</a>
+      <a href="/library/" class="m-only">المكتبة</a>
+      <a href="/tools/" class="m-only">الأدوات المجانية</a>
+      <a href="/try/" class="m-only">جرّب بنفسك</a>
+      <a href="/blog/" class="m-only">المقالات</a>
+      <a href="/fonts/" class="m-only">الخطوط العربية</a>
+      <a href="/ai-tools-guide/" class="m-only">دليل أدوات AI</a>
+      <a href="/me/" class="m-only">مين ورا OWLVVL</a>
+      <a href="#faq" class="d-only">أسئلة شائعة</a>
+      <a href="/en/" class="m-only" hreflang="en" lang="en">English</a>
     </nav>
     <a href="#offer" class="btn btn-acc">عينة مجانية</a>
     <button class="burger" id="bg" aria-label="القائمة" aria-expanded="false">☰</button>
@@ -747,7 +762,7 @@ section:not(.hero){content-visibility:auto;contain-intrinsic-size:auto 900px}bod
       <a class="btn btn-acc" href="https://wa.me/201027745990?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D9%88%D9%81%20%D9%85%D8%B9%D8%A7%D9%8A%D9%86%D8%A9%20%D9%85%D8%AA%D8%AC%D8%B1%D9%8A%20%D9%82%D8%A8%D9%84%20%D9%85%D8%A7%20%D8%A3%D8%AF%D9%81%D8%B9" target="_blank" rel="noopener">اطلب معاينة متجرك واتساب</a>
     </div>
     <style>.seo-links{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}.seo-links span{color:var(--muted);font-size:.9rem;font-weight:700}.seo-links a{border:1px solid var(--line);border-radius:999px;padding:8px 18px;font-size:.9rem;color:var(--muted)}.seo-links a:hover{border-color:var(--acc);color:var(--acc)}</style>
-    <div class="seo-links rv"><span>صفحات الخدمات والمقالات:</span><a href="/services/">كل الخدمات</a><a href="/shopify-store/">متاجر Shopify</a><a href="/ai-reels-ads/">ريلز وإعلانات AI</a><a href="/digital-menu/">منيو مطاعم رقمي</a><a href="/store-website-design/">تصميم متاجر ومواقع</a><a href="/blog/">مقالات وأدلة</a></div>
+    <div class="seo-links rv"><span>صفحات الخدمات والمقالات:</span><a href="/services/">كل الخدمات</a><a href="/shopify-store/">متاجر Shopify</a><a href="/ai-reels-ads/">ريلز وإعلانات AI</a><a href="/digital-menu/">منيو مطاعم رقمي</a><a href="/store-website-design/">تصميم متاجر ومواقع</a><a href="/blog/">مقالات وأدلة</a><a href="/library/">مكتبة الشغل</a><a href="/tools/">أدوات مجانية</a><a href="/try/">جرّب بنفسك</a><a href="/fonts/">خطوط عربية</a><a href="/ai-tools-guide/">دليل أدوات AI</a><a href="/me/">مين ورا OWLVVL</a></div>
   </div>
 </section>
 
@@ -786,7 +801,7 @@ section:not(.hero){content-visibility:auto;contain-intrinsic-size:auto 900px}bod
         <h2>مجدي قابيل</h2>
         <div class="magdy-role">استراتيجي تسويق رقمي ومدير إبداعي</div>
         <p>بنبني براندات بالاستراتيجية والإبداع والتقنية. خبرة في المبيعات والتسويق وسوق الإمارات — وبراندك هيتعامل معايا مباشرة.</p>
-        <a class="btn btn-acc" href="https://wa.me/201027745990?text=%D8%B9%D9%8A%D9%86%D8%A9" target="_blank" rel="noopener">كلمني واتساب</a>
+        <a class="btn btn-acc" href="https://wa.me/201027745990?text=%D8%B9%D9%8A%D9%86%D8%A9" target="_blank" rel="noopener">كلمني واتساب</a> <a class="btn btn-ghost" href="/me/">مين ورا OWLVVL ←</a>
       </div>
     </div>
   </div>
@@ -857,7 +872,14 @@ section:not(.hero){content-visibility:auto;contain-intrinsic-size:auto 900px}bod
   <div class="wrap fgrid">
     <div class="logo"><svg class="lm" viewBox="0 0 921 513" aria-hidden="true"><use href="#owl"/></svg><span>OWL<i>V</i>VL</span></div>
     <div class="muted">© 2026 OWLVVL — استوديو إبداعي وتسويق رقمي لبراندات مصر والخليج.</div>
-    <div class="flinks"><a href="/services/">الخدمات</a><a href="/shopify-store/">متاجر Shopify</a><a href="/digital-menu/">منيو رقمي</a><a href="/blog/">مقالات</a><a href="#cases">من أعمالنا</a><a href="#faq">أسئلة شائعة</a><a href="https://wa.me/201027745990?text=%D8%B9%D9%8A%D9%86%D8%A9" target="_blank" rel="noopener">واتساب</a></div>
+    <div class="flinks"><a href="/services/">الخدمات</a><a href="/shopify-store/">متاجر Shopify</a><a href="/digital-menu/">منيو رقمي</a><a href="/blog/">مقالات</a><a href="/library/">مكتبة الشغل</a><a href="/tools/">أدوات مجانية</a><a href="/try/">جرّب بنفسك</a><a href="#cases">من أعمالنا</a><a href="/library/" class="m-only">المكتبة</a>
+      <a href="/tools/" class="m-only">الأدوات المجانية</a>
+      <a href="/try/" class="m-only">جرّب بنفسك</a>
+      <a href="/blog/" class="m-only">المقالات</a>
+      <a href="/fonts/" class="m-only">الخطوط العربية</a>
+      <a href="/ai-tools-guide/" class="m-only">دليل أدوات AI</a>
+      <a href="#faq" class="d-only">أسئلة شائعة</a>
+      <a href="/en/" class="m-only" hreflang="en" lang="en">English</a><a href="https://wa.me/201027745990?text=%D8%B9%D9%8A%D9%86%D8%A9" target="_blank" rel="noopener">واتساب</a></div>
   </div>
 </footer>
 <a class="fab btn btn-acc" id="fab" href="https://wa.me/201027745990?text=%D8%B9%D9%8A%D9%86%D8%A9" target="_blank" rel="noopener">اطلب عينتك المجانية واتساب</a>
@@ -1278,7 +1300,8 @@ p{text-wrap:pretty}
   header.scrolled{background:rgba(10,9,16,.88);border-bottom:1px solid rgba(255,255,255,.12)}
   header .wrap{max-width:none;padding-inline:16px}
   .nav{padding:9px 0}
-  .burger{display:none!important}
+  .burger{display:block!important;position:relative;z-index:76}
+  body:has(.links.open) .m-dock{display:none}
   .nav>.btn{display:inline-flex!important;padding:8px 18px;font-size:.88rem}
   .logo{font-size:1.02rem}.lm{width:34px}
 

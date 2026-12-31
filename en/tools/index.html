@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Free Tools for Restaurants & Brands | OWLVVL</title>
+<meta name="description" content="Free tools with no sign-up: menu QR generator, image compressor, selling-price calculator, reel hook generator and WhatsApp order link — all running in your browser.">
+<meta name="theme-color" content="#08070c">
+<link rel="canonical" href="https://owlvvl.github.io/en/tools/">
+<link rel="alternate" hreflang="ar" href="https://owlvvl.github.io/tools/">
+<link rel="alternate" hreflang="en" href="https://owlvvl.github.io/en/tools/">
+<link rel="alternate" hreflang="x-default" href="https://owlvvl.github.io/tools/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Tools for Restaurants & Brands | OWLVVL">
+<meta property="og:description" content="Free tools with no sign-up: menu QR generator, image compressor, selling-price calculator, reel hook generator and WhatsApp order link — all running in your browser.">
+<meta property="og:site_name" content="OWLVVL">
+<meta property="og:url" content="https://owlvvl.github.io/en/tools/">
+<meta property="og:image" content="https://owlvvl.github.io/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Tools for Restaurants & Brands | OWLVVL">
+<meta name="twitter:description" content="Free tools with no sign-up: menu QR generator, image compressor, selling-price calculator, reel hook generator and WhatsApp order link — all running in your browser.">
+<meta name="twitter:image" content="https://owlvvl.github.io/og-image.jpg">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "OWLVVL Free Tools", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "QR Generator for Menus & Links", "url": "https://owlvvl.github.io/en/tools/#qr"}, {"@type": "ListItem", "position": 2, "name": "Image Compressor for WhatsApp & Instagram", "url": "https://owlvvl.github.io/en/tools/#compress"}, {"@type": "ListItem", "position": 3, "name": "Product Selling-Price Calculator", "url": "https://owlvvl.github.io/en/tools/#price"}, {"@type": "ListItem", "position": 4, "name": "Ad Reel Hook Generator", "url": "https://owlvvl.github.io/en/tools/#hooks"}, {"@type": "ListItem", "position": 5, "name": "WhatsApp Order Link Generator", "url": "https://owlvvl.github.io/en/tools/#walink"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "OWLVVL", "item": "https://owlvvl.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Free Tools", "item": "https://owlvvl.github.io/en/tools/"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;800;900&family=Space+Grotesk:wght@700&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;800;900&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet"></noscript>
+<style>
+:root{--bg:#08070c;--bg2:#0e0c15;--ink:#f4f1ea;--muted:#cdc7de;--acc:#c8ff2e;--acc2:#7a5cff;--line:rgba(255,255,255,.09);--radius:22px;--maxw:980px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:'Cairo',system-ui,sans-serif;line-height:1.9;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;background:radial-gradient(700px 440px at 85% -8%,rgba(122,92,255,.28),transparent 62%),radial-gradient(620px 420px at 8% 10%,rgba(200,255,46,.12),transparent 60%)}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px;position:relative;z-index:2}
+a{color:inherit;text-decoration:none}
+.en{font-family:'Space Grotesk',sans-serif;letter-spacing:.14em;text-transform:uppercase}
+header{position:sticky;top:0;z-index:50;background:rgba(8,7,12,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:14px}
+.logo{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.25rem;letter-spacing:.06em}
+.logo i{color:var(--acc);font-style:normal}
+.nav nav{display:flex;gap:18px;font-size:.92rem;color:var(--muted);flex-wrap:wrap}
+.nav nav a:hover{color:var(--acc)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:999px;font-weight:800;border:1px solid var(--line);transition:.25s}
+.btn-acc{background:var(--acc);color:#141a05;border-color:var(--acc)}
+.btn-acc:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(200,255,46,.25)}
+.btn-ghost{background:rgba(255,255,255,.03)}
+.btn-ghost:hover{border-color:var(--acc);color:var(--acc)}
+.crumb{font-size:.85rem;color:var(--muted);padding:26px 0 0}
+.crumb a:hover{color:var(--acc)}
+.hero{padding:26px 0 10px}
+.kicker{color:var(--acc);font-weight:800;font-size:.85rem;margin-bottom:8px}
+h1{font-size:clamp(1.9rem,5vw,3.1rem);line-height:1.35;font-weight:900}
+h1 .hl{color:var(--acc)}
+.lead{color:var(--muted);font-size:1.08rem;max-width:760px;margin-top:14px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+figure.shot{margin:34px 0 8px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--bg2)}
+figure.shot img{width:100%;height:auto;display:block}
+figure.shot figcaption{padding:12px 18px;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line)}
+section{padding:34px 0 6px}
+h2{font-size:clamp(1.35rem,3.4vw,1.9rem);font-weight:900;line-height:1.45;margin-bottom:14px}
+h3{font-size:1.08rem;font-weight:800;margin:20px 0 6px}
+p{color:var(--muted);margin-bottom:12px}
+p b,li b{color:var(--ink)}
+ul.tick{list-style:none;margin:6px 0 16px}
+ul.tick li{color:var(--muted);padding:6px 0 6px;border-bottom:1px dashed rgba(255,255,255,.07);position:relative;padding-inline-start:28px}
+ul.tick li::before{content:"✓";position:absolute;inset-inline-start:2px;color:var(--acc);font-weight:900}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:16px 0}
+.card{border:1px solid var(--line);border-radius:18px;padding:20px;background:rgba(255,255,255,.025)}
+.card h3{margin-top:0}
+.card p{font-size:.94rem;margin:0}
+.card a.more{color:var(--acc);font-weight:800;font-size:.9rem;display:inline-block;margin-top:10px}
+.steps{counter-reset:st;list-style:none;margin:10px 0 16px}
+.steps li{color:var(--muted);padding:10px 0 10px;border-bottom:1px dashed rgba(255,255,255,.07);padding-inline-start:52px;position:relative}
+.steps li::before{counter-increment:st;content:counter(st);position:absolute;inset-inline-start:0;top:8px;width:36px;height:36px;border-radius:50%;border:1px solid rgba(200,255,46,.45);color:var(--acc);display:flex;align-items:center;justify-content:center;font-weight:900}
+.faq details{border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px;background:rgba(255,255,255,.02)}
+.faq summary{font-weight:800;cursor:pointer}
+.faq p{margin-top:8px;font-size:.95rem}
+.cta-box{margin:40px 0;border:1px solid rgba(200,255,46,.4);border-radius:24px;padding:28px;background:radial-gradient(520px 220px at 90% 0%,rgba(200,255,46,.14),transparent 62%),rgba(255,255,255,.025);text-align:center}
+.cta-box h2{margin-bottom:8px}
+.rel{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 8px}
+.rel a{border:1px solid var(--line);border-radius:999px;padding:8px 18px;font-size:.9rem;color:var(--muted)}
+.rel a:hover{border-color:var(--acc);color:var(--acc)}
+footer{border-top:1px solid var(--line);margin-top:44px;padding:28px 0 40px;color:var(--muted);font-size:.9rem}
+.flinks{display:flex;gap:18px;flex-wrap:wrap;margin-top:10px}
+.flinks a:hover{color:var(--acc)}
+.fab{position:fixed;bottom:18px;inset-inline-start:18px;z-index:60;box-shadow:0 14px 34px rgba(0,0,0,.5)}
+@media(max-width:640px){.nav nav{display:none}.fab{inset-inline:18px;justify-content:center}}
+
+.tool{border:1px solid var(--line);border-radius:22px;padding:24px;background:rgba(255,255,255,.025);margin:18px 0}
+.tool h2{margin-bottom:6px}.tool .sub{color:var(--muted);font-size:.95rem;margin-bottom:16px}
+.frow{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-bottom:12px}
+label.fl{display:block;font-size:.88rem;font-weight:800;color:var(--ink);margin-bottom:6px}
+input[type=text],input[type=url],input[type=tel],input[type=number],select,textarea{width:100%;background:#0b0912;border:1px solid var(--line);border-radius:12px;color:var(--ink);padding:12px 14px;font-family:inherit;font-size:1rem}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--acc);outline-offset:1px}
+input[type=range]{width:100%;accent-color:var(--acc)}
+input[type=color]{width:64px;height:44px;border:1px solid var(--line);border-radius:12px;background:#0b0912;padding:4px}
+button.btn{cursor:pointer;font-family:inherit;font-size:1rem}
+.out{background:#0b0912;border:1px dashed rgba(200,255,46,.4);border-radius:14px;padding:16px;margin-top:14px;word-break:break-word}
+.out:empty{display:none}
+.hook{display:flex;gap:10px;align-items:flex-start;justify-content:space-between;border-bottom:1px dashed rgba(255,255,255,.08);padding:10px 0}
+.hook:last-child{border-bottom:0}.hook p{margin:0;color:var(--ink)}
+.copyb{flex:none;background:transparent;border:1px solid var(--line);color:var(--acc);border-radius:999px;padding:6px 14px;font-family:inherit;font-weight:800;cursor:pointer}
+.copyb:hover{border-color:var(--acc)}
+canvas.qrc{background:#fff;border-radius:14px;max-width:280px;width:100%;height:auto;display:block;margin:0 auto}
+img.prev{max-width:100%;border-radius:14px;display:block;margin:10px auto}
+.stat{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;text-align:center}
+.stat b{font-size:1.3rem;color:var(--acc);display:block}
+.stat span{font-size:.85rem;color:var(--muted)}
+.tool-cta{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+.tool-cta p{margin:0;flex:1;min-width:200px}
+.lib-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:16px;margin:20px 0}
+.lib-card{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:rgba(255,255,255,.025);display:block;transition:.25s}
+.lib-card:hover{border-color:rgba(200,255,46,.55);transform:translateY(-3px)}
+.lib-card img{width:100%;height:auto;aspect-ratio:9/13;object-fit:cover;display:block}
+button.btn:disabled{opacity:.45;cursor:not-allowed}
+.lib-card.wide img{aspect-ratio:16/10}
+.lib-card .lc{padding:12px 14px}.lib-card b{display:block;line-height:1.6}
+.lib-card span{color:var(--muted);font-size:.85rem}
+.tag{display:inline-block;border:1px solid rgba(200,255,46,.45);color:var(--acc);border-radius:999px;padding:2px 12px;font-size:.8rem;font-weight:800;margin-bottom:8px}
+.work-hero{display:grid;grid-template-columns:minmax(0,360px) 1fr;gap:28px;align-items:start;margin:26px 0}
+.work-hero.wide{grid-template-columns:1fr}
+.work-hero img{width:100%;border-radius:20px;border:1px solid var(--line);display:block}
+@media(max-width:720px){.work-hero{grid-template-columns:1fr}.work-hero img{max-width:360px;margin:0 auto}}
+.font-card{border:1px solid var(--line);border-radius:18px;padding:20px;background:rgba(255,255,255,.025);margin:14px 0}
+.font-card .fp{font-size:2rem;line-height:1.7;min-height:3.4rem;word-break:break-word}
+.font-card .fm{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-top:10px;color:var(--muted);font-size:.9rem}
+.font-card .fm a{color:var(--acc);font-weight:800}
+
+.burger{display:none;font-size:1.55rem;background:none;border:0;color:var(--ink);cursor:pointer;line-height:1;padding:6px}
+@media(max-width:900px){.nav nav{display:none}.burger{display:block}
+header:has(nav.open){backdrop-filter:none;-webkit-backdrop-filter:none;background:transparent;border-color:transparent;box-shadow:none}
+.nav nav.open{display:flex;flex-wrap:nowrap;position:fixed;inset:0;z-index:60;flex-direction:column;align-items:center;justify-content:safe center;gap:1.05rem;background:rgba(8,7,12,.985);font-size:1.3rem;font-weight:800;color:var(--ink);overflow-y:auto;padding:96px 20px 44px}
+.logo,.burger,.nav>.btn{position:relative;z-index:61}}
+@media(max-width:640px){.nav>.btn{display:none}}
+.nav nav{gap:11px;font-size:.85rem}.nav>.btn{white-space:nowrap;padding:10px 18px}.logo{white-space:nowrap}
+@media(min-width:1100px){header .wrap{max-width:1180px}}
+</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3476M00YE2"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-3476M00YE2");document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a||typeof gtag!=="function")return;var h=a.getAttribute("href")||"";var p={link_url:h,link_text:(a.textContent||"").trim().slice(0,80),page_path:location.pathname};if(h.indexOf("wa.me/")>-1){gtag("event","whatsapp_click",p);gtag("event","generate_lead",p)}else if(a.classList.contains("btn")){gtag("event","cta_click",p)}else if(/^https?:/.test(h)&&h.indexOf(location.host)===-1){gtag("event","outbound_click",p)}})</script>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="/en/">OWL<i>V</i>VL</a>
+<nav><a href="/en/#work">Our Work</a><a href="/en/library/">Work Library</a><a href="/en/services/">Services</a><a href="/en/tools/">Free Tools</a><a href="/en/try/">Try It Live</a><a href="/en/blog/">Articles</a><a href="/en/me/">About Magdy</a><a href="/tools/" hreflang="ar" lang="ar">العربية</a></nav><button class="burger" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+<a class="btn btn-acc" href="https://wa.me/201027745990?text=Hi%20OWLVVL%2C%20I%20came%20from%20your%20free%20tools%20and%20want%20the%20full%20work%20for%20my%20brand" target="_blank" rel="noopener">Free Sample</a>
+</div></header>
+<main class="wrap">
+
+<div class="crumb"><a href="/en/">OWLVVL</a> → Free Tools</div>
+<div class="hero">
+<div class="kicker">Free tools — no sign-up</div>
+<h1>Small tools <span class="hl">that finish</span> everyday work</h1>
+<p class="lead">Five tools that run right in your browser: your files and data never leave your device, and there is no account or subscription. Try one, download the result — and if you want the full work done for your brand, message us on WhatsApp.</p>
+<div class="rel"><a href="#qr">Menu QR Generator</a><a href="#compress">Image Compressor</a><a href="#price">Price Calculator</a><a href="#hooks">Reel Hook Generator</a><a href="#walink">WhatsApp Order Link</a></div>
+</div>
+
+<section class="tool" id="qr">
+<h2>QR Generator for Menus & Links</h2>
+<p class="sub">Paste your menu, store or page link and get a QR code ready to print on tables, counters or packaging.</p>
+<div class="frow">
+<div><label class="fl" for="qr-url">Link</label><input type="url" id="qr-url" placeholder="https://example.com/menu" dir="ltr"></div>
+<div><label class="fl" for="qr-color">Code colour</label><input type="color" id="qr-color" value="#141a05"></div>
+</div>
+<button class="btn btn-acc" id="qr-go" type="button">Create QR</button>
+<button class="btn btn-ghost" id="qr-dl" type="button" disabled>Download PNG</button>
+<div class="out" id="qr-out" aria-live="polite"></div>
+<div class="tool-cta"><p><b>No digital menu yet?</b> We build you an interactive menu guests order from on WhatsApp.</p><a class="btn btn-ghost" href="/en/digital-menu/">See the Menu Service</a><a class="btn btn-acc" href="https://wa.me/201027745990?text=Hi%20OWLVVL%2C%20I%20came%20from%20your%20free%20tools%20and%20want%20the%20full%20work%20for%20my%20brand" target="_blank" rel="noopener">Order Your Menu</a></div>
+</section>
+
+<section class="tool" id="compress">
+<h2>Image Compressor for WhatsApp & Instagram</h2>
+<p class="sub">Shrink a product photo before sending or uploading it, without ruining how it looks. The image is processed on your device only.</p>
+<div class="frow">
+<div><label class="fl" for="cp-file">Choose Image</label><input type="file" id="cp-file" accept="image/*"></div>
+<div><label class="fl" for="cp-q">Quality: <span id="cp-qv">80</span>%</label><input type="range" id="cp-q" min="30" max="95" value="80"></div>
+<div><label class="fl" for="cp-w">Max width (px)</label><input type="number" id="cp-w" value="1600" min="200" max="4000"></div>
+</div>
+<button class="btn btn-acc" id="cp-go" type="button">Compress Image</button>
+<a class="btn btn-ghost" id="cp-dl" download="owlvvl-compressed.jpg" hidden>Download Compressed Image</a>
+<div class="out" id="cp-out" aria-live="polite"></div>
+<div class="tool-cta"><p><b>Do your product photos need to look better first?</b> We prepare product and store imagery that sells.</p><a class="btn btn-ghost" href="/en/store-website-design/">Store & Website Design</a><a class="btn btn-acc" href="https://wa.me/201027745990?text=Hi%20OWLVVL%2C%20I%20came%20from%20your%20free%20tools%20and%20want%20the%20full%20work%20for%20my%20brand" target="_blank" rel="noopener">WhatsApp Us</a></div>
+</section>
+
+<section class="tool" id="price">
+<h2>Product Selling-Price Calculator</h2>
+<p class="sub">Enter your product cost and the margin you want; we calculate the selling price after fees and discount — so you never sell at a loss without noticing.</p>
+<div class="frow">
+<div><label class="fl" for="pr-cost">Product cost</label><input type="number" id="pr-cost" min="0" step="any" placeholder="e.g. 100"></div>
+<div><label class="fl" for="pr-margin">Margin %</label><input type="number" id="pr-margin" min="0" step="any" value="40"></div>
+<div><label class="fl" for="pr-fee">Platform & payment fees %</label><input type="number" id="pr-fee" min="0" step="any" value="0"></div>
+<div><label class="fl" for="pr-disc">Discount you will offer %</label><input type="number" id="pr-disc" min="0" max="90" step="any" value="0"></div>
+<div><label class="fl" for="pr-cur">Currency</label><select id="pr-cur"><option>EGP</option><option>AED</option><option>SAR</option><option>KWD</option></select></div>
+</div>
+<button class="btn btn-acc" id="pr-go" type="button">Calculate Selling Price</button>
+<div class="out" id="pr-out" aria-live="polite"></div>
+<div class="tool-cta"><p><b>Want a store that sells at these prices properly?</b> We build fast Shopify stores in your brand identity.</p><a class="btn btn-ghost" href="/en/shopify-store/">Shopify Stores</a><a class="btn btn-acc" href="https://wa.me/201027745990?text=Hi%20OWLVVL%2C%20I%20came%20from%20your%20free%20tools%20and%20want%20the%20full%20work%20for%20my%20brand" target="_blank" rel="noopener">WhatsApp Us</a></div>
+</section>
+
+<section class="tool" id="hooks">
+<h2>Ad Reel Hook Generator</h2>
+<p class="sub">The hook is the first line of the reel — it decides whether the viewer stays or scrolls. Enter your product and get ready-made openings in your dialect.</p>
+<div class="frow">
+<div><label class="fl" for="hk-prod">Product or service</label><input type="text" id="hk-prod" placeholder="e.g. Beef burger"></div>
+<div><label class="fl" for="hk-aud">Audience</label><input type="text" id="hk-aud" placeholder="e.g. Restaurant owners"></div>
+<div><label class="fl" for="hk-pain">Problem it solves</label><input type="text" id="hk-pain" placeholder="e.g. Orders get lost on the phone"></div>
+<div><label class="fl" for="hk-dialect">Dialect</label><select id="hk-dialect"><option value="eg">Egyptian</option><option value="gulf">Gulf</option><option value="fusha">Simple MSA</option></select></div>
+</div>
+<button class="btn btn-acc" id="hk-go" type="button">Generate Hooks</button>
+<div class="out" id="hk-out" aria-live="polite"></div>
+<div class="tool-cta"><p><b>The hook is only the start.</b> The full reel is story, motion and a voice in your audience's dialect — that is our work.</p><a class="btn btn-ghost" href="/en/ai-reels-ads/">AI Reels & Ads</a><a class="btn btn-acc" href="https://wa.me/201027745990?text=Hi%20OWLVVL%2C%20I%20came%20from%20your%20free%20tools%20and%20want%20the%20full%20work%20for%20my%20brand" target="_blank" rel="noopener">Order Your Reel</a></div>
+</section>
+
+<section class="tool" id="walink">
+<h2>WhatsApp Order Link Generator</h2>
+<p class="sub">Create a link that opens WhatsApp to your number with a ready message. Put it in Instagram, your menu or your ad — customers tap and send.</p>
+<div class="frow">
+<div><label class="fl" for="wl-phone">WhatsApp number with country code</label><input type="tel" id="wl-phone" placeholder="2010xxxxxxxx" dir="ltr"></div>
+<div><label class="fl" for="wl-msg">Ready message</label><input type="text" id="wl-msg" placeholder="I want to order from the menu"></div>
+</div>
+<button class="btn btn-acc" id="wl-go" type="button">Create Link</button>
+<div class="out" id="wl-out" aria-live="polite"></div>
+<div class="tool-cta"><p><b>Want orders to arrive organised?</b> Menus and stores wired to WhatsApp from the first tap.</p><a class="btn btn-ghost" href="/en/digital-menu/">Digital Restaurant Menu</a><a class="btn btn-acc" href="https://wa.me/201027745990?text=Hi%20OWLVVL%2C%20I%20came%20from%20your%20free%20tools%20and%20want%20the%20full%20work%20for%20my%20brand" target="_blank" rel="noopener">WhatsApp Us</a></div>
+</section>
+
+<section>
+<h2>More Tools & Content</h2>
+<div class="rel"><a href="/en/library/">Work Library</a><a href="/en/fonts/">Arabic Fonts With Live Preview</a><a href="/en/ai-tools-guide/">AI Tools Guide for Restaurants & Brands</a><a href="/en/blog/">Articles & Guides</a><a href="/en/services/">All Services</a></div>
+</section>
+<script defer src="/assets/qr.min.js"></script>
+<script>
+(function(){
+"use strict";
+function $(id){return document.getElementById(id)}
+function copyBtn(text){var b=document.createElement('button');b.type='button';b.className='copyb';b.textContent='Copy';b.onclick=function(){navigator.clipboard&&navigator.clipboard.writeText(text);b.textContent='Copied ✓';setTimeout(function(){b.textContent='Copy'},1600)};return b}
+/* QR */
+var qrCanvas=null;
+$('qr-go').onclick=function(){
+ var url=$('qr-url').value.trim(),out=$('qr-out');
+ if(!url){out.textContent='Paste the link first.';return}
+ if(!/^https?:\/\//i.test(url))url='https://'+url;
+ try{
+  var q=qrcode(0,'M');q.addData(url);q.make();
+  var n=q.getModuleCount(),size=720,cell=size/(n+8);
+  qrCanvas=document.createElement('canvas');qrCanvas.width=size;qrCanvas.height=size;qrCanvas.className='qrc';
+  var c=qrCanvas.getContext('2d');c.fillStyle='#ffffff';c.fillRect(0,0,size,size);c.fillStyle=$('qr-color').value;
+  for(var r=0;r<n;r++)for(var col=0;col<n;col++)if(q.isDark(r,col))c.fillRect((col+4)*cell,(r+4)*cell,Math.ceil(cell),Math.ceil(cell));
+  out.innerHTML='';out.appendChild(qrCanvas);
+  var p=document.createElement('p');p.style.textAlign='center';p.textContent='Scan it with your phone camera and confirm it opens the right link before printing.';out.appendChild(p);
+  $('qr-dl').disabled=false;
+ }catch(e){out.textContent='That link is too long for one code — shorten it and try again.'}
+};
+$('qr-dl').onclick=function(){if(!qrCanvas)return;var a=document.createElement('a');a.download='owlvvl-qr.png';a.href=qrCanvas.toDataURL('image/png');a.click()};
+/* Compressor */
+$('cp-q').oninput=function(){$('cp-qv').textContent=this.value};
+$('cp-go').onclick=function(){
+ var f=$('cp-file').files[0],out=$('cp-out');
+ if(!f){out.textContent='Choose an image first.';return}
+ var img=new Image(),url=URL.createObjectURL(f);
+ img.onload=function(){
+  var maxW=parseInt($('cp-w').value,10)||1600,scale=Math.min(1,maxW/img.naturalWidth);
+  var cv=document.createElement('canvas');cv.width=Math.round(img.naturalWidth*scale);cv.height=Math.round(img.naturalHeight*scale);
+  cv.getContext('2d').drawImage(img,0,0,cv.width,cv.height);
+  var q=parseInt($('cp-q').value,10)/100;
+  function attempt(qq,done){
+   cv.toBlob(function(webp){
+    cv.toBlob(function(jpeg){
+     var blob=(webp&&webp.type==='image/webp'&&(!jpeg||webp.size<=jpeg.size))?webp:jpeg;
+     if(blob.size>=f.size&&qq>0.45)attempt(qq-0.2,done);else done(blob);
+    },'image/jpeg',qq);
+   },'image/webp',qq);
+  }
+  attempt(q,function(blob){
+   URL.revokeObjectURL(url);
+   var dl=$('cp-dl');dl.href=URL.createObjectURL(blob);dl.hidden=false;
+   dl.download='owlvvl-compressed.'+(blob.type==='image/webp'?'webp':'jpg');
+   var kb=function(x){return (x/1024).toFixed(0)+' KB'};
+   var pct=Math.max(0,Math.round((1-blob.size/f.size)*100));
+   out.innerHTML='<div class="stat"><div><b>'+kb(f.size)+'</b><span>Before</span></div><div><b>'+kb(blob.size)+'</b><span>After</span></div><div><b>'+pct+'%</b><span>Lighter</span></div><div><b>'+cv.width+'×'+cv.height+'</b><span>Size</span></div></div>';
+   var p=document.createElement('img');p.className='prev';p.src=dl.href;p.alt='Compressed image preview';out.appendChild(p);
+   if(blob.size>=f.size){var w=document.createElement('p');w.style.textAlign='center';w.textContent='This image is already well compressed — reduce the width to shrink it further.';out.appendChild(w)}
+  });
+ };
+ img.onerror=function(){out.textContent='That file is not an image we can read.'};
+ img.src=url;
+};
+/* Price */
+$('pr-go').onclick=function(){
+ var cost=parseFloat($('pr-cost').value),m=parseFloat($('pr-margin').value)||0,fee=parseFloat($('pr-fee').value)||0,disc=parseFloat($('pr-disc').value)||0,cur=$('pr-cur').value,out=$('pr-out');
+ if(!(cost>0)){out.textContent='Enter the product cost first.';return}
+ var target=cost*(1+m/100);
+ var denom=(1-fee/100)*(1-disc/100);
+ if(denom<=0){out.textContent='Fees plus discount exceed 100% — check the numbers.';return}
+ var list=target/denom,afterDisc=list*(1-disc/100),fees=afterDisc*fee/100,profit=afterDisc-fees-cost;
+ var fmt=function(x){return x.toLocaleString('en-US',{maximumFractionDigits:2})+' '+cur};
+ out.innerHTML='<div class="stat"><div><b>'+fmt(list)+'</b><span>List price before discount</span></div><div><b>'+fmt(afterDisc)+'</b><span>Customer pays</span></div><div><b>'+fmt(profit)+'</b><span>Your profit after fees</span></div></div><p style="text-align:center;margin-top:10px">Round the price to a customer-friendly number, and make sure the profit still works after shipping and packaging.</p>';
+};
+/* Hooks */
+var T={
+eg:['وقف! قبل ما تشتري {p}، اسمع دي.','{a}… المشكلة مش فيكم، المشكلة في {pain}.','جربت كل حاجة ولسه {pain}؟ الحل أبسط مما تتخيل.','ده مش إعلان، دي تجربة حقيقية مع {p}.','لو {pain} بيضايقك everyday work، الفيديو ده ليك.','٣ ثواني بس وهتفهم ليه {p} مختلف.','الغلطة اللي بتكلف {a} فلوس كل شهر… وعلاجها {p}.','اسأل نفسك: ليه لسه مستحمل {pain}؟'],
+gulf:['وقف شوي! قبل ما تطلب {p}، اسمع هالكلام.','{a}… المشكلة مو فيكم، المشكلة في {pain}.','جرّبت كل شي ولسه {pain}؟ الحل أبسط مما تتوقع.','هذا مو إعلان، هذه تجربة حقيقية مع {p}.','إذا {pain} يضايقك everyday work، هالفيديو لك.','ثلاث ثواني بس وبتفهم ليش {p} مختلف.','الغلطة اللي تكلّف {a} كل شهر… وعلاجها {p}.','اسأل نفسك: ليش لسه متحمل {pain}؟'],
+fusha:['توقف! قبل أن تشتري {p}، اسمع هذا.','{a}… المشكلة ليست فيكم، المشكلة في {pain}.','جرّبت كل شيء وما زال {pain}؟ الحل أبسط مما تتخيل.','هذا ليس إعلاناً، هذه تجربة حقيقية مع {p}.','إذا كان {pain} يزعجك everyday work، فهذا الفيديو لك.','ثلاث ثوانٍ فقط وستفهم لماذا {p} مختلف.','الخطأ الذي يكلّف {a} كل شهر… وعلاجه {p}.','اسأل نفسك: لماذا ما زلت تتحمل {pain}؟']};
+$('hk-go').onclick=function(){
+ var p=$('hk-prod').value.trim(),a=$('hk-aud').value.trim()||'everyone',pain=$('hk-pain').value.trim()||'this problem',out=$('hk-out');
+ if(!p){out.textContent='Enter the product or service first.';return}
+ var list=T[$('hk-dialect').value].slice().sort(function(){return Math.random()-.5}).slice(0,6);
+ out.innerHTML='';
+ list.forEach(function(t){
+  var txt=t.replace(/\{p\}/g,p).replace(/\{a\}/g,a).replace(/\{pain\}/g,pain);
+  var row=document.createElement('div');row.className='hook';
+  var par=document.createElement('p');par.textContent=txt;
+  row.appendChild(par);row.appendChild(copyBtn(txt));out.appendChild(row);
+ });
+};
+/* WA link */
+$('wl-go').onclick=function(){
+ var phone=$('wl-phone').value.replace(/[^0-9]/g,''),msg=$('wl-msg').value.trim(),out=$('wl-out');
+ if(phone.length<10){out.textContent='اكتب الرقم بكود الدولة، من غير + أو أصفار في الأول.';return}
+ var link='https://wa.me/'+phone+(msg?'?text='+encodeURIComponent(msg):'');
+ out.innerHTML='';
+ var row=document.createElement('div');row.className='hook';
+ var par=document.createElement('p');par.dir='ltr';par.style.textAlign='left';par.textContent=link;
+ var open=document.createElement('a');open.className='copyb';open.textContent='جرّبه';open.href=link;open.target='_blank';open.rel='noopener';
+ row.appendChild(par);row.appendChild(copyBtn(link));row.appendChild(open);out.appendChild(row);
+};
+})();
+</script>
+
+</main>
+<footer><div class="wrap">
+<div class="logo">OWL<i>V</i>VL</div>
+<div>© 2026 OWLVVL — AI creative studio for brands in Egypt and the Gulf.</div>
+<div class="flinks"><a href="/en/">Home</a><a href="/en/services/">Services</a><a href="/en/library/">Work Library</a><a href="/en/tools/">Free Tools</a><a href="/en/try/">Try It Live</a><a href="/en/fonts/">Arabic Fonts</a><a href="/en/ai-tools-guide/">AI Tools Guide</a><a href="/en/blog/">Articles</a><a href="/en/me/">Who's Behind OWLVVL</a><a href="/en/#work">Our Work</a><a href="https://wa.me/201027745990?text=Hi%20OWLVVL%2C%20I%20came%20from%20your%20free%20tools%20and%20want%20the%20full%20work%20for%20my%20brand" target="_blank" rel="noopener">WhatsApp</a></div>
+</div></footer>
+<a class="fab btn btn-acc" href="https://wa.me/201027745990?text=Hi%20OWLVVL%2C%20I%20came%20from%20your%20free%20tools%20and%20want%20the%20full%20work%20for%20my%20brand" target="_blank" rel="noopener">Want the full work done? WhatsApp us</a>
+<script>(function(){var b=document.querySelector('.burger'),n=document.querySelector('.nav nav');if(!b||!n)return;b.addEventListener('click',function(){var o=n.classList.toggle('open');b.textContent=o?'✕':'☰';b.setAttribute('aria-expanded',o)});n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.textContent='☰'}})})();</script></body>
+</html>
