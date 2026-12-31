@@ -486,7 +486,7 @@ section:not(.hero){content-visibility:auto;contain-intrinsic-size:auto 900px}bod
 
 <style>
 /* ===== MAWAEEN INSTAGRAM PROOF 2026-12-29 — compact content engine ===== */
-.ig-proof{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:14px;margin:0 auto 20px;padding:15px 17px;overflow:hidden;border:1px solid rgba(246,223,174,.3);border-radius:18px;background:radial-gradient(circle at 88% 0,rgba(214,41,118,.28),transparent 42%),radial-gradient(circle at 8% 110%,rgba(250,126,30,.24),transparent 45%),linear-gradient(135deg,rgba(255,247,233,.1),rgba(255,255,255,.025));color:#fff7e9;text-decoration:none;box-shadow:inset 0 1px 0 rgba(255,255,255,.09);transition:transform .35s cubic-bezier(.2,1.4,.3,1),border-color .25s ease}
+.ig-proof{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:14px;margin:0 auto 20px;padding:15px 17px;overflow:hidden;border:1px solid rgba(246,223,174,.3);border-radius:18px;background:radial-gradient(circle at 88% 0,rgba(214,41,118,.28),transparent 42%),radial-gradient(circle at 8% 110%,rgba(250,126,30,.24),transparent 45%),linear-gradient(135deg,rgba(255,247,233,.1),rgba(255,255,255,.025));color:#fff7e9;text-decoration:none;box-shadow:inset 0 1px 0 rgba(255,255,255,.09);transition:transform .35s cubic-bezier(.2,1.4,.3,1),border-color .25s ease}
 .ig-proof::after{content:"";position:absolute;inset:auto -20% -72% 35%;height:90px;background:linear-gradient(90deg,transparent,rgba(200,255,46,.14),transparent);transform:rotate(-8deg);pointer-events:none}
 .ig-proof:hover{transform:translateY(-2px);border-color:rgba(246,223,174,.58)}
 .ig-ring{position:relative;z-index:1;width:52px;height:52px;display:grid;place-items:center;border-radius:17px;background:linear-gradient(145deg,#feda75,#fa7e1e 32%,#d62976 62%,#962fbf 86%,#4f5bd5);box-shadow:0 10px 24px rgba(214,41,118,.28)}
@@ -496,10 +496,6 @@ section:not(.hero){content-visibility:auto;contain-intrinsic-size:auto 900px}bod
 .ig-copy b{display:block;font-size:1rem;line-height:1.45}
 .ig-copy b span{color:#f6dfae;direction:ltr;unicode-bidi:isolate}
 .ig-copy p{margin:2px 0 0;color:#eadfc9;font-size:.82rem;line-height:1.65}
-.ig-stats{position:relative;z-index:1;display:grid;grid-template-columns:auto auto;gap:7px;text-align:center}
-.ig-stats span{min-width:76px;padding:8px 10px;border:1px solid rgba(255,255,255,.14);border-radius:13px;background:rgba(20,10,5,.34)}
-.ig-stats b{display:block;color:#fff;font-size:1rem;line-height:1.2;font-variant-numeric:tabular-nums}
-.ig-stats small{display:block;margin-top:2px;color:#e9ddc4;font-size:.66rem}
 .ig-work{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .ig-work i{padding:3px 8px;border-radius:999px;background:rgba(255,247,233,.1);color:#f6dfae;font-size:.68rem;font-style:normal;font-weight:800}
 @media(max-width:900px){
@@ -507,8 +503,6 @@ section:not(.hero){content-visibility:auto;contain-intrinsic-size:auto 900px}bod
   .ig-ring{width:44px;height:44px;border-radius:14px}
   .ig-ring::before{width:21px;height:21px;border-width:2.5px;border-radius:7px}
   .ig-copy b{font-size:.92rem}.ig-copy p{font-size:.76rem;line-height:1.6}
-  .ig-stats{grid-column:1/-1;grid-template-columns:1fr 1fr}
-  .ig-stats span{min-width:0;padding:7px 8px}
   .ig-work{display:none}
 }
 @media(prefers-reduced-motion:reduce){.ig-proof{transition:none}.ig-proof:hover{transform:none}}
@@ -528,8 +522,8 @@ section:not(.hero){content-visibility:auto;contain-intrinsic-size:auto 900px}bod
   <div class="wrap nav">
     <a href="#top" class="logo" aria-label="OWLVVL"><svg class="lm" viewBox="0 0 921 513" aria-hidden="true"><use href="#owl"/></svg><span>OWL<i>V</i>VL</span></a>
     <nav class="links" id="lnk">
-      <a href="#cases">دراسات حالة</a>
-      <a href="#work">أعمالنا</a>
+      <a href="#cases">من أعمالنا</a>
+      <a href="#work">ريلزنا</a>
       <a href="#services">الخدمات</a>
       <a href="#offer">العرض</a>
       <a href="#faq">أسئلة شائعة</a>
@@ -547,7 +541,7 @@ section:not(.hero){content-visibility:auto;contain-intrinsic-size:auto 900px}bod
         <h1 class="rv d1"><span class="word">نصنع</span> <span class="word glow title-grad">حضوراً</span> <span class="word">يُلاحَظ</span><br><span class="word stroke" style="animation-delay:.55s">في كل شاشة</span></h1>
         <p class="lead rv d2">استوديو إبداعي متكامل لبراندك: سوشيال ميديا وتصميم وإعلانات ومواقع وتصوير منتجات وريلز بالذكاء الاصطناعي — حضور واحد بهوية واحدة، لبراندات مصر والخليج.</p>
         <div class="hero-cta rv d3">
-          <a href="#work" class="btn btn-acc">شوف أعمالنا ↓</a>
+          <a href="#cases" class="btn btn-acc">شوف أعمالنا ↓</a>
           <a href="https://wa.me/201027745990?text=%D8%B9%D9%8A%D9%86%D8%A9" target="_blank" rel="noopener" class="btn btn-ghost">اطلب عينتك على واتساب</a>
         </div>
  <div class="chips rv d3"><span>سوشيال ميديا</span><span>تصميم وهوية</span><span>إعلانات</span><span>مواقع ومتاجر</span><span>تصوير منتجات</span><span>ريلز AI</span></div>
@@ -565,19 +559,19 @@ section:not(.hero){content-visibility:auto;contain-intrinsic-size:auto 900px}bod
 <section id="cases" class="flagship-sec">
   <div class="wrap">
     <div class="sec-head rv">
-      <div class="sec-label en">/ case study</div>
-      <h2>دراسة حالة: متجر ضيافة إماراتي</h2>
+      <div class="sec-label en">/ our work</div>
+      <h2>من أعمالنا: متجر ضيافة إماراتي</h2>
       <p>إيه اللي نفذناه لمواعين الملكية في أبوظبي، وإيه اللي استلمه العميل فعلاً — من إعادة بناء المتجر لتصوير المنتجات والمحتوى.</p>
     </div>
     <article class="flagship rv" id="mawaeen">
       <div class="flag-media">
-        <figure class="flag-main"><img loading="lazy" src="assets/img01.webp" alt="موكاب حقيقي لمتجر مواعين الملكية على الكمبيوتر والموبايل بهوية الغروب الصحراوي العربية" width="1600" height="1040" decoding="async"><figcaption>المتجر على اللابتوب والتابلت والموبايل — هوية واحدة</figcaption></figure>
+        <figure class="flag-main"><img loading="lazy" src="assets/img27.webp" alt="موك أب موبايل بشاشات حقيقية من متجر مواعين الملكية: الصفحة الرئيسية وقسم أطقم السفرة بهوية تراكوتا ودهبي" width="1200" height="750" decoding="async"><figcaption>المتجر على الموبايل — الرئيسية وأطقم السفرة بهوية واحدة</figcaption></figure>
       </div>
       <div class="flag-body">
         <div class="flag-kicker">Shopify · عربي أولاً · أبوظبي</div>
         <h3>إعادة بناء متجر Shopify بهوية واحدة</h3>
         <p class="flag-short">متجر عربي وإنجليزي، وكل محتوى إنستجرام مواعين — صور وريلز وفيديوهات AI — من تنفيذنا.</p>
-        <div class="psi-proof" aria-label="نتيجة Google PageSpeed لمتجر مواعين: الموبايل 100 في الأداء وإمكانية الوصول وأفضل الممارسات وSEO، والكمبيوتر 100 في كل النتائج">
+        <div class="psi-proof" aria-label="نتيجة Google PageSpeed لمتجر مواعين: موبايل وديسكتوب 100 في الأداء وإمكانية الوصول وأفضل الممارسات وSEO">
           <div class="psi-head"><span class="psi-mark" aria-hidden="true">G</span><span><b>Google PageSpeed</b><small>نتيجة حقيقية للمتجر اللايف</small></span><span class="psi-device">موبايل وديسكتوب</span></div>
           <div class="psi-scores" dir="ltr">
             <span><i>100</i><small>Performance</small></span>
@@ -585,7 +579,6 @@ section:not(.hero){content-visibility:auto;contain-intrinsic-size:auto 900px}bod
             <span><i>100</i><small>Best Practices</small></span>
             <span><i>100</i><small>SEO</small></span>
           </div>
-          <div class="psi-desktop"><span>الديسكتوب</span><b dir="ltr">100</b><span>في كل النتائج</span></div>
         </div>
 
         <a class="ig-proof" href="https://www.instagram.com/mawaeen.group/" target="_blank" rel="noopener" aria-label="شاهد إنستجرام مواعين الملكية، كل الصور والريلز وفيديوهات الذكاء الاصطناعي من تنفيذ OWLVVL">
@@ -594,10 +587,6 @@ section:not(.hero){content-visibility:auto;contain-intrinsic-size:auto 900px}bod
             <b>محتوى إنستجرام كامل من تنفيذنا <span>@mawaeen.group</span></b>
             <p>كل الصور والريلز وفيديوهات الـAI على الحساب شغل OWLVVL.</p>
             <span class="ig-work"><i>صور</i><i>ريلز</i><i>فيديوهات AI</i><i>هوية واحدة</i></span>
-          </span>
-          <span class="ig-stats">
-            <span><b dir="ltr">16,922</b><small>متابع</small></span>
-            <span><b dir="ltr">384</b><small>منشور</small></span>
           </span>
         </a>
         <ul class="flag-list">
@@ -624,22 +613,38 @@ section:not(.hero){content-visibility:auto;contain-intrinsic-size:auto 900px}bod
         </div>
       </div>
     </article>
-    <article class="montato-strip rv" id="montato">
-      <img loading="lazy" src="assets/img08.webp" alt="طقم مجوهرات MONTATO على مخمل كحلي" width="360" height="450" decoding="async">
-      <div>
-        <div class="flag-kicker">دراسة حالة · إكسسوارات ومجوهرات</div>
+    <style>
+    /* MONTATO CASE CARD 2026-12-31 — approved mockup, compact like menu/AM8, navy/gold identity */
+    .montato-case{border-color:rgba(232,201,127,.45);background:linear-gradient(160deg,#101736 0%,#0a0f24 55%,#0b0914 130%)}
+    .montato-case .menu-case-media{border-color:rgba(232,201,127,.45);box-shadow:0 18px 40px rgba(0,0,0,.5),0 0 0 6px rgba(232,201,127,.07);background:#0a0f24}
+    .montato-case .menu-case-media img{object-fit:contain;object-position:center}
+    .montato-case .menu-case-kicker{color:#e8c97f}
+    .montato-case .menu-case-body:before{border-top-color:rgba(232,201,127,.4)}
+    .montato-case h3{color:#fff7e9}
+    .montato-case .menu-case-lead{color:#ddd6ea}
+    .montato-case .menu-case-stats span{background:rgba(232,201,127,.08);border:1px solid rgba(232,201,127,.25)}
+    .montato-case .menu-case-stats b{color:#e8c97f}
+    .montato-case .menu-case-stats small{color:#cfc7e0}
+    .montato-case .menu-case-try{background:#fff7e9;color:#101736;border-color:#fff7e9}
+    .montato-case .menu-case-cta .btn-acc{background:#e8c97f;color:#101736;border-color:#e8c97f}
+    </style>
+    <article class="menu-case montato-case rv" id="montato">
+      <figure class="menu-case-media"><img loading="lazy" src="assets/img29.webp" alt="موك أب موبايل بشاشات حقيقية من عرض إكسسوارات MONTATO: الصفحة الرئيسية وقسم الأطقم بهوية كحلي ودهبي" width="1200" height="750" decoding="async"></figure>
+      <div class="menu-case-body">
+        <div class="menu-case-kicker"><span>من أعمالنا</span><i></i><span>إكسسوارات ومجوهرات</span></div>
         <h3><span dir="ltr">MONTATO</span> — القطعة التي لا تُرى، لا تُطلب</h3>
-        <p>تصوير 3 أطقم وريلز تُظهر بريق الحجر ومعاينة إنستجرام بهوية واحدة.</p>
-      </div>
-      <div class="montato-cta">
-        <a class="btn btn-ghost" href="https://owlvvl.github.io/montato-portfolio/#sets" target="_blank" rel="noopener">شوف العرض الكامل ↗</a>
-        <a class="btn btn-acc" href="https://wa.me/201027745990?text=%D8%B9%D9%8A%D9%86%D8%A9%20%E2%80%94%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%B9%D8%B1%D8%B6%20%D8%A5%D9%83%D8%B3%D8%B3%D9%88%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%B2%D9%8A%20MONTATO" target="_blank" rel="noopener">عايز قطعتك تتشاف كده؟ ابعت «عينة»</a>
+        <p class="menu-case-lead">تصوير 3 أطقم وريلز تُظهر بريق الحجر ومعاينة إنستجرام بهوية واحدة.</p>
+        <div class="menu-case-stats"><span><b>3</b><small>أطقم</small></span><span><b>ريلز</b><small>بريق الحجر</small></span><span><b>هوية</b><small>واحدة</small></span></div>
+        <div class="menu-case-cta">
+          <a class="btn menu-case-try" href="https://owlvvl.github.io/montato-portfolio/#sets" target="_blank" rel="noopener">شوف العرض الكامل ↗</a>
+          <a class="btn btn-acc" href="https://wa.me/201027745990?text=%D8%B9%D9%8A%D9%86%D8%A9%20%E2%80%94%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%B9%D8%B1%D8%B6%20%D8%A5%D9%83%D8%B3%D8%B3%D9%88%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%B2%D9%8A%20MONTATO" target="_blank" rel="noopener">عايز قطعتك تتشاف كده؟ ابعت «عينة»</a>
+        </div>
       </div>
     </article>
     <article class="menu-case rv" id="menu-demo">
       <figure class="menu-case-media"><img loading="lazy" src="assets/img25.webp" alt="موك أب موبايل بشاشات حقيقية من منيو لفّة وفرن التفاعلي: الأقسام وجهّز طلبك بنفسك" width="1600" height="760" decoding="async"></figure>
       <div class="menu-case-body">
-        <div class="menu-case-kicker"><span>دراسة حالة</span><i></i><span>منيو تفاعلي</span></div>
+        <div class="menu-case-kicker"><span>من أعمالنا</span><i></i><span>منيو تفاعلي</span></div>
         <h3>لفّة وفرن</h3>
         <p class="menu-case-lead">منيو يجهّز الطلب قدام العميل — يختار، والطبقة تنزل على الأكلة لحظياً.</p>
         <div class="menu-case-stats"><span><b>72</b><small>صنف</small></span><span><b>6</b><small>أقسام</small></span><span><b>طبقة</b><small>فوق طبقة</small></span></div>
@@ -663,9 +668,9 @@ section:not(.hero){content-visibility:auto;contain-intrinsic-size:auto 900px}bod
     .am8-case .menu-case-cta .btn-acc{background:#ff5800;color:#fff;border-color:#ff5800}
     </style>
     <article class="menu-case am8-case rv" id="am8">
-      <figure class="menu-case-media"><img loading="lazy" src="assets/img26.webp" alt="موك أب موبايل بشاشات حقيقية من متجر AM8 للملابس الرجالية: الصفحة الرئيسية ولوحة ركّب طقمك" width="1200" height="570" decoding="async"></figure>
+      <figure class="menu-case-media"><img loading="lazy" src="assets/img28.webp" alt="موك أب موبايل بشاشات حقيقية من متجر AM8 للملابس الرجالية: الصفحة الرئيسية ولوحة ركّب طقمك" width="1200" height="750" decoding="async"></figure>
       <div class="menu-case-body">
-        <div class="menu-case-kicker"><span>دراسة حالة</span><i></i><span>متجر ملابس رجالي</span></div>
+        <div class="menu-case-kicker"><span>من أعمالنا</span><i></i><span>متجر ملابس رجالي</span></div>
         <h3><span dir="ltr">AM8</span> — البس تقيل</h3>
         <p class="menu-case-lead">متجر ملابس بهوية سوداء وبرتقالية: ركّب طقمك قطعة قطعة، اعرف مقاسك، وشارك طقمك مع صحابك قبل ما تطلب واتساب.</p>
         <div class="menu-case-stats"><span><b>42</b><small>قطعة</small></span><span><b>8</b><small>أقسام</small></span><span><b>طقمك</b><small>ركّبه بنفسك</small></span></div>
@@ -705,8 +710,8 @@ section:not(.hero){content-visibility:auto;contain-intrinsic-size:auto 900px}bod
       <p>كل اللي براندك محتاجه في مكان واحد — وتركيزنا الأقوى متاجر <span dir="ltr">Shopify</span> المتقدمة: تصميم وتركيب وصور منتجات ومتابعة وتطوير. خد خدمة واحدة أو المنظومة كاملة.</p>
     </div>
     <div class="cards">
-      <div class="card rv"><span class="n">01</span><div class="ic">📱</div><h3>إدارة سوشيال ميديا</h3><p>تقويم محتوى وكتابة وتصميم ونشر ومتابعة أداء — صفحتك شغالة بهوية واحدة وخطة واضحة، مش بوستات عشوائية.</p><a class="svc-link" href="#cases">شوف مثال: دراسات الحالة ↑</a></div>
-      <div class="card rv d1"><span class="n">02</span><div class="ic">🎨</div><h3>تصميم وهوية بصرية</h3><p>هوية تتعرّف من أول نظرة، وتصاميم بوستات وكافرات وإعلانات بنفس الروح في كل منصة.</p><a class="svc-link" href="#cases">شوف مثال: الهويات في الشغل ↑</a></div>
+      <div class="card rv"><span class="n">01</span><div class="ic">📱</div><h3>إدارة سوشيال ميديا</h3><p>تقويم محتوى وكتابة وتصميم ونشر ومتابعة أداء — صفحتك شغالة بهوية واحدة وخطة واضحة، مش بوستات عشوائية.</p><a class="svc-link" href="#cases">شوف مثال: من أعمالنا ↑</a></div>
+      <div class="card rv d1"><span class="n">02</span><div class="ic">🎨</div><h3>تصميم وهوية بصرية</h3><p>هوية تتعرّف من أول نظرة، وتصاميم بوستات وكافرات وإعلانات بنفس الروح في كل منصة.</p><a class="svc-link" href="#cases">شوف مثال: الهويات في أعمالنا ↑</a></div>
       <div class="card rv d2"><span class="n">03</span><div class="ic">📣</div><h3>إعلانات مدفوعة</h3><p>حملات باستهداف ذكي وتصميم ورسالة تبيع، واختبار وتحسين مستمر عشان كل جنيه أو درهم يشتغل صح.</p><a class="svc-link" href="#work">شوف نماذج المحتوى الإعلاني ↑</a></div>
       <div class="card rv d3"><span class="n">04</span><div class="ic">🛒</div><h3>متاجر <span dir="ltr">Shopify</span> متقدمة</h3><p>تصميم وتركيب وتطوير متجر <span dir="ltr">Shopify</span> بمستوى متقدم، عربي أولاً وسريع وتجربة شراء سهلة على الموبايل — وتشوف متجرك قبل ما تدفع. زي مواعين و<span dir="ltr">AM8</span>.</p><a class="svc-link" href="#cases">شوف مثال: مواعين وAM8 ↑</a></div>
       <div class="card rv d4"><span class="n">05</span><div class="ic">📸</div><h3>تصوير منتجات</h3><p>صور منتج نظيفة بخلفية موحدة ولايف ستايل تقدّم القطعة بقيمتها الحقيقية، جاهزة للمتجر والسوشيال والإعلانات.</p><a class="svc-link" href="#cases">شوف مثال: تصوير الأطقم والمنتجات ↑</a></div>
@@ -801,7 +806,7 @@ section:not(.hero){content-visibility:auto;contain-intrinsic-size:auto 900px}bod
     <div class="faq rv">
       <details><summary>العينة المجانية دي إيه بالظبط؟</summary><p>نموذج صغير على براندك لأول 10 براندات — ريل أو تصميم أو صفحة، حسب احتياجك — تشوف بيه المستوى على شغلك الحقيقي قبل أي التزام.</p></details>
       <details><summary>بتشتغلوا ريلز بس؟</summary><p>لا. الريلز جزء من الشغل، والأساس منظومة كاملة: متاجر <span dir="ltr">Shopify</span> متقدمة، سوشيال ميديا، تصميم وهوية، إعلانات، وتصوير منتجات. خد خدمة واحدة أو المنظومة كلها.</p></details>
-      <details><summary>بتعملوا متاجر <span dir="ltr">Shopify</span>؟</summary><p>أيوه، وده تركيزنا الأقوى: تصميم وتركيب وتطوير متجر <span dir="ltr">Shopify</span> بمستوى متقدم، عربي أولاً وسريع، مع صور منتجات ومتابعة بعد الإطلاق. شوف مثال حي في دراسة حالة مواعين فوق.</p></details>
+      <details><summary>بتعملوا متاجر <span dir="ltr">Shopify</span>؟</summary><p>أيوه، وده تركيزنا الأقوى: تصميم وتركيب وتطوير متجر <span dir="ltr">Shopify</span> بمستوى متقدم، عربي أولاً وسريع، مع صور منتجات ومتابعة بعد الإطلاق. شوف مثال حي لمواعين في قسم «من أعمالنا» فوق.</p></details>
       <details><summary>أقدر أشوف متجري قبل ما أدفع؟</summary><p>أيوه. بنجهّز معاينة لمتجرك بمنتجاتك وهويتك من غير لوجو، تشوفها وتطلب تعديلاتك قبل أي دفع. وبعد الاعتماد ننفّذ المتجر كامل ونركّبه على <span dir="ltr">Shopify</span> جاهز للبيع. <a href="https://wa.me/201027745990?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D9%88%D9%81%20%D9%85%D8%B9%D8%A7%D9%8A%D9%86%D8%A9%20%D9%85%D8%AA%D8%AC%D8%B1%D9%8A%20%D9%82%D8%A8%D9%84%20%D9%85%D8%A7%20%D8%A3%D8%AF%D9%81%D8%B9" target="_blank" rel="noopener" style="color:var(--acc);font-weight:700">اطلب المعاينة واتساب</a>.</p></details>
       <details><summary>المحتوى مصري ولا خليجي؟</summary><p>حسب السوق اللي بتبيع فيه. الكتابة والصوت والتصميم بيتظبطوا على جمهورك في مصر أو الخليج، وبتوافق على النموذج الأول قبل التنفيذ الكامل.</p></details>
       <details><summary>الأسعار بتتحدد إزاي؟</summary><p>حسب نطاق الشغل اللي محتاجه. كلمنا واتساب أو إنستجرام وهنبعتلك عرض سعر بنطاق وسعر واضحين قبل ما نبدأ.</p></details>
@@ -822,7 +827,7 @@ section:not(.hero){content-visibility:auto;contain-intrinsic-size:auto 900px}bod
   <div class="wrap fgrid">
     <div class="logo"><svg class="lm" viewBox="0 0 921 513" aria-hidden="true"><use href="#owl"/></svg><span>OWL<i>V</i>VL</span></div>
     <div class="muted">© 2026 OWLVVL — استوديو إبداعي وتسويق رقمي لبراندات مصر والخليج.</div>
-    <div class="flinks"><a href="#services">الخدمات</a><a href="#work">الأعمال</a><a href="#faq">أسئلة شائعة</a><a href="https://wa.me/201027745990?text=%D8%B9%D9%8A%D9%86%D8%A9" target="_blank" rel="noopener">واتساب</a></div>
+    <div class="flinks"><a href="#services">الخدمات</a><a href="#cases">من أعمالنا</a><a href="#faq">أسئلة شائعة</a><a href="https://wa.me/201027745990?text=%D8%B9%D9%8A%D9%86%D8%A9" target="_blank" rel="noopener">واتساب</a></div>
   </div>
 </footer>
 <a class="fab btn btn-acc" id="fab" href="https://wa.me/201027745990?text=%D8%B9%D9%8A%D9%86%D8%A9" target="_blank" rel="noopener">اطلب عينتك المجانية واتساب</a>
@@ -1174,7 +1179,7 @@ p{text-wrap:pretty}
  function init(){
    tilt(document.querySelector('.visual'),5);
    tilt(document.querySelector('.flagship'),2.2);
-   tilt(document.querySelector('.montato-strip'),3);
+   tilt(document.querySelector('.montato-case'),3);
    if(RM)return; if(!window.gsap||!window.ScrollTrigger){window.addEventListener('gsap-ready',init,{once:true});return;} /* existing IO reveals stay as fallback */
    gsap.registerPlugin(ScrollTrigger);
    var mm=gsap.matchMedia();
@@ -1193,8 +1198,6 @@ p{text-wrap:pretty}
      gsap.utils.toArray('.flag-media img').forEach(function(img){
        gsap.fromTo(img,{scale:1.14,yPercent:-4},{scale:1.14,yPercent:4,ease:'none',
          scrollTrigger:{trigger:'.flagship',start:'top bottom',end:'bottom top',scrub:.7}})});
-     gsap.fromTo('.montato-strip img',{scale:1.16},{scale:1.02,ease:'none',
-       scrollTrigger:{trigger:'.montato-strip',start:'top bottom',end:'bottom top',scrub:.7}});
      /* work rail covers drift against scroll */
      gsap.utils.toArray('#work .tile img').forEach(function(img,i){
        gsap.fromTo(img,{yPercent:-3},{yPercent:3,ease:'none',
@@ -1417,10 +1420,10 @@ p{text-wrap:pretty}
   var dock=document.createElement('nav');
   dock.className='m-dock';dock.setAttribute('aria-label','تنقل سريع');
   dock.innerHTML=
-    '<a href="#work" data-sec="work"><i>◆</i>الشغل</a>'+
+    '<a href="#cases" data-sec="cases"><i>◆</i>أعمالنا</a>'+
     '<a href="#services" data-sec="services"><i>✦</i>خدمات</a>'+
     '<a class="m-cta" href="https://wa.me/201027745990?text=%D8%B9%D9%8A%D9%86%D8%A9" target="_blank" rel="noopener"><i>●</i>عينة</a>'+
-    '<a href="#cases" data-sec="cases"><i>▣</i>حالات</a>'+
+    '<a href="#work" data-sec="work"><i>▣</i>ريلز</a>'+
     '<a href="#faq" data-sec="faq"><i>؟</i>أسئلة</a>';
   document.body.appendChild(dock);
   var links=[].slice.call(dock.querySelectorAll('[data-sec]'));
@@ -1596,8 +1599,6 @@ p{text-wrap:pretty}
 .psi-scores span{display:grid;justify-items:center;gap:6px;min-width:0;text-align:center}
 .psi-scores i{width:54px;height:54px;display:grid;place-items:center;border:3px solid #22c55e;border-radius:50%;background:rgba(34,197,94,.1);color:#86efac;font-style:normal;font-weight:900;font-size:1rem;font-variant-numeric:tabular-nums}
 .psi-scores small{color:#e9ddc4;font-size:.68rem;line-height:1.25;overflow-wrap:anywhere}
-.psi-desktop{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:13px;padding-top:11px;border-top:1px solid rgba(246,223,174,.18);color:#e9ddc4;font-size:.82rem;text-align:center}
-.psi-desktop b{color:#86efac;font-variant-numeric:tabular-nums}
 @media(max-width:900px){
   .psi-proof{margin:0 0 16px;padding:14px 12px 12px;border-radius:16px}
   .psi-head{gap:8px}.psi-mark{flex-basis:30px;width:30px;height:30px;font-size:.9rem}
@@ -1605,7 +1606,6 @@ p{text-wrap:pretty}
   .psi-scores{gap:6px;margin-top:12px}
   .psi-scores i{width:46px;height:46px;font-size:.88rem;border-width:2.5px}
   .psi-scores small{font-size:.58rem}
-  .psi-desktop{font-size:.78rem;margin-top:11px;padding-top:10px}
 }
 </style>
 <style>
@@ -1704,7 +1704,6 @@ document.addEventListener('click',function(e){
 .flag-body h3{font-size:1.65rem;margin-bottom:10px}
 .psi-proof{padding:12px 16px;margin-bottom:14px}
 .psi-scores{margin-top:10px}.psi-scores i{width:46px;height:46px}
-.psi-desktop{margin-top:9px;padding-top:8px}
 .ig-proof{padding:12px 15px;margin-bottom:14px}
 .ig-ring{width:44px;height:44px}
 .flag-list{gap:4px 30px;margin-bottom:12px}
@@ -1721,12 +1720,75 @@ document.addEventListener('click',function(e){
  .flag-short{font-size:.88rem;line-height:1.65;margin:4px 0 10px}
  .psi-proof{padding:10px 11px;margin-bottom:10px}
  .psi-scores{margin-top:8px}.psi-scores i{width:40px;height:40px;font-size:.82rem}
- .psi-desktop{margin-top:7px;padding-top:7px}
  .ig-proof{padding:10px 12px;margin-bottom:10px;gap:9px}
  .ig-ring{width:38px;height:38px;border-radius:12px}
- .ig-stats span{padding:5px 7px}
  .flag-body .case-cta{gap:8px}
  .flag-body .case-cta .btn{padding:10px 6px;font-size:.82rem}
+}
+</style>
+<style>
+/* ===== COMPACT FAQ + SQUARE OFFER CARDS 2026-12-31 (Magdy) ===== */
+#faq{padding:38px 0 44px!important}
+#faq .sec-head{margin-bottom:14px}
+#faq .faq{border:1px solid rgba(200,255,46,.22);border-radius:24px;padding:14px;
+ background:radial-gradient(520px 200px at 90% 0%,rgba(200,255,46,.09),transparent 62%),rgba(255,255,255,.02);
+ display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:start}
+#faq .faq details{border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.025);
+ padding:13px 16px;margin:0}
+#faq .faq details[open]{grid-column:1/-1;border-color:rgba(200,255,46,.4)}
+#faq .faq summary{font-size:.96rem;line-height:1.55;list-style:none}
+#faq .faq summary::-webkit-details-marker{display:none}
+#faq .faq summary::after{content:"+";float:left;color:var(--acc);font-weight:900;font-size:1.05rem;line-height:1.3}
+#faq .faq details[open] summary::after{content:"–"}
+#faq .faq p{font-size:.9rem;line-height:1.75;margin-top:7px}
+#offer{padding:42px 0 38px}
+#offer .sec-head{margin-bottom:18px}
+.offer{max-width:920px;margin-inline:auto;gap:16px}
+.offer .card{aspect-ratio:1/1;display:flex;flex-direction:column;padding:24px 22px 20px;border-radius:24px}
+.offer .card ul{flex:1}
+.offer .card .btn{margin-top:auto;justify-content:center;text-align:center}
+@media(max-width:900px){
+ #faq{padding:30px 0 36px!important}
+ #faq .sec-head{margin-bottom:10px}
+ #faq .faq{grid-template-columns:1fr 1fr;gap:8px;padding:10px;border-radius:20px}
+ #faq .faq details{padding:11px 12px;border-radius:14px}
+ #faq .faq summary{font-size:.84rem;line-height:1.5}
+ #faq .faq summary::after{font-size:.95rem}
+ #faq .faq p{font-size:.84rem;line-height:1.7}
+ #offer{padding:34px 0 30px}
+ #offer .sec-head{margin-bottom:12px}
+ .offer{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;max-width:none;
+  margin-inline:-16px;padding:4px 16px 14px;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-padding-inline:16px}
+ .offer::-webkit-scrollbar{display:none}
+ .offer .card{flex:0 0 min(74vw,292px);width:min(74vw,292px);height:min(74vw,292px);max-width:292px;scroll-snap-align:start;
+  display:flex;flex-direction:column;padding:18px 18px 16px;border-radius:22px}
+ .offer .card h3{font-size:1.08rem;line-height:1.45}
+ .offer .card .price{font-size:.9rem;margin:4px 0 10px}
+ .offer .card ul{font-size:.82rem;line-height:1.5;margin-bottom:10px}
+ .offer .card li{padding:4px 0}
+ .offer .card .btn{width:100%;justify-content:center;padding:11px 10px;border-radius:14px;font-size:.86rem}
+}
+</style>
+<style>
+/* ===== APPROVED MOCKUPS 2026-12-31 — Mawaeen + AM8 + MONTATO, full frame, no crop ===== */
+.flag-media .flag-main img{aspect-ratio:8/5;object-fit:cover;object-position:center}
+.am8-case .menu-case-media{background:#180c06}
+.am8-case .menu-case-media img{object-fit:contain;object-position:center}
+.menu-case.montato-case{border-color:rgba(232,201,127,.45);background:linear-gradient(160deg,#101736 0%,#0a0f24 55%,#0b0914 130%)}
+.montato-case .menu-case-media{background:#0a0f24}
+.montato-case .menu-case-media img{object-fit:contain;object-position:center}
+@media(max-width:900px){
+ .flag-media .flag-main img{aspect-ratio:8/5}
+ /* MONTATO mobile: longer title — compact body so CTAs stay inside the 400px card */
+ .montato-case .menu-case-media{min-height:118px}
+ .montato-case .menu-case-body{padding:8px 16px 10px}
+ .montato-case .menu-case-kicker{font-size:.66rem}
+ .montato-case h3{font-size:1.08rem;line-height:1.35}
+ .montato-case .menu-case-lead{font-size:.78rem;line-height:1.45}
+ .montato-case .menu-case-stats{gap:7px;margin:7px 0 8px}
+ .montato-case .menu-case-stats span{padding:3px 4px}
+ .montato-case .menu-case-stats b{font-size:.88rem}
+ .montato-case .menu-case-cta .btn{padding:7px 6px;font-size:.78rem}
 }
 </style>
 </body>
