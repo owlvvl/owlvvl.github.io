@@ -527,7 +527,7 @@ section:not(.hero){content-visibility:auto;contain-intrinsic-size:auto 900px}bod
 header:has(nav.open){backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
 @media(min-width:901px) and (max-width:1180px){.nav nav:not(.open),.links:not(.open){display:none!important}}
 @media(min-width:901px){
-header nav.open,header .links.open{position:fixed!important;top:80px;inset-inline-end:22px;width:min(440px,calc(100vw - 44px));display:grid!important;grid-template-columns:1fr 1fr;gap:6px;padding:16px;border:1px solid rgba(200,255,46,.3);border-radius:22px;background:rgba(10,9,16,.97);box-shadow:0 28px 70px rgba(0,0,0,.55);z-index:81;font-size:.98rem;font-weight:800;color:var(--ink);animation:owlMenuIn .28s cubic-bezier(.2,.9,.3,1.15) both}
+header nav.open,header .links.open{position:fixed!important;top:80px;inset-inline-end:22px;width:min(440px,calc(100vw - 44px));display:grid!important;grid-template-columns:1fr 1fr;gap:6px;padding:16px;border:1px solid rgba(200,255,46,.3);border-radius:22px;background:rgba(10,9,16,.97);box-shadow:0 28px 70px rgba(0,0,0,.55);z-index:81;font-size:.98rem;font-weight:800;color:var(--ink);animation:owlMenuIn .16s ease-out both}
 header nav.open a,header .links.open a{display:block!important;padding:11px 14px;border-radius:13px;background:rgba(255,255,255,.035);white-space:nowrap}
 header nav.open a:hover,header .links.open a:hover{background:rgba(200,255,46,.13);color:var(--acc)}
 header .links.open .d-only{display:none!important}
@@ -541,7 +541,7 @@ header nav.open a,header .links.open a{padding:7px 20px;border-radius:999px}
 header nav.open a:active,header .links.open a:active{background:rgba(200,255,46,.14);color:var(--acc)}
 }
 @media(prefers-reduced-motion:reduce){header nav.open,header .links.open{animation:none}}
-</style></head>
+</style><style id="owl-menu-fast">header{transition:none!important}.burger{touch-action:manipulation;-webkit-tap-highlight-color:transparent}header nav.open,header .links.open{will-change:transform,opacity;box-shadow:0 18px 44px rgba(0,0,0,.5)!important}.aur{will-change:transform;transform:translateZ(0)}</style></head>
 <body>
 <div class="aur a1"></div><div class="aur a2"></div><div class="aur a3"></div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><path id="ow" d="M0.0 0.0 16.0 25.9 36.8 48.1 60.4 66.2 89.0 81.5 176.0 109.8 239.1 124.8 316.2 138.8 336.3 148.0 354.4 171.9 460.2 353.0 568.6 167.8 586.0 146.7 604.4 138.8 672.7 126.6 738.2 111.5 832.3 81.2 859.6 66.5 884.8 47.1 905.3 24.9 920.7 1.4 919.0 0.0 851.8 33.1 802.0 50.8 730.3 68.9 586.4 96.2 563.9 103.4 551.9 111.2 540.7 123.5 459.5 257.2 381.0 125.2 360.6 105.4 337.4 96.9 221.7 75.7 118.7 50.8 65.5 31.7z"/><path id="oll" d="M36.5 84.3 36.5 309.4 252.8 382.7 222.7 328.8 82.9 279.7 82.9 107.8z"/><path id="olr" d="M883.8 84.3 837.8 107.8 837.8 279.4 697.9 328.8 667.6 382.7 884.2 309.0z"/><path id="ovl" d="M147.4 130.0 302.9 410.7 376.9 279.4 350.3 234.0 302.2 316.6 207.4 144.3z"/><path id="ovr" d="M773.0 129.6 713.9 144.6 618.4 316.6 570.3 234.0 544.1 278.7 617.8 410.7z"/><path id="ob" d="M399.8 325.1 374.9 367.4 460.5 512.7 545.4 367.0 520.9 325.1 463.2 426.0 459.5 429.1z"/><symbol id="owl" viewBox="0 0 921 513"><use href="#ow"/><use href="#oll"/><use href="#olr"/><use href="#ovl"/><use href="#ovr"/><use href="#ob"/></symbol><linearGradient id="lgrad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="513"><stop offset="0" stop-color="#F6E6D3"/><stop offset=".6" stop-color="#F6E6D3"/><stop offset="1" stop-color="#c8ff2e"/></linearGradient><radialGradient id="g"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#c8ff2e"/></radialGradient><radialGradient id="gl"><stop offset="0" stop-color="#c8ff2e" stop-opacity=".85"/><stop offset="1" stop-color="#c8ff2e" stop-opacity="0"/></radialGradient></defs></svg>
@@ -551,9 +551,9 @@ header nav.open a:active,header .links.open a:active{background:rgba(200,255,46,
     <a href="#top" class="logo" aria-label="OWLVVL"><svg class="lm" viewBox="0 0 921 513" aria-hidden="true"><use href="#owl"/></svg><span>OWL<i>V</i>VL</span></a>
     <nav class="links" id="lnk">
       <a href="#cases">من أعمالنا</a>
-      <a href="#work" class="d-only">ريلزنا</a>
+      <a href="#work">ريلزنا</a>
       <a href="#services">الخدمات</a>
-      <a href="#offer" class="d-only">العرض</a>
+      <a href="#offer">العرض</a>
       <a href="/library/" class="m-only">المكتبة</a>
       <a href="/tools/" class="m-only">الأدوات المجانية</a>
       <a href="/try/" class="m-only">جرّب بنفسك</a>
@@ -561,7 +561,7 @@ header nav.open a:active,header .links.open a:active{background:rgba(200,255,46,
       <a href="/fonts/" class="m-only">الخطوط العربية</a>
       <a href="/ai-tools-guide/" class="m-only">دليل أدوات AI</a>
       <a href="/me/" class="m-only">مين ورا OWLVVL</a>
-      <a class="m-only" href="#faq" class="d-only">أسئلة شائعة</a>
+      <a class="m-only" href="#faq">أسئلة شائعة</a>
       <a href="/en/" class="m-only" hreflang="en" lang="en">English</a>
     </nav>
     <a href="#offer" class="btn btn-acc">عينة مجانية</a>
@@ -647,12 +647,12 @@ header nav.open a:active,header .links.open a:active{background:rgba(200,255,46,
       <div class="flag-products">
         <div class="flag-products-head"><b>نماذج من تصوير المنتجات اللي نفذناه</b><span>توحيد الصورة الأولى بخلفية بيضاء، واختيار لقطات تليق بهوية المتجر</span></div>
         <div class="flag-products-grid">
-          <figure><img loading="lazy" src="assets/img02.webp" alt="طقم دلال مرجان فضي وذهبي مع فناجين واستكانات من منتجات متجر مواعين الملكية" width="380" height="380" decoding="async"><figcaption>دلال مرجان</figcaption></figure>
-          <figure><img loading="lazy" src="assets/img03.webp" alt="طقم سفرة أبيض بحافة ذهبية من منتجات متجر مواعين الملكية" width="380" height="380" decoding="async"><figcaption>طقم سفرة</figcaption></figure>
-          <figure><img loading="lazy" src="assets/img04.webp" alt="مبخرة تراثية بنية بنقش نخيل ذهبي من منتجات متجر مواعين الملكية" width="380" height="380" decoding="async"><figcaption>مبخرة تراثية</figcaption></figure>
-          <figure><img loading="lazy" src="assets/img05.webp" alt="علبة تقديم كهرمانية بغطاء شفاف من منتجات متجر مواعين الملكية" width="380" height="380" decoding="async"><figcaption>علبة تقديم</figcaption></figure>
-          <figure><img loading="lazy" src="assets/img06.webp" alt="صينية تقديم بقبة ستانلس ومقبض ذهبي من منتجات متجر مواعين الملكية" width="380" height="380" decoding="async"><figcaption>قبة تقديم</figcaption></figure>
-          <figure><img loading="lazy" src="assets/img07.webp" alt="طقم صواني تقديم خشبية ثلاث قطع من منتجات متجر مواعين الملكية" width="380" height="380" decoding="async"><figcaption>صواني خشب</figcaption></figure>
+          <figure><img loading="lazy" src="assets/img02.webp" alt="طقم دلال مرجان فضي وذهبي مع فناجين واستكانات من منتجات متجر مواعين الملكية" width="340" height="340" decoding="async"><figcaption>دلال مرجان</figcaption></figure>
+          <figure><img loading="lazy" src="assets/img03.webp" alt="طقم سفرة أبيض بحافة ذهبية من منتجات متجر مواعين الملكية" width="340" height="340" decoding="async"><figcaption>طقم سفرة</figcaption></figure>
+          <figure><img loading="lazy" src="assets/img04.webp" alt="مبخرة تراثية بنية بنقش نخيل ذهبي من منتجات متجر مواعين الملكية" width="340" height="340" decoding="async"><figcaption>مبخرة تراثية</figcaption></figure>
+          <figure><img loading="lazy" src="assets/img05.webp" alt="علبة تقديم كهرمانية بغطاء شفاف من منتجات متجر مواعين الملكية" width="340" height="340" decoding="async"><figcaption>علبة تقديم</figcaption></figure>
+          <figure><img loading="lazy" src="assets/img06.webp" alt="صينية تقديم بقبة ستانلس ومقبض ذهبي من منتجات متجر مواعين الملكية" width="340" height="340" decoding="async"><figcaption>قبة تقديم</figcaption></figure>
+          <figure><img loading="lazy" src="assets/img07.webp" alt="طقم صواني تقديم خشبية ثلاث قطع من منتجات متجر مواعين الملكية" width="340" height="340" decoding="async"><figcaption>صواني خشب</figcaption></figure>
         </div>
       </div>
     </article>
@@ -741,7 +741,7 @@ header nav.open a:active,header .links.open a:active{background:rgba(200,255,46,
 .ow-film .mw-reel b{background:linear-gradient(0deg,rgba(0,0,0,.75),transparent);right:0;left:0;bottom:0;padding:20px 8px 9px}
 @media(max-width:900px){.ow-film{margin-top:0}}
 </style>
-<div class="mw-film ow-film rv"><div class="mw-film-head"><div><span>أعمال OWLVVL</span><h3>أعمال تتكلم عن نفسها</h3><p>قصص وريلز إعلانية من إنتاجنا — اضغط أي غلاف وشوفه.</p></div><a href="https://www.instagram.com/owlvvl/" target="_blank" rel="noopener">@owlvvl ↗</a></div><div class="mw-strip"><a class="mw-reel" href="https://www.instagram.com/owlvvl/" target="_blank" rel="noopener" aria-label="نفس المنتج… جملتين — شوفه على إنستجرام"><img src="assets/img09.webp" alt="ريل قصة إعلانية من إنتاج OWLVVL: نفس المنتج جملتين" width="420" height="747" loading="lazy" decoding="async"><span class="mw-views">Reel</span><span class="mw-play">▶</span><b>نفس المنتج… جملتين</b></a><a class="mw-reel" href="https://youtube.com/shorts/3pLlnMod0yo" target="_blank" rel="noopener" aria-label="براندك شكله أرخص من سعره؟ — شوفه على يوتيوب"><img src="assets/img10.webp" alt="ريل إعلاني لبراند عطور من إنتاج OWLVVL" width="420" height="747" loading="lazy" decoding="async"><span class="mw-views">Reel</span><span class="mw-play">▶</span><b>براندك شكله أرخص من سعره؟</b></a><a class="mw-reel" href="https://youtube.com/shorts/WZ0v2C-hW1Q" target="_blank" rel="noopener" aria-label="أنواع العملاء على واتساب — شوفه على يوتيوب"><img src="assets/img11.webp" alt="ريل كوميدي عن أنواع العملاء على واتساب" width="420" height="747" loading="lazy" decoding="async"><span class="mw-views">Reel</span><span class="mw-play">▶</span><b>أنواع العملاء على واتساب</b></a><a class="mw-reel" href="https://www.instagram.com/owlvvl/" target="_blank" rel="noopener" aria-label="الراجل اللي زرع شجرة — شوفه على إنستجرام"><img src="assets/img12.webp" alt="قصة قصيرة متحركة من إنتاج OWLVVL" width="420" height="747" loading="lazy" decoding="async"><span class="mw-views">Story</span><span class="mw-play">▶</span><b>الراجل اللي زرع شجرة</b></a><a class="mw-reel" href="https://youtube.com/shorts/Wj0EdH90hq0" target="_blank" rel="noopener" aria-label="الكافيه اللي محدش شايفه — شوفه على يوتيوب"><img src="assets/img13.webp" alt="ريل إعلاني عن كافيه من إنتاج OWLVVL" width="420" height="747" loading="lazy" decoding="async"><span class="mw-views">Reel</span><span class="mw-play">▶</span><b>الكافيه اللي محدش شايفه</b></a><a class="mw-reel" href="https://www.instagram.com/owlvvl/" target="_blank" rel="noopener" aria-label="الولد اللي حفظ اسم كل زبون — شوفه على إنستجرام"><img src="assets/img14.webp" alt="قصة قصيرة متحركة من إنتاج OWLVVL" width="420" height="747" loading="lazy" decoding="async"><span class="mw-views">Story</span><span class="mw-play">▶</span><b>الولد اللي حفظ اسم كل زبون</b></a></div></div><div class="mw-film rv"><div class="mw-film-head"><div><span>محتوى عميل حي</span><h3>ريلز عملاء حقيقية</h3><p>مواعين الملكية ومعرض شيء وشويات — اضغط أي غلاف وشوف الريل.</p></div><a href="https://www.instagram.com/mawaeen.group/" target="_blank" rel="noopener">@mawaeen.group ↗</a></div><div class="mw-strip"><a class="mw-reel" href="https://www.instagram.com/reel/DdBsdjtM8Cc/" target="_blank" rel="noopener" aria-label="الفحم الماليزي الأصلي — شاهد الريل على إنستجرام مواعين"><img src="assets/img15.webp" alt="غلاف ريل مواعين: الفحم الماليزي الأصلي" width="420" height="747" loading="lazy" decoding="async"><span class="mw-play">▶</span></a><a class="mw-reel" href="https://www.instagram.com/reel/DdMCuGBMPC3/" target="_blank" rel="noopener" aria-label="التسوق صار أسهل وأسرع — شاهد الريل على إنستجرام مواعين"><img src="assets/img16.webp" alt="غلاف ريل مواعين: التسوق صار أسهل وأسرع" width="420" height="747" loading="lazy" decoding="async"><span class="mw-play">▶</span></a><a class="mw-reel" href="https://www.instagram.com/reel/DdV_O5hMZ1S/" target="_blank" rel="noopener" aria-label="من موقع مواعين… لباب بيتك — شاهد الريل على إنستجرام مواعين"><img src="assets/img17.webp" alt="غلاف ريل مواعين: من موقع مواعين… لباب بيتك" width="420" height="747" loading="lazy" decoding="async"><span class="mw-play">▶</span></a><a class="mw-reel" href="https://www.instagram.com/reel/Dd9RM3oMeXo/" target="_blank" rel="noopener" aria-label="وين ما كنت… طلبك أقرب لك — شاهد الريل على إنستجرام مواعين"><img src="assets/img18.webp" alt="غلاف ريل مواعين: وين ما كنت… طلبك أقرب لك" width="420" height="747" loading="lazy" decoding="async"><span class="mw-play">▶</span></a><a class="mw-reel" href="https://www.instagram.com/reel/DdooMK2so5V/" target="_blank" rel="noopener" aria-label="هديتك توصل حتى لو مش موجود — شاهد الريل على إنستجرام مواعين"><img src="assets/img19.webp" alt="غلاف ريل مواعين: هديتك توصل حتى لو مش موجود" width="420" height="747" loading="lazy" decoding="async"><span class="mw-play">▶</span></a><a class="mw-reel" href="https://www.instagram.com/reel/DdwJQv7s_aq/" target="_blank" rel="noopener" aria-label="أنت تختار… وإحنا نوصل — شاهد الريل على إنستجرام مواعين"><img src="assets/img20.webp" alt="غلاف ريل مواعين: أنت تختار… وإحنا نوصل" width="420" height="747" loading="lazy" decoding="async"><span class="mw-play">▶</span></a><a class="mw-reel" href="https://www.instagram.com/reel/De15y5SMfRF/" target="_blank" rel="noopener" aria-label="شاهد ريل مواعين: السر وراء جمال ضيافتنا على إنستجرام"><img src="assets/img21.webp" alt="غلاف ريل مواعين: السر وراء جمال ضيافتنا" width="420" height="747" loading="lazy" decoding="async"><span class="mw-play">▶</span></a><a class="mw-reel" href="https://facebook.com/reel/2256770868203621/" target="_blank" rel="noopener" aria-label="شاهد ريل معرض شيء وشويات على فيسبوك"><img src="assets/img22.webp" alt="غلاف ريل فيسبوك: معرض شيء وشويات" width="420" height="747" loading="lazy" decoding="async"><span class="mw-play">▶</span></a></div></div></div></section>
+<div class="mw-film ow-film rv"><div class="mw-film-head"><div><span>أعمال OWLVVL</span><h3>أعمال تتكلم عن نفسها</h3><p>قصص وريلز إعلانية من إنتاجنا — اضغط أي غلاف وشوفه.</p></div><a href="https://www.instagram.com/owlvvl/" target="_blank" rel="noopener">@owlvvl ↗</a></div><div class="mw-strip"><a class="mw-reel" href="https://www.instagram.com/owlvvl/" target="_blank" rel="noopener" aria-label="نفس المنتج… جملتين — شوفه على إنستجرام"><img src="assets/img09.webp" alt="ريل قصة إعلانية من إنتاج OWLVVL: نفس المنتج جملتين" width="340" height="605" loading="lazy" decoding="async"><span class="mw-views">Reel</span><span class="mw-play">▶</span><b>نفس المنتج… جملتين</b></a><a class="mw-reel" href="https://www.instagram.com/owlvvl/" target="_blank" rel="noopener" aria-label="براندك شكله أرخص من سعره؟ — شوفه على إنستجرام"><img src="assets/img10.webp" alt="ريل إعلاني لبراند عطور من إنتاج OWLVVL" width="340" height="605" loading="lazy" decoding="async"><span class="mw-views">Reel</span><span class="mw-play">▶</span><b>براندك شكله أرخص من سعره؟</b></a><a class="mw-reel" href="https://www.instagram.com/owlvvl/" target="_blank" rel="noopener" aria-label="أنواع العملاء على واتساب — شوفه على إنستجرام"><img src="assets/img11.webp" alt="ريل كوميدي عن أنواع العملاء على واتساب" width="340" height="605" loading="lazy" decoding="async"><span class="mw-views">Reel</span><span class="mw-play">▶</span><b>أنواع العملاء على واتساب</b></a><a class="mw-reel" href="https://www.instagram.com/owlvvl/" target="_blank" rel="noopener" aria-label="الراجل اللي زرع شجرة — شوفه على إنستجرام"><img src="assets/img12.webp" alt="قصة قصيرة متحركة من إنتاج OWLVVL" width="340" height="605" loading="lazy" decoding="async"><span class="mw-views">Story</span><span class="mw-play">▶</span><b>الراجل اللي زرع شجرة</b></a><a class="mw-reel" href="https://www.instagram.com/owlvvl/" target="_blank" rel="noopener" aria-label="الكافيه اللي محدش شايفه — شوفه على إنستجرام"><img src="assets/img13.webp" alt="ريل إعلاني عن كافيه من إنتاج OWLVVL" width="340" height="605" loading="lazy" decoding="async"><span class="mw-views">Reel</span><span class="mw-play">▶</span><b>الكافيه اللي محدش شايفه</b></a><a class="mw-reel" href="https://www.instagram.com/owlvvl/" target="_blank" rel="noopener" aria-label="الولد اللي حفظ اسم كل زبون — شوفه على إنستجرام"><img src="assets/img14.webp" alt="قصة قصيرة متحركة من إنتاج OWLVVL" width="340" height="605" loading="lazy" decoding="async"><span class="mw-views">Story</span><span class="mw-play">▶</span><b>الولد اللي حفظ اسم كل زبون</b></a></div></div><div class="mw-film rv"><div class="mw-film-head"><div><span>محتوى عميل حي</span><h3>ريلز عملاء حقيقية</h3><p>مواعين الملكية ومعرض شيء وشويات — اضغط أي غلاف وشوف الريل.</p></div><a href="https://www.instagram.com/mawaeen.group/" target="_blank" rel="noopener">@mawaeen.group ↗</a></div><div class="mw-strip"><a class="mw-reel" href="https://www.instagram.com/reel/DdBsdjtM8Cc/" target="_blank" rel="noopener" aria-label="الفحم الماليزي الأصلي — شاهد الريل على إنستجرام مواعين"><img src="assets/img15.webp" alt="غلاف ريل مواعين: الفحم الماليزي الأصلي" width="420" height="747" loading="lazy" decoding="async"><span class="mw-play">▶</span></a><a class="mw-reel" href="https://www.instagram.com/reel/DdMCuGBMPC3/" target="_blank" rel="noopener" aria-label="التسوق صار أسهل وأسرع — شاهد الريل على إنستجرام مواعين"><img src="assets/img16.webp" alt="غلاف ريل مواعين: التسوق صار أسهل وأسرع" width="420" height="747" loading="lazy" decoding="async"><span class="mw-play">▶</span></a><a class="mw-reel" href="https://www.instagram.com/reel/DdV_O5hMZ1S/" target="_blank" rel="noopener" aria-label="من موقع مواعين… لباب بيتك — شاهد الريل على إنستجرام مواعين"><img src="assets/img17.webp" alt="غلاف ريل مواعين: من موقع مواعين… لباب بيتك" width="420" height="747" loading="lazy" decoding="async"><span class="mw-play">▶</span></a><a class="mw-reel" href="https://www.instagram.com/reel/Dd9RM3oMeXo/" target="_blank" rel="noopener" aria-label="وين ما كنت… طلبك أقرب لك — شاهد الريل على إنستجرام مواعين"><img src="assets/img18.webp" alt="غلاف ريل مواعين: وين ما كنت… طلبك أقرب لك" width="420" height="747" loading="lazy" decoding="async"><span class="mw-play">▶</span></a><a class="mw-reel" href="https://www.instagram.com/reel/DdooMK2so5V/" target="_blank" rel="noopener" aria-label="هديتك توصل حتى لو مش موجود — شاهد الريل على إنستجرام مواعين"><img src="assets/img19.webp" alt="غلاف ريل مواعين: هديتك توصل حتى لو مش موجود" width="420" height="747" loading="lazy" decoding="async"><span class="mw-play">▶</span></a><a class="mw-reel" href="https://www.instagram.com/reel/DdwJQv7s_aq/" target="_blank" rel="noopener" aria-label="أنت تختار… وإحنا نوصل — شاهد الريل على إنستجرام مواعين"><img src="assets/img20.webp" alt="غلاف ريل مواعين: أنت تختار… وإحنا نوصل" width="420" height="747" loading="lazy" decoding="async"><span class="mw-play">▶</span></a><a class="mw-reel" href="https://www.instagram.com/reel/De15y5SMfRF/" target="_blank" rel="noopener" aria-label="شاهد ريل مواعين: السر وراء جمال ضيافتنا على إنستجرام"><img src="assets/img21.webp" alt="غلاف ريل مواعين: السر وراء جمال ضيافتنا" width="420" height="747" loading="lazy" decoding="async"><span class="mw-play">▶</span></a><a class="mw-reel" href="https://facebook.com/reel/2256770868203621/" target="_blank" rel="noopener" aria-label="شاهد ريل معرض شيء وشويات على فيسبوك"><img src="assets/img22.webp" alt="غلاف ريل فيسبوك: معرض شيء وشويات" width="420" height="747" loading="lazy" decoding="async"><span class="mw-play">▶</span></a></div></div></div></section>
 
 
 
@@ -811,6 +811,7 @@ header nav.open a:active,header .links.open a:active{background:rgba(200,255,46,
 @keyframes mindPop{from{opacity:0;transform:scale(.6) translateY(18px)}to{opacity:1;transform:scale(1) translateY(0)}}
 @keyframes mindFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
 @keyframes mindRing{0%{opacity:.8;transform:scale(.97)}70%{opacity:0;transform:scale(1.09)}100%{opacity:0;transform:scale(1.09)}}
+.magdy-card{grid-template-columns:1fr;justify-items:center}
 @media(prefers-reduced-motion:reduce){.mind-bubble,.mind-bubble::before{animation:none}}
 .magdy-kicker{color:var(--acc);font-size:.82rem;font-weight:800;letter-spacing:.04em;margin-bottom:4px}
 .magdy-card h2{font-size:clamp(1.8rem,4vw,2.5rem);line-height:1.25;font-weight:900}
@@ -819,7 +820,7 @@ header nav.open a:active,header .links.open a:active{background:rgba(200,255,46,
 .magdy-card .btn{margin-top:16px;padding:10px 20px}
 @media(max-width:900px){
  #about-magdy{order:6;padding:30px 0 2px}
- .magdy-card{grid-template-columns:1fr;gap:18px;padding:16px;border-radius:24px}
+ .magdy-card{grid-template-columns:1fr;gap:18px;padding:16px;border-radius:24px;justify-items:center}
  .mind-bubble{width:148px;height:148px;font-size:1rem;margin:6px auto 2px;padding:20px}
  .magdy-card p{max-width:none}
  .magdy-kicker{font-size:.72rem}
@@ -833,12 +834,6 @@ header nav.open a:active,header .links.open a:active{background:rgba(200,255,46,
   <div class="wrap">
     <div class="magdy-card rv">
       <a class="mind-bubble" href="/me/" aria-label="العقل وراء OWLVVL — اعرف مين ورا OWLVVL">العقل وراء OWLVVL<small>اعرف مين وراها ←</small></a>
-      <div>
-        <h2>مجدي قابيل</h2>
-        <div class="magdy-role">استراتيجي تسويق رقمي ومدير إبداعي</div>
-        <p>بنبني براندات بالاستراتيجية والإبداع والتقنية. خبرة في المبيعات والتسويق وسوق الإمارات — وبراندك هيتعامل معايا مباشرة.</p>
-        <a class="btn btn-acc" href="https://wa.me/201027745990?text=%D8%B9%D9%8A%D9%86%D8%A9" target="_blank" rel="noopener">كلمني واتساب</a> <a class="btn btn-ghost" href="/me/">مين ورا OWLVVL ←</a>
-      </div>
     </div>
   </div>
 </section>
@@ -908,14 +903,7 @@ header nav.open a:active,header .links.open a:active{background:rgba(200,255,46,
   <div class="wrap fgrid">
     <div class="logo"><svg class="lm" viewBox="0 0 921 513" aria-hidden="true"><use href="#owl"/></svg><span>OWL<i>V</i>VL</span></div>
     <div class="muted">© 2026 OWLVVL — استوديو إبداعي وتسويق رقمي لبراندات مصر والخليج.</div>
-    <div class="flinks"><a href="/services/">الخدمات</a><a href="/shopify-store/">متاجر Shopify</a><a href="/digital-menu/">منيو رقمي</a><a href="/blog/">مقالات</a><a href="/library/">مكتبة الشغل</a><a href="/tools/">أدوات مجانية</a><a href="/try/">جرّب بنفسك</a><a href="#cases">من أعمالنا</a><a href="/library/" class="m-only">المكتبة</a>
-      <a href="/tools/" class="m-only">الأدوات المجانية</a>
-      <a href="/try/" class="m-only">جرّب بنفسك</a>
-      <a href="/blog/" class="m-only">المقالات</a>
-      <a href="/fonts/" class="m-only">الخطوط العربية</a>
-      <a href="/ai-tools-guide/" class="m-only">دليل أدوات AI</a>
-      <a href="#faq" class="d-only">أسئلة شائعة</a>
-      <a href="/en/" class="m-only" hreflang="en" lang="en">English</a><a href="https://wa.me/201027745990?text=%D8%B9%D9%8A%D9%86%D8%A9" target="_blank" rel="noopener">واتساب</a></div>
+    <div class="flinks"><a href="/">الرئيسية</a><a href="/#cases">من أعمالنا</a><a href="/library/">مكتبة الشغل</a><a href="/blog/">مقالات</a><a href="/me/">مين ورا OWLVVL</a><a href="/en/" hreflang="en" lang="en">English</a><a href="https://wa.me/201027745990?text=%D8%B9%D9%8A%D9%86%D8%A9" target="_blank" rel="noopener">واتساب</a></div>
   </div>
 </footer>
 <a class="fab btn btn-acc" id="fab" href="https://wa.me/201027745990?text=%D8%B9%D9%8A%D9%86%D8%A9" target="_blank" rel="noopener">اطلب عينتك المجانية واتساب</a>
@@ -1244,7 +1232,7 @@ p{text-wrap:pretty}
 @media(prefers-reduced-motion:reduce){[data-tilt] .sheen{display:none}}
 </style>
 
-<script>(()=>{const l=()=>{const a=document.createElement("script");a.src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js";a.onload=()=>{const b=document.createElement("script");b.src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js";b.onload=()=>window.dispatchEvent(new Event("gsap-ready"));document.head.appendChild(b)};document.head.appendChild(a)};let done=false;const go=()=>{if(done)return;done=true;l()};["scroll","pointerdown","mousemove","touchstart","keydown"].forEach(e=>addEventListener(e,go,{once:true,passive:true}));setTimeout(go,12000)})</script>
+<script>(()=>{const l=()=>{const a=document.createElement("script");a.src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js";a.onload=()=>{const b=document.createElement("script");b.src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js";b.onload=()=>window.dispatchEvent(new Event("gsap-ready"));document.head.appendChild(b)};document.head.appendChild(a)};let done=false;const go=e=>{if(done)return;if(e&&e.target&&e.target.closest&&e.target.closest(".burger,header nav,header .links"))return;done=true;l()};["scroll","pointerdown","mousemove","touchstart","keydown"].forEach(e=>addEventListener(e,go,{passive:true}));setTimeout(go,12000)})</script>
 <script>
 (function(){
  var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -1865,6 +1853,8 @@ document.addEventListener('click',function(e){
 <style>
 /* ===== APPROVED MOCKUPS 2026-12-31 — Mawaeen + AM8 + MONTATO, full frame, no crop ===== */
 .flag-media .flag-main img{aspect-ratio:8/5;object-fit:cover;object-position:center}
+#menu-demo .menu-case-media{background:#140d06}
+#menu-demo .menu-case-media img{object-fit:contain;object-position:center}
 .am8-case .menu-case-media{background:#180c06}
 .am8-case .menu-case-media img{object-fit:contain;object-position:center}
 .menu-case.montato-case{border-color:rgba(232,201,127,.45);background:linear-gradient(160deg,#101736 0%,#0a0f24 55%,#0b0914 130%)}

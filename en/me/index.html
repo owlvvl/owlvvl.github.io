@@ -60,7 +60,7 @@ ul.tick li::before{content:"✓";position:absolute;inset-inline-start:2px;color:
 .card h3{margin-top:0}.card p{font-size:.94rem;margin:0}
 .card a.more{color:var(--acc);font-weight:800;font-size:.9rem;display:inline-block;margin-top:10px}
 .wcard{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:rgba(255,255,255,.025)}
-.wcard img{width:100%;height:190px;object-fit:cover;display:block}
+.wcard img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;display:block}.wcard.portrait img{aspect-ratio:9/16}.wcard.xwide img{aspect-ratio:900/428}
 .wcard .wb{padding:18px}.wcard h3{margin:0 0 4px}.wcard p{font-size:.93rem;margin:0}
 .tag{display:inline-block;border:1px solid rgba(200,255,46,.45);color:var(--acc);border-radius:999px;padding:3px 14px;font-size:.8rem;font-weight:800;margin-bottom:12px}
 .steps{counter-reset:st;list-style:none;margin:10px 0 16px}
@@ -102,14 +102,14 @@ header:has(nav.open){backdrop-filter:none;-webkit-backdrop-filter:none;backgroun
 .proj{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;margin:16px 0}
 .pcard{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:rgba(255,255,255,.025);display:block;transition:.25s}
 .pcard:hover{border-color:rgba(200,255,46,.5);transform:translateY(-3px)}
-.pcard img{width:100%;height:150px;object-fit:cover;object-position:center top;display:block}
+.pcard img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:center top;display:block}.pcard.portrait img{aspect-ratio:9/16}.pcard.xwide img{aspect-ratio:900/428}
 .pcard .pb{padding:14px 16px}
 .pcard h3{margin:0 0 4px;font-size:1rem}
 .pcard p{font-size:.88rem;margin:0}
 .pcard .tag{color:var(--acc);font-size:.78rem;font-weight:800}
 .opinion{border-inline-start:3px solid var(--acc);padding:6px 18px;margin:10px 0}
 .opinion p{font-size:1.05rem;color:var(--ink)}
-@media(max-width:760px){.me-hero{grid-template-columns:1fr;gap:20px}.me-photo{width:100%;height:280px}.stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.me-hero{grid-template-columns:1fr;gap:20px}.me-photo{width:min(100%,320px);height:auto;aspect-ratio:560/613;margin-inline:auto}.stats{grid-template-columns:repeat(2,1fr)}}
 @media(prefers-reduced-motion:reduce){.pcard{transition:none}.pcard:hover{transform:none}}
 .nav nav{gap:11px;font-size:.85rem}.nav>.btn{white-space:nowrap;padding:10px 18px}.logo{white-space:nowrap}
 @media(min-width:1100px){header .wrap{max-width:1180px}}
@@ -122,7 +122,7 @@ header:has(nav.open){backdrop-filter:none;-webkit-backdrop-filter:none;backgroun
 header:has(nav.open){backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
 @media(min-width:901px) and (max-width:1180px){.nav nav:not(.open),.links:not(.open){display:none!important}}
 @media(min-width:901px){
-header nav.open,header .links.open{position:fixed!important;top:80px;inset-inline-end:22px;width:min(440px,calc(100vw - 44px));display:grid!important;grid-template-columns:1fr 1fr;gap:6px;padding:16px;border:1px solid rgba(200,255,46,.3);border-radius:22px;background:rgba(10,9,16,.97);box-shadow:0 28px 70px rgba(0,0,0,.55);z-index:81;font-size:.98rem;font-weight:800;color:var(--ink);animation:owlMenuIn .28s cubic-bezier(.2,.9,.3,1.15) both}
+header nav.open,header .links.open{position:fixed!important;top:80px;inset-inline-end:22px;width:min(440px,calc(100vw - 44px));display:grid!important;grid-template-columns:1fr 1fr;gap:6px;padding:16px;border:1px solid rgba(200,255,46,.3);border-radius:22px;background:rgba(10,9,16,.97);box-shadow:0 28px 70px rgba(0,0,0,.55);z-index:81;font-size:.98rem;font-weight:800;color:var(--ink);animation:owlMenuIn .16s ease-out both}
 header nav.open a,header .links.open a{display:block!important;padding:11px 14px;border-radius:13px;background:rgba(255,255,255,.035);white-space:nowrap}
 header nav.open a:hover,header .links.open a:hover{background:rgba(200,255,46,.13);color:var(--acc)}
 header .links.open .d-only{display:none!important}
@@ -136,7 +136,7 @@ header nav.open a,header .links.open a{padding:7px 20px;border-radius:999px}
 header nav.open a:active,header .links.open a:active{background:rgba(200,255,46,.14);color:var(--acc)}
 }
 @media(prefers-reduced-motion:reduce){header nav.open,header .links.open{animation:none}}
-</style></head>
+</style><style id="owl-menu-fast">header{transition:none!important}.burger{touch-action:manipulation;-webkit-tap-highlight-color:transparent}header nav.open,header .links.open{will-change:transform,opacity;box-shadow:0 18px 44px rgba(0,0,0,.5)!important}.aur{will-change:transform;transform:translateZ(0)}header.scrolled{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:rgba(8,7,12,.94)!important}html:has(header nav.open,header .links.open) .aur,html:has(header nav.open,header .links.open) .banner-track,html:has(header nav.open,header .links.open) .mq,html:has(header nav.open,header .links.open) .hscroll-inner,html:has(header nav.open,header .links.open) .owlw{animation-play-state:paused!important}</style></head>
 <body>
 <header><div class="wrap nav">
 <a class="logo" href="/en/">OWL<i>V</i>VL</a>
@@ -215,11 +215,11 @@ header nav.open a:active,header .links.open a:active{background:rgba(200,255,46,
 <a class="pcard" href="/en/library/mawaeen-store/"><img src="/assets/img30.webp" alt="Mawaeen — UAE" width="1200" height="750" loading="lazy" decoding="async"><div class="pb"><div class="tag">Shopify Store</div><h3>Mawaeen — UAE</h3><p>Arabic-first hospitality store, fast and light on mobile.</p></div></a>
 <a class="pcard" href="/en/library/am8-store/"><img src="/assets/img28.webp" alt="AM8 Menswear" width="1200" height="750" loading="lazy" decoding="async"><div class="pb"><div class="tag">Fashion Store</div><h3>AM8 Menswear</h3><p>Fashion store with real products and an outfit styling board.</p></div></a>
 <a class="pcard" href="/en/library/montato/"><img src="/assets/img29.webp" alt="MONTATO" width="1200" height="750" loading="lazy" decoding="async"><div class="pb"><div class="tag">Accessories Showcase</div><h3>MONTATO</h3><p>Accessories showcase in a navy and gold identity.</p></div></a>
-<a class="pcard" href="/en/library/laffa-menu/"><img src="/assets/img25.webp" alt="Laffa w Furn" width="900" height="428" loading="lazy" decoding="async"><div class="pb"><div class="tag">Digital Menu</div><h3>Laffa w Furn</h3><p>Interactive menu (demo) that builds the order and sends it on WhatsApp.</p></div></a>
-<a class="pcard" href="/en/library/shay-wshwayat/"><img src="/assets/img22.webp" alt="Shay w Shwayat" width="420" height="747" loading="lazy" decoding="async"><div class="pb"><div class="tag">Ad Reel</div><h3>Shay w Shwayat</h3><p>Reel for a gallery with a warm, clear presence.</p></div></a>
-<a class="pcard" href="/en/library/reel-same-product/"><img src="/assets/img09.webp" alt="Same Product, Two Lines" width="340" height="605" loading="lazy" decoding="async"><div class="pb"><div class="tag">Ad Reel</div><h3>Same Product, Two Lines</h3><p>How wording changes a product's value in the customer's eyes.</p></div></a>
-<a class="pcard" href="/en/library/reel-perfume/"><img src="/assets/img10.webp" alt="Does Your Brand Look Cheaper Than Its Price?" width="340" height="605" loading="lazy" decoding="async"><div class="pb"><div class="tag">Ad Reel</div><h3>Does Your Brand Look Cheaper Than Its Price?</h3><p>A reel on brand perception and pricing.</p></div></a>
-<a class="pcard" href="/en/library/story-tree/"><img src="/assets/img12.webp" alt="The Man Who Planted a Tree" width="340" height="605" loading="lazy" decoding="async"><div class="pb"><div class="tag">Short Story</div><h3>The Man Who Planted a Tree</h3><p>A short human story with a hook in seconds and a memorable ending.</p></div></a>
+<a class="pcard xwide" href="/en/library/laffa-menu/"><img src="/assets/img25.webp" alt="Laffa w Furn" width="900" height="428" loading="lazy" decoding="async"><div class="pb"><div class="tag">Digital Menu</div><h3>Laffa w Furn</h3><p>Interactive menu (demo) that builds the order and sends it on WhatsApp.</p></div></a>
+<a class="pcard portrait" href="/en/library/shay-wshwayat/"><img src="/assets/img22.webp" alt="Shay w Shwayat" width="420" height="747" loading="lazy" decoding="async"><div class="pb"><div class="tag">Ad Reel</div><h3>Shay w Shwayat</h3><p>Reel for a gallery with a warm, clear presence.</p></div></a>
+<a class="pcard portrait" href="/en/library/reel-same-product/"><img src="/assets/img09.webp" alt="Same Product, Two Lines" width="340" height="605" loading="lazy" decoding="async"><div class="pb"><div class="tag">Ad Reel</div><h3>Same Product, Two Lines</h3><p>How wording changes a product's value in the customer's eyes.</p></div></a>
+<a class="pcard portrait" href="/en/library/reel-perfume/"><img src="/assets/img10.webp" alt="Does Your Brand Look Cheaper Than Its Price?" width="340" height="605" loading="lazy" decoding="async"><div class="pb"><div class="tag">Ad Reel</div><h3>Does Your Brand Look Cheaper Than Its Price?</h3><p>A reel on brand perception and pricing.</p></div></a>
+<a class="pcard portrait" href="/en/library/story-tree/"><img src="/assets/img12.webp" alt="The Man Who Planted a Tree" width="340" height="605" loading="lazy" decoding="async"><div class="pb"><div class="tag">Short Story</div><h3>The Man Who Planted a Tree</h3><p>A short human story with a hook in seconds and a memorable ending.</p></div></a>
 </div>
 <div class="rel"><a href="/en/library/">See some of our work in the library</a><a href="/en/#work">Our work on the homepage</a></div>
 </section>
@@ -238,7 +238,7 @@ header nav.open a:active,header .links.open a:active{background:rgba(200,255,46,
 <footer><div class="wrap">
 <div class="logo">OWL<i>V</i>VL</div>
 <div>© 2026 OWLVVL — Creative studio and digital marketing for Egypt and Gulf brands.</div>
-<div class="flinks"><a href="/en/">Home</a><a href="/en/services/">Services</a><a href="/en/library/">Work Library</a><a href="/en/try/">Try It Live</a><a href="/en/tools/">Free Tools</a><a href="/en/blog/">Articles</a><a href="/en/me/">About Magdy</a><a href="/me/" hreflang="ar" lang="ar">العربية</a><a href="https://wa.me/201027745990?text=Hi%20Magdy%2C%20I%20saw%20the%20Who%27s%20Behind%20OWLVVL%20page%20and%20I%20want%20to%20talk%20about%20my%20brand" target="_blank" rel="noopener">WhatsApp</a></div>
+<div class="flinks"><a href="/en/">Home</a><a href="/en/library/">Work Library</a><a href="/en/blog/">Articles</a><a href="/en/me/">Who's Behind OWLVVL</a><a href="/me/" hreflang="ar" lang="ar">العربية</a><a href="https://wa.me/201027745990?text=Hi%20Magdy%2C%20I%20saw%20the%20Who%27s%20Behind%20OWLVVL%20page%20and%20I%20want%20to%20talk%20about%20my%20brand" target="_blank" rel="noopener">WhatsApp</a></div>
 </div></footer>
 <a class="fab btn btn-acc" href="https://wa.me/201027745990?text=Hi%20Magdy%2C%20I%20saw%20the%20Who%27s%20Behind%20OWLVVL%20page%20and%20I%20want%20to%20talk%20about%20my%20brand" target="_blank" rel="noopener">Get Your Free Sample on WhatsApp</a>
 <script>(function(){var b=document.querySelector('.burger'),n=document.querySelector('.nav nav');if(!b||!n)return;b.addEventListener('click',function(){var o=n.classList.toggle('open');b.textContent=o?'✕':'☰';b.setAttribute('aria-expanded',o)});n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.textContent='☰'}})})();</script><script id="owl-menu-close">(function(){function close(){var n=document.querySelector('header nav.open,header .links.open'),b=document.querySelector('.burger');if(n)n.classList.remove('open');if(b){b.textContent='☰';b.setAttribute('aria-expanded','false')}}document.addEventListener('click',function(e){if(!e.target.closest('header nav,header .links,.burger'))close()});document.addEventListener('keydown',function(e){if(e.key==='Escape')close()})})();</script></body>

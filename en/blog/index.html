@@ -60,7 +60,7 @@ ul.tick li::before{content:"✓";position:absolute;inset-inline-start:2px;color:
 .card h3{margin-top:0}.card p{font-size:.94rem;margin:0}
 .card a.more{color:var(--acc);font-weight:800;font-size:.9rem;display:inline-block;margin-top:10px}
 .wcard{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:rgba(255,255,255,.025)}
-.wcard img{width:100%;height:190px;object-fit:cover;display:block}
+.wcard img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;display:block}.wcard.portrait img{aspect-ratio:9/16}.wcard.xwide img{aspect-ratio:900/428}
 .wcard .wb{padding:18px}.wcard h3{margin:0 0 4px}.wcard p{font-size:.93rem;margin:0}
 .tag{display:inline-block;border:1px solid rgba(200,255,46,.45);color:var(--acc);border-radius:999px;padding:3px 14px;font-size:.8rem;font-weight:800;margin-bottom:12px}
 .steps{counter-reset:st;list-style:none;margin:10px 0 16px}
@@ -98,7 +98,7 @@ header:has(nav.open){backdrop-filter:none;-webkit-backdrop-filter:none;backgroun
 header:has(nav.open){backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
 @media(min-width:901px) and (max-width:1180px){.nav nav:not(.open),.links:not(.open){display:none!important}}
 @media(min-width:901px){
-header nav.open,header .links.open{position:fixed!important;top:80px;inset-inline-end:22px;width:min(440px,calc(100vw - 44px));display:grid!important;grid-template-columns:1fr 1fr;gap:6px;padding:16px;border:1px solid rgba(200,255,46,.3);border-radius:22px;background:rgba(10,9,16,.97);box-shadow:0 28px 70px rgba(0,0,0,.55);z-index:81;font-size:.98rem;font-weight:800;color:var(--ink);animation:owlMenuIn .28s cubic-bezier(.2,.9,.3,1.15) both}
+header nav.open,header .links.open{position:fixed!important;top:80px;inset-inline-end:22px;width:min(440px,calc(100vw - 44px));display:grid!important;grid-template-columns:1fr 1fr;gap:6px;padding:16px;border:1px solid rgba(200,255,46,.3);border-radius:22px;background:rgba(10,9,16,.97);box-shadow:0 28px 70px rgba(0,0,0,.55);z-index:81;font-size:.98rem;font-weight:800;color:var(--ink);animation:owlMenuIn .16s ease-out both}
 header nav.open a,header .links.open a{display:block!important;padding:11px 14px;border-radius:13px;background:rgba(255,255,255,.035);white-space:nowrap}
 header nav.open a:hover,header .links.open a:hover{background:rgba(200,255,46,.13);color:var(--acc)}
 header .links.open .d-only{display:none!important}
@@ -112,7 +112,7 @@ header nav.open a,header .links.open a{padding:7px 20px;border-radius:999px}
 header nav.open a:active,header .links.open a:active{background:rgba(200,255,46,.14);color:var(--acc)}
 }
 @media(prefers-reduced-motion:reduce){header nav.open,header .links.open{animation:none}}
-</style></head>
+</style><style id="owl-menu-fast">header{transition:none!important}.burger{touch-action:manipulation;-webkit-tap-highlight-color:transparent}header nav.open,header .links.open{will-change:transform,opacity;box-shadow:0 18px 44px rgba(0,0,0,.5)!important}.aur{will-change:transform;transform:translateZ(0)}header.scrolled{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:rgba(8,7,12,.94)!important}html:has(header nav.open,header .links.open) .aur,html:has(header nav.open,header .links.open) .banner-track,html:has(header nav.open,header .links.open) .mq,html:has(header nav.open,header .links.open) .hscroll-inner,html:has(header nav.open,header .links.open) .owlw{animation-play-state:paused!important}</style></head>
 <body>
 <header><div class="wrap nav">
 <a class="logo" href="/en/">OWL<i>V</i>VL</a>
@@ -144,7 +144,7 @@ header nav.open a:active,header .links.open a:active{background:rgba(200,255,46,
 <footer><div class="wrap">
 <div class="logo">OWL<i>V</i>VL</div>
 <div>© 2026 OWLVVL — AI creative studio for brands in Egypt and the Gulf.</div>
-<div class="flinks"><a href="/en/">Home</a><a href="/en/services/">Services</a><a href="/en/library/">Work Library</a><a href="/en/try/">Try It Live</a><a href="/en/tools/">Free Tools</a><a href="/en/fonts/">Arabic Fonts</a><a href="/en/ai-tools-guide/">AI Tools Guide</a><a href="/en/blog/">Articles</a><a href="/en/me/">Who's Behind OWLVVL</a><a href="/blog/" hreflang="ar" lang="ar">العربية</a><a href="https://wa.me/201027745990?text=Hi%20OWLVVL%2C%20I%20want%20a%20free%20sample%20for%20my%20brand" target="_blank" rel="noopener">WhatsApp</a></div>
+<div class="flinks"><a href="/en/">Home</a><a href="/en/library/">Work Library</a><a href="/en/blog/">Articles</a><a href="/en/me/">Who's Behind OWLVVL</a><a href="/blog/" hreflang="ar" lang="ar">العربية</a><a href="https://wa.me/201027745990?text=Hi%20OWLVVL%2C%20I%20want%20a%20free%20sample%20for%20my%20brand" target="_blank" rel="noopener">WhatsApp</a></div>
 </div></footer>
 <a class="fab btn btn-acc" href="https://wa.me/201027745990?text=Hi%20OWLVVL%2C%20I%20want%20a%20free%20sample%20for%20my%20brand" target="_blank" rel="noopener">Get Your Free Sample on WhatsApp</a>
 <script>(function(){var b=document.querySelector('.burger'),n=document.querySelector('.nav nav');if(!b||!n)return;b.addEventListener('click',function(){var o=n.classList.toggle('open');b.textContent=o?'✕':'☰';b.setAttribute('aria-expanded',o)});n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.textContent='☰'}})})();</script>
