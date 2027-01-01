@@ -37,3 +37,104 @@ header nav.open .m-chips a,header .links.open .m-chips a{display:block;padding:1
 @media(max-width:900px){header .nav nav.open,header .nav .links.open{display:grid!important;grid-template-columns:1fr 1fr!important;flex-direction:initial}}
 
 /* header spacing parity fix 2027-01-01 */.wrap.nav{padding-inline:22px}
+
+/* Menu redesign 2027-01-01 (Magdy): slim elegant list, collapsible service groups */
+@media(max-width:1199px){
+ header .nav nav.open,header .nav .links.open{display:flex!important;flex-direction:column!important;grid-template-columns:none!important;align-items:stretch!important;justify-content:flex-start!important;gap:0!important;padding:10px 26px calc(26px + env(safe-area-inset-bottom,0px))!important}
+ header nav.open>a,header .links.open>a{display:flex!important;align-items:center;justify-content:space-between;width:100%;padding:15px 2px!important;text-align:start!important;font-size:1.12rem!important;font-weight:800!important;letter-spacing:.01em;line-height:1.35;border:0!important;border-bottom:1px solid rgba(255,255,255,.08)!important;border-radius:0!important;background:none!important;color:var(--ink,#f4f1fa)}
+ header nav.open>a::after,header .links.open>a::after{content:"↗";font-size:.85rem;color:var(--acc,#c8ff2e);opacity:.75}
+ [dir="rtl"] header nav.open>a::after,[dir="rtl"] header .links.open>a::after{content:"↖"}
+ header nav.open>a:active,header .links.open>a:active{color:var(--acc,#c8ff2e)}
+ header nav.open .m-grp,header .links.open .m-grp{display:block;width:100%;margin:0;border-bottom:1px solid rgba(255,255,255,.08)}
+ header nav.open .m-grp>b,header .links.open .m-grp>b{display:flex;align-items:center;justify-content:space-between;width:100%;padding:15px 2px;margin:0;font-size:1.02rem;font-weight:800;color:var(--ink,#f4f1fa);cursor:pointer;-webkit-tap-highlight-color:transparent}
+ header nav.open .m-grp>b::after,header .links.open .m-grp>b::after{content:"+";font-size:1.25rem;font-weight:400;color:var(--acc,#c8ff2e);transition:transform .25s}
+ header nav.open .m-grp.expanded>b,header .links.open .m-grp.expanded>b{color:var(--acc,#c8ff2e)}
+ header nav.open .m-grp.expanded>b::after,header .links.open .m-grp.expanded>b::after{transform:rotate(45deg)}
+ header nav.open .m-chips,header .links.open .m-chips{display:none!important}
+ header nav.open .m-grp.expanded .m-chips,header .links.open .m-grp.expanded .m-chips{display:flex!important;flex-direction:column;gap:0;padding:0 0 12px;padding-inline-start:14px}
+ header nav.open .m-chips a,header .links.open .m-chips a{display:block;padding:10px 2px!important;text-align:start!important;font-size:.98rem!important;font-weight:600!important;line-height:1.4;border:0!important;border-radius:0!important;background:none!important;color:var(--muted,#cdc7de);white-space:normal}
+ header nav.open .m-chips a:active,header .links.open .m-chips a:active{color:var(--acc,#c8ff2e)}
+ header nav.open>a:last-child,header .links.open>a:last-child{justify-content:center;padding:16px 2px 4px!important;font-size:.92rem!important;font-weight:700!important;color:var(--muted,#cdc7de);border-bottom:0!important}
+ header nav.open>a:last-child::after,header .links.open>a:last-child::after{content:none}
+}
+
+/* Anchor headings never under sticky header 2027-01-01 */
+html{scroll-padding-top:96px}
+section[id],h1[id],h2[id],h3[id],[id="cases"],[id="services"],[id="work"],[id="offer"],[id="faq"]{scroll-margin-top:96px}
+@media(max-width:900px){html{scroll-padding-top:88px}section[id],h1[id],h2[id],h3[id]{scroll-margin-top:88px}}
+
+/* Mobile services accordion 2027-01-01 (Magdy): 3 groups collapsed on mobile, desktop unchanged */
+@media(max-width:900px){
+ #services .svc-group{border-bottom:1px solid rgba(255,255,255,.09);padding:6px 0}
+ #services .svc-ghead{display:flex;align-items:center;gap:12px;padding:16px 2px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+ #services .svc-ghead::after{content:"+";margin-inline-start:auto;font-size:1.5rem;font-weight:300;color:var(--acc,#c8ff2e);transition:transform .25s}
+ #services .svc-group.expanded .svc-ghead::after{transform:rotate(45deg)}
+ #services .svc-group.expanded .svc-ghead h3{color:var(--acc,#c8ff2e)}
+ #services .svc-group:not(.expanded) .cards{display:none!important}
+ #services .svc-group.expanded .cards{display:grid!important;padding-bottom:18px}
+}
+
+/* Free Sample header button hidden on mobile everywhere (Instinct verified) */
+@media(max-width:900px){header .nav>.btn{display:none!important}}
+
+/* Header order normalized all pages (Instinct): logo edge, sample center, burger edge */
+header .nav .logo{order:1}
+header .nav nav,header .nav .links{order:2}
+header .nav>.btn{order:3;margin-inline-start:auto}
+header .nav .burger{order:4;margin-inline-start:10px}
+@media(min-width:1200px){header .nav>.btn{margin-inline-start:0}header .nav .burger{display:none!important}}
+
+/* Menu solid background + arrow alignment */
+@media(max-width:1199px){header .nav nav.open,header .nav .links.open{background:#08070c!important}header nav.open>a::after,header .links.open>a::after{line-height:1;align-self:center}}
+@media(max-width:900px){#services .svc-group.expanded .cards{grid-template-columns:1fr!important}#services .svc-group.expanded .card{opacity:1!important;transform:none!important}}
+
+/* Audit round 2 fixes 2027-01-01 */
+:focus-visible,summary:focus-visible,[role="button"]:focus-visible{outline:2px solid var(--acc,#c8ff2e);outline-offset:3px}
+body{padding-bottom:96px}
+.fab{max-width:min(92vw,420px);white-space:normal;text-align:center}
+input[type="file"]{color:var(--muted,#cdc7de);background:rgba(255,255,255,.04);border:1px dashed rgba(255,255,255,.25);border-radius:14px;padding:12px;width:100%}
+@media(min-width:641px) and (max-width:1199px){.fab{max-width:360px}}
+
+/* Services unified = 9 (2027-01-01): SEO/strategy are capabilities */
+.cap-note{font-size:.78rem;color:var(--acc,#c8ff2e);margin:2px 0 6px;font-weight:700}
+/* Floating WhatsApp pill: compact corner pill on mobile, never full-width over content */
+@media(max-width:900px){.fab{inset-inline-start:auto!important;inset-inline-end:14px!important;bottom:calc(14px + env(safe-area-inset-bottom,0px))!important;width:auto!important;max-width:62vw!important;padding:11px 16px!important;font-size:.85rem!important;justify-content:center}}
+
+/* Skip link (a11y, Track C audit) */.skip-link{position:fixed;top:-100px;inset-inline-start:16px;z-index:200;background:var(--acc,#c8ff2e);color:#141a05;font-weight:900;padding:12px 22px;border-radius:999px;transition:top .2s}.skip-link:focus-visible{top:14px;outline:3px solid #f4f1ea;outline-offset:2px}
+
+/* Pixel/interactive audit fixes 2027-01-01 (Track B) */
+/* 1) Decorative cursor glow / marquee bleed must never widen the page (AR home measured +150px mobile, +98px desktop). clip (not hidden) keeps position:sticky working. */
+html,body{overflow-x:clip}
+/* 2) Work cards on mobile: fixed 400px height clipped the CTA buttons (EN MONTATO cut in half, EN AM8 buttons fully hidden, AR AM8 bottom padding cut). Keep 400 as a floor, let content grow. */
+@media(max-width:900px){.menu-case{height:auto}}
+/* 3) Any image forced into a different-ratio box crops instead of stretching (EN laffa hero was stretched 24%). Class-level contain rules still win by specificity. */
+img{object-fit:cover}
+/* 4) Footer + FAQ tap targets were 19-30px tall; give them a usable hit area without changing the look. */
+footer .ft-group a{padding:7px 0}
+footer .ft-site a{padding:6px 0}
+.faq summary{padding:5px 0}
+/* 5) Try-preview cart line: card info padding (11px 13px) also applied inside the cart, squeezing the item name to one word per line. */
+.p-line .p-info{padding:0}
+/* 1b) The hero cursor-glow sits at the visual's edge and translates -50% past the viewport in RTL; clip it at the hero so the page itself never widens. */
+.hero{overflow-x:clip}
+
+/* Part B audit 2027-01-01: letter-spacing breaks Arabic letter joining — zero it on Arabic text (English .en labels keep theirs) */
+[dir="rtl"] .kicker,[dir="rtl"] .flag-kicker,[dir="rtl"] .menu-case-kicker,[dir="rtl"] .svc-index .si-group h4,[dir="rtl"] footer .ft-group h3,[dir="rtl"] .mind-bubble small,[dir="rtl"] h1,[dir="rtl"] h2{letter-spacing:0}
+[dir="rtl"] .kicker{text-transform:none}
+@media(max-width:1199px){[dir="rtl"] header nav.open>a,[dir="rtl"] header .links.open>a{letter-spacing:0}}
+/* Part B audit: LTR mirror for the two physical-side rules written for RTL */
+[dir="ltr"] .flag-list li{padding-right:0;padding-left:30px}
+[dir="ltr"] .flag-list li::before{right:auto;left:0}
+@media(max-width:900px){[dir="ltr"] .flag-list li{padding:12px 0 12px 34px}}
+@media(min-width:901px){[dir="ltr"] .menu-case-body{padding:30px 30px 30px 8px}}
+
+/* Part C audit (visual/a11y): orange CTA contrast 2.8->4.9, tap targets, fab height */
+.menu-case-cta .btn-acc{background:#c2410c;border-color:#c2410c}
+.am8-case .menu-case-cta .btn-acc{background:#c2410c;border-color:#c2410c}
+input[type=range]{min-height:36px}
+.card a.more{padding:8px 0}
+footer .ft-contact a{padding-block:6px}
+.logo{padding-block:8px}
+.brief-line input{min-height:44px}
+.brief-line input:focus-visible{outline:2px solid var(--acc,#c8ff2e);outline-offset:2px}
+@media(max-width:900px){.fab{line-height:1.35!important;padding:10px 16px!important}}
