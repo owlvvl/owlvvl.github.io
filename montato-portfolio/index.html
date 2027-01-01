@@ -47,4 +47,4 @@ $('big').onclick=()=>open_(el('img',{src:$('bigimg').src,alt:''}));
 V.forEach((v,i)=>el('video',{src:v,poster:T[i],controls:true,playsInline:true,preload:'none',onplay:e=>document.querySelectorAll('video').forEach(o=>o!==e.target&&o.pause())},$('reels')));
 function feed(r){$('feed').replaceChildren();$('tp').setAttribute('aria-pressed',!r);$('tr').setAttribute('aria-pressed',r);(r?[0,1,2,3,4,5]:[0,3,6,5,8,2,7,1,4]).forEach(i=>{const b=el('button',{className:'cell',ariaLabel:r?'تشغيل ريل':'فتح المنشور',onclick:()=>open_(r?el('video',{src:V[i],controls:true,autoplay:true,playsInline:true}):el('img',{src:P[i],alt:''}))},$('feed'));el('img',{src:r?T[i]:P[i],alt:''},b)})}
 $('tp').onclick=()=>feed(false);$('tr').onclick=()=>feed(true);feed(false);
-</script></body></html>
+</script><p style="text-align:center;margin:14px;font-size:.85rem"><a href="mailto:owlvvl1@gmail.com">owlvvl1@gmail.com</a></p></body></html>

@@ -233,7 +233,7 @@ footer .fbot{border-top:1px solid var(--line,rgba(255,255,255,.09));margin-top:2
 
 <section class="tool" id="price">
 <h2>Product Selling-Price Calculator</h2>
-<p class="sub">Enter your product cost and the margin you want; we calculate the selling price after fees and discount — so you never sell at a loss without noticing.</p>
+<p class="sub">Enter your product cost and the profit margin you want as a share of the selling price (not a markup on cost); we calculate the selling price after fees and discount — so you never sell at a loss without noticing.</p>
 <div class="frow">
 <div><label class="fl" for="pr-cost">Product cost</label><input type="number" id="pr-cost" min="0" step="any" placeholder="e.g. 100"></div>
 <div><label class="fl" for="pr-margin">Margin %</label><input type="number" id="pr-margin" min="0" step="any" value="40"></div>
@@ -337,7 +337,8 @@ $('cp-go').onclick=function(){
 $('pr-go').onclick=function(){
  var cost=parseFloat($('pr-cost').value),m=parseFloat($('pr-margin').value)||0,fee=parseFloat($('pr-fee').value)||0,disc=parseFloat($('pr-disc').value)||0,cur=$('pr-cur').value,out=$('pr-out');
  if(!(cost>0)){out.textContent='Enter the product cost first.';return}
- var target=cost*(1+m/100);
+ if(m>=100){out.textContent='Margin must be under 100% — check the number.';return}
+ var target=cost/(1-m/100);
  var denom=(1-fee/100)*(1-disc/100);
  if(denom<=0){out.textContent='Fees plus discount exceed 100% — check the numbers.';return}
  var list=target/denom,afterDisc=list*(1-disc/100),fees=afterDisc*fee/100,profit=afterDisc-fees-cost;
@@ -381,10 +382,10 @@ $('wl-go').onclick=function(){
 <div class="fbrand"><div class="logo">OWL<i>V</i>VL</div><p>AI creative studio and digital marketing for brands in Egypt and the Gulf — see a real preview before you pay.</p></div>
 <nav class="fcol" aria-label="Site"><h3>Site</h3><a href="/en/">Home</a><a href="/en/#work">Our Work</a><a href="/en/library/">Work Library</a><a href="/en/blog/">Articles</a><a href="/en/me/">Who's Behind OWLVVL</a></nav>
 <nav class="fcol" aria-label="Services"><h3>Services</h3><a href="/en/services/">Services</a><a href="/en/shopify-store/">Shopify Stores</a><a href="/en/ai-reels-ads/">AI Ad Reels</a><a href="/en/digital-menu/">Digital Menu</a><a href="/en/store-website-design/">Website Design</a><a href="/en/product-photography/">Product Photography</a><a href="/en/social-media-management/">Social Media</a><a href="/en/paid-ads/">Paid Ads</a><a href="/en/brand-identity/">Brand Identity</a></nav>
-<nav class="fcol fcol-contact" aria-label="Contact"><h3>Contact</h3><a href="https://wa.me/201027745990?text=Hi%20OWLVVL%2C%20I%20came%20from%20your%20free%20tools%20and%20want%20the%20full%20work%20for%20my%20brand" target="_blank" rel="noopener">WhatsApp</a><a href="/" hreflang="ar" lang="ar">العربية</a></nav>
+<nav class="fcol fcol-contact" aria-label="Contact"><h3>Contact</h3><a href="https://wa.me/201027745990?text=Hi%20OWLVVL%2C%20I%20came%20from%20your%20free%20tools%20and%20want%20the%20full%20work%20for%20my%20brand" target="_blank" rel="noopener">WhatsApp</a><a href="/" hreflang="ar" lang="ar">العربية</a><a href="mailto:owlvvl1@gmail.com">owlvvl1@gmail.com</a><a href="/en/privacy/">Privacy</a></nav>
 </div>
-<div class="fbot">© 2026 OWLVVL — AI creative studio for brands in Egypt and the Gulf.</div>
+<div class="fbot">© <span class="yr">2027</span> OWLVVL — AI creative studio for brands in Egypt and the Gulf.</div>
 </div></footer>
 <a class="fab btn btn-acc" href="https://wa.me/201027745990?text=Hi%20OWLVVL%2C%20I%20came%20from%20your%20free%20tools%20and%20want%20the%20full%20work%20for%20my%20brand" target="_blank" rel="noopener">Want the full work done? WhatsApp us</a>
-<script>(function(){var b=document.querySelector('.burger'),n=document.querySelector('.nav nav');if(!b||!n)return;b.addEventListener('click',function(){var o=n.classList.toggle('open');b.textContent=o?'✕':'☰';b.setAttribute('aria-expanded',o)});n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.textContent='☰'}})})();</script><script id="owl-menu-close">(function(){function close(){var n=document.querySelector('header nav.open,header .links.open'),b=document.querySelector('.burger');if(n)n.classList.remove('open');if(b){b.textContent='☰';b.setAttribute('aria-expanded','false')}}document.addEventListener('click',function(e){if(!e.target.closest('header nav,header .links,.burger'))close()});document.addEventListener('keydown',function(e){if(e.key==='Escape')close()})})();</script></body>
+<script>(function(){var b=document.querySelector('.burger'),n=document.querySelector('.nav nav');if(!b||!n)return;b.addEventListener('click',function(){var o=n.classList.toggle('open');b.textContent=o?'✕':'☰';b.setAttribute('aria-expanded',o)});n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.textContent='☰'}})})();</script><script id="owl-menu-close">(function(){function close(){var n=document.querySelector('header nav.open,header .links.open'),b=document.querySelector('.burger');if(n)n.classList.remove('open');if(b){b.textContent='☰';b.setAttribute('aria-expanded','false')}}document.addEventListener('click',function(e){if(!e.target.closest('header nav,header .links,.burger'))close()});document.addEventListener('keydown',function(e){if(e.key==='Escape')close()})})();</script><script>document.querySelectorAll(".yr").forEach(function(e){e.textContent=new Date().getFullYear()})</script></body>
 </html>
