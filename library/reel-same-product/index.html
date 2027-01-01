@@ -136,6 +136,15 @@ header:has(nav.open){backdrop-filter:none;-webkit-backdrop-filter:none;backgroun
 @media(max-width:640px){.nav>.btn{display:none}}
 .nav nav{gap:11px;font-size:.85rem}.nav>.btn{white-space:nowrap;padding:10px 18px}.logo{white-space:nowrap}
 @media(min-width:1100px){header .wrap{max-width:1180px}}
+
+.work-hero .play-wrap{position:relative;display:block;border-radius:20px;overflow:hidden}
+.work-hero .play-wrap img{width:100%;height:auto;display:block}
+.work-hero .play-btn{position:absolute;inset:0;display:flex;flex-direction:column;gap:10px;align-items:center;justify-content:center;
+ background:linear-gradient(180deg,transparent 45%,rgba(5,4,10,.72));color:#fff;font-weight:900;font-size:1rem;text-align:center;padding:18px}
+.work-hero .play-btn .tri{width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+ background:rgba(200,255,46,.92);color:#141a05;font-size:1.5rem;padding-inline-start:4px;
+ box-shadow:0 14px 34px rgba(0,0,0,.5)}
+@media(max-width:720px){.work-hero .play-wrap{max-width:360px;margin:0 auto;width:100%}}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-3476M00YE2"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-3476M00YE2");document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a||typeof gtag!=="function")return;var h=a.getAttribute("href")||"";var p={link_url:h,link_text:(a.textContent||"").trim().slice(0,80),page_path:location.pathname};if(h.indexOf("wa.me/")>-1){gtag("event","whatsapp_click",p);gtag("event","generate_lead",p)}else if(a.classList.contains("btn")){gtag("event","cta_click",p)}else if(/^https?:/.test(h)&&h.indexOf(location.host)===-1){gtag("event","outbound_click",p)}})</script>
 <script defer src="/assets/meta-pixel.js"></script><style id="owl-menu-v2">
@@ -165,6 +174,11 @@ header nav.open a:active,header .links.open a:active{background:rgba(200,255,46,
 <nav>
       <a href="/#cases">من أعمالنا</a>
       <a href="/services/">الخدمات</a>
+      <a href="/before-after/">قبل / بعد</a>
+      <a href="/product-photography/">تصوير منتجات</a>
+      <a href="/social-media-management/">سوشيال ميديا</a>
+      <a href="/paid-ads/">إعلانات ممولة</a>
+      <a href="/brand-identity/">هوية بصرية</a>
       <a href="/library/">المكتبة</a>
       <a href="/tools/">الأدوات المجانية</a>
       <a href="/try/">جرّب بنفسك</a>
@@ -187,7 +201,7 @@ header nav.open a:active,header .links.open a:active{background:rgba(200,255,46,
 <a class="btn btn-ghost" href="https://www.instagram.com/owlvvl/" target="_blank" rel="noopener">شوفه على إنستجرام ↗</a>
 </div></div>
 <div class="work-hero">
-<img src="/assets/img09.webp" alt="نفس المنتج… جملتين" width="340" height="605" loading="lazy" decoding="async">
+<a class="play-wrap" href="https://www.instagram.com/owlvvl/" target="_blank" rel="noopener" aria-label="شوفه على إنستجرام"><img src="/assets/img09.webp" alt="نفس المنتج… جملتين" width="340" height="605" loading="lazy" decoding="async"><span class="play-btn"><span class="tri">▶</span>شوفه على إنستجرام</span></a>
 <div>
 <h2>البريفت</h2>
 <p>ريل قصة بيوري إن نفس المنتج ممكن يتباع أو يتركن حسب الجملة اللي بتتقال عنه — فكرة بسيطة بتنفيذ متحرك وصوت مصري.</p>
@@ -202,7 +216,7 @@ header nav.open a:active,header .links.open a:active{background:rgba(200,255,46,
 <footer><div class="wrap">
 <div class="logo">OWL<i>V</i>VL</div>
 <div>© 2026 OWLVVL — استوديو إبداعي وتسويق رقمي لبراندات مصر والخليج.</div>
-<div class="flinks"><a href="/">الرئيسية</a><a href="/#cases">من أعمالنا</a><a href="/library/">مكتبة الشغل</a><a href="/blog/">مقالات</a><a href="/me/">مين ورا OWLVVL</a><a href="/en/" hreflang="en" lang="en">English</a><a href="https://wa.me/201027745990?text=%D8%B9%D9%8A%D9%86%D8%A9%20%E2%80%94%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%B1%D9%8A%D9%84%20%D8%B2%D9%8A%20%C2%AB%D9%86%D9%81%D8%B3%20%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AC%E2%80%A6%20%D8%AC%D9%85%D9%84%D8%AA%D9%8A%D9%86%C2%BB%20%D9%84%D8%A8%D8%B1%D8%A7%D9%86%D8%AF%D9%8A" target="_blank" rel="noopener">واتساب</a></div>
+<div class="flinks"><a href="/">الرئيسية</a><a href="/#cases">من أعمالنا</a><a href="/library/">مكتبة الشغل</a><a href="/blog/">مقالات</a><a href="/me/">مين ورا OWLVVL</a><a href="/en/" hreflang="en" lang="en">English</a><a href="https://wa.me/201027745990?text=%D8%B9%D9%8A%D9%86%D8%A9%20%E2%80%94%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%B1%D9%8A%D9%84%20%D8%B2%D9%8A%20%C2%AB%D9%86%D9%81%D8%B3%20%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AC%E2%80%A6%20%D8%AC%D9%85%D9%84%D8%AA%D9%8A%D9%86%C2%BB%20%D9%84%D8%A8%D8%B1%D8%A7%D9%86%D8%AF%D9%8A" target="_blank" rel="noopener">واتساب</a></div><div class="flinks" style="margin-top:6px"><a href="/services/">الخدمات</a><a href="/shopify-store/">متاجر Shopify</a><a href="/ai-reels-ads/">ريلز إعلانية</a><a href="/digital-menu/">منيو رقمي</a><a href="/store-website-design/">تصميم مواقع</a><a href="/product-photography/">تصوير منتجات</a><a href="/social-media-management/">سوشيال ميديا</a><a href="/paid-ads/">إعلانات ممولة</a><a href="/brand-identity/">هوية بصرية</a></div>
 </div></footer>
 <a class="fab btn btn-acc" href="https://wa.me/201027745990?text=%D8%B9%D9%8A%D9%86%D8%A9%20%E2%80%94%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%B1%D9%8A%D9%84%20%D8%B2%D9%8A%20%C2%AB%D9%86%D9%81%D8%B3%20%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AC%E2%80%A6%20%D8%AC%D9%85%D9%84%D8%AA%D9%8A%D9%86%C2%BB%20%D9%84%D8%A8%D8%B1%D8%A7%D9%86%D8%AF%D9%8A" target="_blank" rel="noopener">اطلب ريل زي ده واتساب</a>
 <script>(function(){var b=document.querySelector('.burger'),n=document.querySelector('.nav nav');if(!b||!n)return;b.addEventListener('click',function(){var o=n.classList.toggle('open');b.textContent=o?'✕':'☰';b.setAttribute('aria-expanded',o)});n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.textContent='☰'}})})();</script><script id="owl-menu-close">(function(){function close(){var n=document.querySelector('header nav.open,header .links.open'),b=document.querySelector('.burger');if(n)n.classList.remove('open');if(b){b.textContent='☰';b.setAttribute('aria-expanded','false')}}document.addEventListener('click',function(e){if(!e.target.closest('header nav,header .links,.burger'))close()});document.addEventListener('keydown',function(e){if(e.key==='Escape')close()})})();</script></body>

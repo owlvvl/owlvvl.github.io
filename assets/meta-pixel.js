@@ -41,16 +41,17 @@
     bar.setAttribute("role", "dialog");
     bar.setAttribute("aria-label", ar ? "موافقة على التتبع" : "Tracking consent");
     bar.style.cssText =
-      "position:fixed;bottom:calc(14px + env(safe-area-inset-bottom,0px));inset-inline:14px;" +
-      "max-width:430px;margin-inline:auto;z-index:90;display:flex;gap:10px;align-items:center;" +
-      "background:rgba(10,9,16,.96);color:#f4f1ea;border:1px solid rgba(200,255,46,.35);" +
-      "border-radius:16px;padding:12px 14px;font-size:.85rem;line-height:1.6;" +
-      "box-shadow:0 18px 44px rgba(0,0,0,.5);font-family:inherit";
+      "position:fixed;bottom:calc(10px + env(safe-area-inset-bottom,0px));inset-inline:10px;" +
+      "max-width:430px;margin-inline:auto;z-index:90;display:flex;gap:8px;align-items:center;" +
+      "background:rgba(10,9,16,.94);color:#f4f1ea;border:1px solid rgba(200,255,46,.3);" +
+      "border-radius:14px;padding:8px 10px;font-size:.78rem;line-height:1.5;" +
+      "box-shadow:0 14px 36px rgba(0,0,0,.45);font-family:inherit;" +
+      "transition:opacity .6s ease,transform .6s ease";
     var txt = document.createElement("span");
     txt.style.flex = "1";
     txt.textContent = ar
-      ? "بنستخدم بيكسل ميتا لقياس زيارات الموقع وتحسين إعلاناتنا."
-      : "We use the Meta Pixel to measure visits and improve our ads.";
+      ? "بنستخدم ملفات تعريف ارتباط لتحسين تجربتك على الموقع."
+      : "We use cookies to improve your experience on the site.";
     function btn(label, yes) {
       var b = document.createElement("button");
       b.type = "button";
@@ -71,6 +72,14 @@
     bar.appendChild(btn(ar ? "موافق" : "Accept", true));
     bar.appendChild(btn(ar ? "لا شكراً" : "Decline", false));
     document.body.appendChild(bar);
+    // بيختفي لوحده بعد 12 ثانية من غير ما يتحفظ اختيار،
+    // ويرجع يظهر في الزيارة الجاية بس، مش يزاحم الصفحة كلها.
+    setTimeout(function () {
+      if (!bar.isConnected) return;
+      bar.style.opacity = "0";
+      bar.style.transform = "translateY(12px)";
+      setTimeout(function () { bar.remove(); }, 650);
+    }, 12000);
   }
 
   function idle() {

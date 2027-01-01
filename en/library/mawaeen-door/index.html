@@ -91,6 +91,15 @@ header:has(nav.open){backdrop-filter:none;-webkit-backdrop-filter:none;backgroun
 @media(max-width:640px){.fab{inset-inline:18px;justify-content:center}.nav>.btn{display:none}}
 .nav nav{gap:11px;font-size:.85rem}.nav>.btn{white-space:nowrap;padding:10px 18px}.logo{white-space:nowrap}
 @media(min-width:1100px){header .wrap{max-width:1180px}}
+
+.work-hero .play-wrap{position:relative;display:block;border-radius:20px;overflow:hidden}
+.work-hero .play-wrap img{width:100%;height:auto;display:block}
+.work-hero .play-btn{position:absolute;inset:0;display:flex;flex-direction:column;gap:10px;align-items:center;justify-content:center;
+ background:linear-gradient(180deg,transparent 45%,rgba(5,4,10,.72));color:#fff;font-weight:900;font-size:1rem;text-align:center;padding:18px}
+.work-hero .play-btn .tri{width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+ background:rgba(200,255,46,.92);color:#141a05;font-size:1.5rem;padding-inline-start:4px;
+ box-shadow:0 14px 34px rgba(0,0,0,.5);animation:sbFloat 4s ease-in-out infinite}
+@media(max-width:720px){.work-hero .play-wrap{max-width:360px;margin:0 auto;width:100%}}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-3476M00YE2"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-3476M00YE2");document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a||typeof gtag!=="function")return;var h=a.getAttribute("href")||"";var p={link_url:h,link_text:(a.textContent||"").trim().slice(0,80),page_path:location.pathname};if(h.indexOf("wa.me/")>-1){gtag("event","whatsapp_click",p);gtag("event","generate_lead",p)}else if(a.classList.contains("btn")){gtag("event","cta_click",p)}else if(/^https?:/.test(h)&&h.indexOf(location.host)===-1){gtag("event","outbound_click",p)}})</script>
 <script defer src="/assets/meta-pixel.js"></script><style id="owl-menu-v2">
@@ -136,7 +145,7 @@ header nav.open a:active,header .links.open a:active{background:rgba(200,255,46,
 <div class="crumb"><a href="/en/">OWLVVL</a> → <a href="/en/library/">Work Library</a> → From the Mawaeen Website… to Your Door</div>
 <div class="hero"><span class="tag">Delivery Reel</span><h1>From the Mawaeen Website… to Your Door</h1><p class="lead">A delivery reel for Mawaeen: from ordering on the website to the front door, in Gulf dialect with a fast rhythm.</p>
 <div class="cta-row"><a class="btn btn-acc" href="https://wa.me/201027745990?text=Hi%20OWLVVL%2C%20I%20saw%20%27From%20the%20Mawaeen%20Website%E2%80%A6%20to%20Your%20Door%27%20in%20your%20library%20and%20want%20work%20like%20it%20for%20my%20brand" target="_blank" rel="noopener">Order Work Like This</a><a class="btn btn-ghost" href="https://www.instagram.com/reel/DdV_O5hMZ1S/" target="_blank" rel="noopener">View It Live ↗</a></div></div>
-<div class="work-hero"><img src="/assets/img17.webp" alt="From the Mawaeen Website… to Your Door" width="420" height="747" loading="lazy" decoding="async">
+<div class="work-hero"><a class="play-wrap" href="https://www.instagram.com/reel/DdV_O5hMZ1S/" target="_blank" rel="noopener" aria-label="Watch the reel"><img src="/assets/img17.webp" alt="From the Mawaeen Website… to Your Door" width="420" height="747" loading="lazy" decoding="async"><span class="play-btn"><span class="tri">▶</span>Watch the reel</span></a>
 <div><h2>The Brief</h2><p>A delivery reel for Mawaeen: from ordering on the website to the front door, in Gulf dialect with a fast rhythm.</p><h2>What Was Done</h2><ul class="tick"><li>Order-to-door journey</li><li>Gulf dialect, fast rhythm</li><li>Real products throughout</li></ul>
 <p>Want the same level on your brand? Message us on WhatsApp and we start with a sample on your real work, before any commitment.</p>
 <div class="cta-row"><a class="btn btn-acc" href="https://wa.me/201027745990?text=Hi%20OWLVVL%2C%20I%20saw%20%27From%20the%20Mawaeen%20Website%E2%80%A6%20to%20Your%20Door%27%20in%20your%20library%20and%20want%20work%20like%20it%20for%20my%20brand" target="_blank" rel="noopener">Order Work Like This</a><a class="btn btn-ghost" href="/en/library/">Back to Library</a></div></div></div>
