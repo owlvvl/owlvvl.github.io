@@ -141,7 +141,7 @@ footer .ft-contact a{padding-block:6px}
 
 /* iPhone screenshot fixes 2027-01-01: opaque sticky header (lime CTA no longer bleeds/cut under pill), footer clears bottom dock, svc-index + footer services accordions on mobile */
 @media(max-width:900px){
- header{background:rgba(8,7,12,.96)!important}
+ header{top:0!important;left:0!important;right:0!important;width:auto!important;border-radius:0!important;background:#08070c!important;padding-top:env(safe-area-inset-top,0px)} header .nav{padding-left:16px!important;padding-right:16px!important}
  footer{padding-bottom:calc(132px + env(safe-area-inset-bottom,0px))!important}
  .svc-index .si-groups{gap:0!important}
  .svc-index .si-group{border-bottom:1px solid rgba(255,255,255,.09)}
@@ -151,17 +151,17 @@ footer .ft-contact a{padding-block:6px}
  .svc-index .si-group:not(.expanded)>a{display:none!important}
  .svc-index .si-group.expanded>a{display:flex!important}
  .svc-index .si-group.expanded{padding-bottom:12px}
- /* footer services: 3 groups side by side in one row, each + opens its list below (Magdy 2027-01-01) */
- footer .ft-groups{grid-template-columns:repeat(3,1fr)!important;gap:0 14px!important;align-items:start}
+ /* footer services: full-width rows, each + opens its three links and closes the others (Magdy 2027-01-02) */
+ footer .ft-groups{grid-template-columns:1fr!important;gap:0!important;align-items:stretch}
  footer .ft-group{border-top:1px solid rgba(255,255,255,.09);min-width:0}
- footer .ft-group h3{display:flex;align-items:flex-start;gap:4px;padding:14px 0 12px;margin:0!important;cursor:pointer;font-size:.82rem!important;line-height:1.5;min-height:66px;-webkit-tap-highlight-color:transparent}
+ footer .ft-group h3{display:flex;align-items:center;gap:8px;padding:16px 2px;margin:0!important;cursor:pointer;font-size:.92rem!important;line-height:1.5;min-height:0;-webkit-tap-highlight-color:transparent}
  footer .ft-group h3::after{content:"+";margin-inline-start:auto;flex:none;font-size:1.35rem;line-height:1;font-weight:300;color:var(--acc,#c8ff2e);transition:transform .25s}
  footer .ft-group.expanded h3::after{transform:rotate(45deg)}
  footer .ft-group:not(.expanded)>a{display:none!important}
- footer .ft-group.expanded>a{display:block!important;padding:9px 0!important;font-size:.8rem!important;line-height:1.55;border-top:1px solid rgba(255,255,255,.06)}
+ footer .ft-group.expanded>a{display:block!important;padding:10px 2px!important;font-size:.86rem!important;line-height:1.55;border-top:1px solid rgba(255,255,255,.06)}
  footer .ft-group.expanded{padding-bottom:12px}
- [dir="ltr"] footer .ft-group h3{font-size:.76rem!important;gap:2px}
+ [dir="ltr"] footer .ft-group h3{font-size:.86rem!important;gap:6px}
  [dir="ltr"] footer .ft-group h3::after{font-size:1.15rem}
  footer .ft-all{grid-column:1/-1;padding:14px 0 2px!important}
 }
-@media(max-width:900px){header::before{content:"";position:absolute;left:-14px;right:-14px;top:-14px;height:14px;background:#08070c;pointer-events:none}}
+
