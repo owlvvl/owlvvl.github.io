@@ -90,6 +90,9 @@ header nav.open .m-only,header .links.open .m-only{display:block}
 
 /* Instinct fix 2027-01-01: Arabic desktop nav fits one row; burger takes over below 1200px */
 @media(min-width:1200px){
- header .wrap{max-width:1240px}
- header .nav nav{gap:7px}
+ header .wrap{max-width:1240px!important}
+ header .nav nav{gap:7px!important}
+}
+@media(min-width:901px){
+ header .nav nav a.m-only{display:none!important}
 }
