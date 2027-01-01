@@ -12,3 +12,28 @@
 
 /* Instinct fix 2027-01-01 (round 4): burger only below 1200px; menu scroll contained */@media(min-width:1200px){header .burger{display:none!important}}header nav.open,header .links.open{overscroll-behavior:contain}@media(max-width:1199px){html:has(header nav.open,header .links.open){overflow:hidden}}@media(min-width:901px) and (max-width:1199px){header nav.open,header .links.open{max-height:calc(100dvh - 100px);overflow-y:auto}}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--acc,#c8ff2e);outline-offset:2px}
 /* Instinct fix 2027-01-01 (round 5): WhatsApp pill no longer covers the open menu's last item; header content inset at 901-1199 */html:has(header nav.open,header .links.open) .fab{display:none!important}@media(min-width:901px) and (max-width:1199px){header .wrap{padding-inline:22px}}
+/* Mobile menu shortened 2027-01-01: main links + 3 compact service groups, fits one screen */
+header:has(nav.open,.links.open){z-index:90}
+html:has(header nav.open,header .links.open) .m-dock,html:has(header nav.open,header .links.open) .fab{display:none!important}
+header nav.open .m-grp,header .links.open .m-grp{display:block;text-align:start}
+header nav.open .m-grp>b,header .links.open .m-grp>b{display:block;color:var(--acc,#c8ff2e);font-size:.78rem;font-weight:900;margin-bottom:6px}
+header nav.open .m-chips,header .links.open .m-chips{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+header nav.open .m-chips a,header .links.open .m-chips a{display:block;padding:10px 4px;text-align:center;font-size:.8rem;font-weight:800;line-height:1.35;border-radius:12px;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.07);white-space:normal}
+@media(max-width:900px){
+ header:has(nav.open,.links.open){background:rgba(8,7,12,.98)!important;border-color:transparent}
+ header nav.open,header .links.open{display:grid!important;grid-template-columns:1fr 1fr;align-content:start;justify-content:stretch;gap:10px;inset:74px 0 0;padding:16px 20px calc(20px + env(safe-area-inset-bottom,0px))!important;max-height:calc(100dvh - 74px);overflow-y:auto;overscroll-behavior:contain;font-size:1rem!important}
+ header nav.open>a,header .links.open>a{display:block;padding:14px 10px;text-align:center;font-size:1.05rem;font-weight:900;line-height:1.4;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09)}
+ header nav.open .m-grp,header .links.open .m-grp{grid-column:1/-1;margin-top:4px}
+ header nav.open>a:last-child,header .links.open>a:last-child{grid-column:1/-1;padding:9px;font-size:.9rem;color:var(--muted,#cdc7de);background:none;border:0}
+}
+@media(min-width:901px) and (max-width:1199px){
+ header nav.open .m-grp,header .links.open .m-grp{grid-column:1/-1}
+ header nav.open>a:last-child,header .links.open>a:last-child{grid-column:1/-1;text-align:center}
+}
+@media(max-width:900px){
+ header .nav nav.open,header .nav .links.open{position:fixed!important;inset:74px 0 0!important;align-items:stretch!important;justify-content:stretch!important;align-content:start!important;background:rgba(8,7,12,.99)!important}
+ header .nav nav.open>a,header .nav .links.open>a{width:auto}
+}
+@media(max-width:900px){header .nav nav.open,header .nav .links.open{display:grid!important;grid-template-columns:1fr 1fr!important;flex-direction:initial}}
+
+/* header spacing parity fix 2027-01-01 */.wrap.nav{padding-inline:22px}
