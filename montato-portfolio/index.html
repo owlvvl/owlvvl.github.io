@@ -1,0 +1,50 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MONTATO | تصوّر المحتوى</title>
+<meta name="description" content="تصور مقترح لحضور MONTATO على إنستجرام: أطقم مجوهرات وريلز بهوية واحدة.">
+<meta property="og:title" content="MONTATO | تصوّر المحتوى"><meta property="og:description" content="القطعة التي لا تُرى، لا تُطلب.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://owlvvl.github.io/montato-portfolio/">
+<meta property="og:image" content="https://owlvvl.github.io/montato-portfolio/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://owlvvl.github.io/montato-portfolio/og-image.jpg">
+<link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa&family=El+Messiri:wght@500;700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#071130;--panel:#0f1c47;--ink:#eef0f7;--gold:#dcb75e;--stone:#e9b93b;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:18px/1.8 Tajawal,Tahoma,sans-serif;text-align:center}
+h1,h2{font-family:'El Messiri',Tahoma,serif;line-height:1.4}h1{font-size:clamp(34px,7vw,64px)}h2{font-size:clamp(28px,5vw,42px);color:var(--gold);margin-bottom:20px}
+section{max-width:1040px;margin:auto;padding:64px 18px}p{max-width:620px;margin:12px auto}
+header img{width:min(280px,65vw);margin-bottom:28px}
+button,.btn{font:inherit;cursor:pointer;border:1px solid var(--gold);background:none;color:var(--ink);padding:8px 22px;border-radius:40px;text-decoration:none;display:inline-block}
+button[aria-pressed=true],.btn{background:var(--gold);color:var(--bg);font-weight:700}
+button:focus-visible,.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.tabs{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:16px 0}
+.stage{max-width:480px;margin:auto}.stage>button,.cell{border:0;padding:0;border-radius:6px;overflow:hidden;display:block;width:100%}
+img,video{max-width:100%;display:block;margin-inline:auto}.stage img{width:100%;border-bottom:4px solid var(--stone)}
+.thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}.thumbs button{border:2px solid transparent;border-radius:6px;padding:0;overflow:hidden}.thumbs button[aria-pressed=true]{border-color:var(--stone)}
+.reels{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}.reels video{width:100%;border-radius:12px;background:#000}
+.phone{max-width:380px;margin:auto;background:#000;border:8px solid #1c2547;border-radius:36px;padding:18px 3px}
+.prof{display:flex;align-items:center;gap:14px;padding:0 12px;text-align:right}.prof span{width:76px;height:76px;border-radius:50%;background:#071130;border:2px solid var(--gold);display:grid;place-items:center;flex:none}.prof img{width:60px}
+.feed{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;direction:ltr}.cell{border-radius:0}.cell img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;text-align:right}.why div{background:var(--panel);padding:22px;border-radius:14px}.why b{color:var(--gold);font-size:22px}
+dialog{border:0;background:none;padding:0;margin:auto;text-align:center}dialog::backdrop{background:#000d}dialog img,dialog video{max-height:78vh;max-width:92vw;margin-bottom:12px}
+</style></head><body>
+<header><section><img src="assets/media01.webp" alt="MONTATO Italian Craft"><h1>قطعكم تستحق أن تُرى</h1><p>تصوّر مقترح لحضور MONTATO على انستجرام، بثلاثة أطقم من مجموعتكم. تصفّحوا وجرّبوا بأنفسكم.</p><p><a class="btn" href="#sets">شاهدوا الأطقم</a></p></section></header>
+<section id="sets"><h2>الأطقم</h2><div class="tabs" id="tabs"></div><div class="stage"><button id="big" aria-label="تكبير الصورة"><img id="bigimg" alt=""></button><div class="thumbs" id="thumbs"></div></div></section>
+<section><h2>الريلز</h2><p>اضغطوا على أي فيديو لتشغيله.</p><div class="reels" id="reels"></div></section>
+<section><h2>صفحتكم على انستجرام</h2><div class="phone"><div class="prof"><span><img src="assets/media02.webp" alt=""></span><div><b>MONTATO</b><br>Italian Craft</div></div><div class="tabs"><button id="tp" aria-pressed="true">المنشورات</button><button id="tr" aria-pressed="false">الريلز</button></div><div class="feed" id="feed"></div></div></section>
+<section><h2>القطعة التي لا تُرى لا تُطلب</h2><p>في المحل، يلمع الطقم أمام من يمر بكم فقط. على الشاشة، يمكن أن يلمع أمام عروس تبحث عن طقم ليلتها، أو ابنة تختار هدية لأمها، وهم في بيوتهم.</p><div class="why"><div><b>واجهة لا تُغلق</b><br>صفحتكم تعرض مجموعتكم في كل ساعة، حتى والمحل مغلق.</div><div><b>قيمة تُرى قبل السعر</b><br>الإضاءة والخلفية والتفاصيل تقدّم القطعة كما تستحق، فيبدأ الحديث من جمالها لا من ثمنها.</div><div><b>الحركة تُظهر البريق</b><br>الصورة تُري التصميم، أما الريل فيُري لمعة الحجر وهو يتحرك.</div><div><b>اسم يبقى في الذاكرة</b><br>حين تتكرر الهوية نفسها، يعرف الناس قطعة MONTATO قبل أن يقرؤوا الاسم.</div></div></section>
+<section><h2>صنعتكم إيطالية الروح، فلتظهر كذلك</h2><p>ما رأيتموه هنا ثلاثة أطقم فقط. تخيّلوا مجموعتكم كاملة بهذا الحضور.</p><p style="margin-top:28px"><a class="btn" href="https://wa.me/201027745990?text=%D8%B9%D9%8A%D9%86%D8%A9%20%E2%80%94%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%B9%D8%B1%D8%B6%20%D8%A5%D9%83%D8%B3%D8%B3%D9%88%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%B2%D9%8A%20MONTATO" target="_blank" rel="noopener">كلمنا واتساب</a></p><p style="margin-top:18px;font-size:14px">Powered by <a href="https://owlvvl.github.io/" style="color:var(--gold)">OWLVVL</a></p></section>
+<dialog id="box"><div id="slot"></div><button id="x">إغلاق</button></dialog>
+<script>
+const P=["assets/media03.webp", "assets/media04.webp", "assets/media05.webp", "assets/media06.webp", "assets/media07.webp", "assets/media08.webp", "assets/media09.webp", "assets/media10.webp", "assets/media11.webp"],V=["assets/media12.mp4", "assets/media13.mp4", "assets/media14.mp4", "assets/media15.mp4", "assets/media16.mp4", "assets/media17.mp4"],T=["assets/media18.webp", "assets/media19.webp", "assets/media20.webp", "assets/media21.webp", "assets/media22.webp", "assets/media23.webp"],names=['بريق ذهبي','وردة ناعمة','أوراق وردية'],col=['#e9b93b','#e889c0','#f4a6d7'],$=i=>document.getElementById(i);
+function el(tag,props,parent){const e=Object.assign(document.createElement(tag),props);if(tag==='img')e.loading='lazy';parent&&parent.append(e);return e}
+function open_(node){$('slot').replaceChildren(node);$('box').showModal()}
+$('x').onclick=()=>$('box').close();$('box').onclose=()=>$('slot').replaceChildren();
+function show(i){$('bigimg').src=P[i];$('bigimg').alt='صورة من الطقم';[...$('thumbs').children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i))}
+function pick(s){document.documentElement.style.setProperty('--stone',col[s]);[...$('tabs').children].forEach((b,k)=>b.setAttribute('aria-pressed',k==s));$('thumbs').replaceChildren();for(let i=s*3;i<s*3+3;i++){const b=el('button',{onclick:()=>show(i)},$('thumbs'));b.dataset.i=i;el('img',{src:P[i],alt:'صورة '+(i%3+1)},b)}show(s*3)}
+names.forEach((n,s)=>el('button',{textContent:n,onclick:()=>pick(s)},$('tabs')));pick(0);
+$('big').onclick=()=>open_(el('img',{src:$('bigimg').src,alt:''}));
+V.forEach((v,i)=>el('video',{src:v,poster:T[i],controls:true,playsInline:true,preload:'none',onplay:e=>document.querySelectorAll('video').forEach(o=>o!==e.target&&o.pause())},$('reels')));
+function feed(r){$('feed').replaceChildren();$('tp').setAttribute('aria-pressed',!r);$('tr').setAttribute('aria-pressed',r);(r?[0,1,2,3,4,5]:[0,3,6,5,8,2,7,1,4]).forEach(i=>{const b=el('button',{className:'cell',ariaLabel:r?'تشغيل ريل':'فتح المنشور',onclick:()=>open_(r?el('video',{src:V[i],controls:true,autoplay:true,playsInline:true}):el('img',{src:P[i],alt:''}))},$('feed'));el('img',{src:r?T[i]:P[i],alt:''},b)})}
+$('tp').onclick=()=>feed(false);$('tr').onclick=()=>feed(true);feed(false);
+</script></body></html>
