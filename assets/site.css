@@ -141,7 +141,7 @@ footer .ft-contact a{padding-block:6px}
 
 /* iPhone screenshot fixes 2027-01-01: opaque sticky header (lime CTA no longer bleeds/cut under pill), footer clears bottom dock, svc-index + footer services accordions on mobile */
 @media(max-width:900px){
- header{top:0!important;left:0!important;right:0!important;width:auto!important;border-radius:0!important;background:#08070c!important;padding-top:env(safe-area-inset-top,0px)} header .nav{padding-left:16px!important;padding-right:16px!important}
+ header{background:rgba(8,7,12,.96)!important}
  footer{padding-bottom:calc(132px + env(safe-area-inset-bottom,0px))!important}
  .svc-index .si-groups{gap:0!important}
  .svc-index .si-group{border-bottom:1px solid rgba(255,255,255,.09)}
@@ -164,4 +164,4 @@ footer .ft-contact a{padding-block:6px}
  [dir="ltr"] footer .ft-group h3::after{font-size:1.15rem}
  footer .ft-all{grid-column:1/-1;padding:14px 0 2px!important}
 }
-
+@media(max-width:900px){header::before{content:"";position:absolute;left:-14px;right:-14px;top:-14px;height:14px;background:#08070c;pointer-events:none}}
