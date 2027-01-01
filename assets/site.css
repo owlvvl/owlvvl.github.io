@@ -70,21 +70,6 @@ header nav.open a:active,header .links.open a:active{background:rgba(200,255,46,
 }
 @media(prefers-reduced-motion:reduce){header nav.open,header .links.open{animation:none}}
 header{transition:none!important}.burger{touch-action:manipulation;-webkit-tap-highlight-color:transparent}header nav.open,header .links.open{will-change:transform,opacity;box-shadow:0 18px 44px rgba(0,0,0,.5)!important}.aur{will-change:transform;transform:translateZ(0)}header.scrolled{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:rgba(8,7,12,.94)!important}html:has(header nav.open,header .links.open) .aur,html:has(header nav.open,header .links.open) .banner-track,html:has(header nav.open,header .links.open) .mq,html:has(header nav.open,header .links.open) .hscroll-inner,html:has(header nav.open,header .links.open) .owlw{animation-play-state:paused!important}
-footer .fcols{display:grid;grid-template-columns:1.5fr 1fr 1.3fr .8fr;gap:28px 36px;text-align:start}
-footer .fbrand .logo{margin-bottom:8px}
-footer .fbrand p{color:var(--muted,#cdc7de);font-size:.88rem;line-height:1.8;max-width:300px}
-footer .fcol h3{font-size:.8rem;font-weight:900;color:var(--acc,#c8ff2e);margin:2px 0 12px;letter-spacing:.02em}
-footer .fcol a{display:block;color:var(--muted,#cdc7de);font-size:.88rem;line-height:1.5;padding:3px 0;transition:color .2s}
-footer .fcol a:hover{color:var(--acc,#c8ff2e)}
-footer .fbot{border-top:1px solid var(--line,rgba(255,255,255,.09));margin-top:26px;padding-top:16px;color:var(--muted,#cdc7de);font-size:.82rem;text-align:start}
-@media(max-width:760px){
- footer .fcols{grid-template-columns:1fr 1.25fr;gap:22px 26px}
- footer .fbrand{grid-column:1/-1}
- footer .fbrand p{max-width:none}
- footer .fcol-contact{grid-column:1/-1}
- footer .fcol-contact a{display:inline-block;margin-inline-end:22px}
- footer .fbot{margin-top:20px}
-}
 header nav:not(.open) .m-only,header .links:not(.open) .m-only{display:none!important}
 header nav.open .m-only,header .links.open .m-only{display:block}
 
@@ -93,7 +78,7 @@ header nav.open .m-only,header .links.open .m-only{display:block}
  header .wrap{max-width:1240px!important}
  header .nav nav{gap:7px!important}
 }
-@media(min-width:901px){
+@media(min-width:1200px){
  header .nav nav a.m-only{display:none!important}
 }
 
@@ -119,4 +104,51 @@ header nav.open .m-only,header .links.open .m-only{display:block}
 #services .svc-group .card h4{grid-column:2;font-size:1.14rem;margin:0;line-height:1.5}
 .svc-group{margin-top:30px}
 .svc-ghead h3{font-size:1.2rem}
+}
+
+/* Clean grouped services index (homepage) + slim grouped footer — 2027-01-01, Claude crowding fix */
+.svc-index{margin-top:34px;border-top:1px solid var(--line,rgba(255,255,255,.09));padding-top:22px;text-align:start}
+.svc-index .si-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:20px}
+.svc-index .si-head span{font-size:1rem;font-weight:900;color:var(--ink,#f4f1ea)}
+.svc-index .si-head a{font-size:.86rem;font-weight:800;color:var(--acc,#c8ff2e);white-space:nowrap}
+.svc-index .si-groups{display:grid;grid-template-columns:repeat(3,1fr);gap:18px 44px}
+.svc-index .si-group h4{font-size:.8rem;font-weight:900;color:var(--acc,#c8ff2e);margin:0 0 10px;letter-spacing:.02em}
+.svc-index .si-group h4 span{opacity:.55;font-weight:800;margin-inline-end:6px}
+.svc-index .si-group a{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 2px;border-bottom:1px solid rgba(255,255,255,.06);color:var(--ink,#f4f1ea);font-size:.94rem;font-weight:700;transition:color .2s,padding-inline-start .2s}
+.svc-index .si-group a::after{content:"←";color:var(--acc,#c8ff2e);opacity:0;transition:opacity .2s;font-size:.85rem}
+[dir="ltr"] .svc-index .si-group a::after{content:"→"}
+.svc-index .si-group a:hover{color:var(--acc,#c8ff2e);padding-inline-start:6px}
+.svc-index .si-group a:hover::after{opacity:1}
+.svc-index .si-tools{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 20px;margin-top:22px;padding-top:16px;border-top:1px solid rgba(255,255,255,.06)}
+.svc-index .si-tools span{font-size:.8rem;font-weight:900;color:var(--muted,#cdc7de)}
+.svc-index .si-tools a{font-size:.88rem;font-weight:700;color:var(--muted,#cdc7de);transition:color .2s}
+.svc-index .si-tools a:hover{color:var(--acc,#c8ff2e)}
+@media(max-width:760px){
+ .svc-index .si-groups{grid-template-columns:1fr;gap:22px}
+ .svc-index .si-group a{padding:11px 2px}
+ .svc-index .si-tools{gap:10px 18px}
+}
+footer .ft-top{display:flex;justify-content:space-between;align-items:flex-start;gap:24px 48px;text-align:start}
+footer .ft-brand .logo{margin-bottom:10px}
+footer .ft-brand p{color:var(--muted,#cdc7de);font-size:.9rem;line-height:1.8;max-width:380px;margin:0}
+footer .ft-contact{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;padding-top:6px}
+footer .ft-contact a{color:var(--muted,#cdc7de);font-size:.88rem;font-weight:700;transition:color .2s}
+footer .ft-contact a:hover{color:var(--acc,#c8ff2e)}
+footer .ft-contact .ft-wa{color:#141a05;background:var(--acc,#c8ff2e);border-radius:999px;padding:8px 18px;font-weight:900}
+footer .ft-contact .ft-wa:hover{color:#141a05;opacity:.88}
+footer .ft-groups{display:grid;grid-template-columns:repeat(3,1fr) auto;gap:20px 44px;margin-top:34px;padding-top:26px;border-top:1px solid var(--line,rgba(255,255,255,.09));text-align:start}
+footer .ft-group h3{font-size:.8rem;font-weight:900;color:var(--acc,#c8ff2e);margin:0 0 10px;letter-spacing:.02em}
+footer .ft-group h3 span{opacity:.55;font-weight:800;margin-inline-end:6px}
+footer .ft-group a{display:block;color:var(--muted,#cdc7de);font-size:.9rem;font-weight:600;line-height:1.5;padding:4px 0;transition:color .2s}
+footer .ft-group a:hover{color:var(--ink,#f4f1ea)}
+footer .ft-all{align-self:start;font-size:.88rem;font-weight:900;color:var(--acc,#c8ff2e);white-space:nowrap;padding-top:2px}
+footer .ft-site{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.06);text-align:start}
+footer .ft-site a{color:var(--muted,#cdc7de);font-size:.85rem;font-weight:600;transition:color .2s}
+footer .ft-site a:hover{color:var(--acc,#c8ff2e)}
+footer .ft-bot{margin-top:22px;color:var(--muted,#cdc7de);font-size:.82rem;text-align:start}
+@media(max-width:760px){
+ footer .ft-top{flex-direction:column;gap:18px}
+ footer .ft-groups{grid-template-columns:1fr 1fr;gap:22px 28px;margin-top:28px}
+ footer .ft-all{grid-column:1/-1}
+ footer .ft-site{gap:10px 18px}
 }
