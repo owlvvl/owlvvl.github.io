@@ -28,62 +28,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;800;900&amp;family=Space+Grotesk:wght@700&amp;display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;800;900&amp;family=Space+Grotesk:wght@700&amp;display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="/assets/site.css"><style>:root{--bg:#08070c;--bg2:#0e0c15;--ink:#f4f1ea;--muted:#cdc7de;--acc:#c8ff2e;--acc2:#7a5cff;--line:rgba(255,255,255,.09);--radius:22px;--maxw:1080px}
-body{background:var(--bg);color:var(--ink);font-family:'Cairo',system-ui,sans-serif;line-height:1.85;overflow-x:hidden;-webkit-font-smoothing:antialiased}
-.nav nav{display:flex;gap:16px;font-size:.92rem;color:var(--muted);flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 24px;border-radius:999px;font-weight:800;border:1px solid var(--line);transition:.25s;cursor:pointer;font-family:inherit;font-size:1rem}
-.kicker{color:var(--acc);font-weight:800;font-size:.85rem;margin-bottom:8px;text-transform:uppercase;letter-spacing:.08em}
-h1{font-size:clamp(1.9rem,5vw,3.1rem);line-height:1.3;font-weight:900}
-h2{font-size:clamp(1.35rem,3.4vw,1.9rem);font-weight:900;line-height:1.4;margin-bottom:14px}
-ul.tick li{color:var(--muted);padding:6px 0;border-bottom:1px dashed rgba(255,255,255,.07);position:relative;padding-inline-start:28px}
-.card h3{margin-top:0}
-.wcard{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:rgba(255,255,255,.025)}
-.wcard img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;display:block}
-.wcard.portrait img{aspect-ratio:9/16}
-.wcard.xwide img{aspect-ratio:900/428}
-.wcard .wb{padding:18px}
-.wcard h3{margin:0 0 4px}
-.wcard p{font-size:.93rem;margin:0}
-.tag{display:inline-block;border:1px solid rgba(200,255,46,.45);color:var(--acc);border-radius:999px;padding:3px 14px;font-size:.8rem;font-weight:800;margin-bottom:12px}
-.steps li{color:var(--muted);padding:10px 0;border-bottom:1px dashed rgba(255,255,255,.07);padding-inline-start:52px;position:relative}
-.work-hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:26px;align-items:start;margin:30px 0 6px}
-.work-hero img{width:100%;height:auto;border-radius:20px;border:1px solid var(--line);display:block}
-.brief-form{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:18px}
-.brief-form input,.brief-form select{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:999px;padding:12px 18px;color:var(--ink);font-family:inherit;font-size:.98rem;outline:none}
-.brief-form input:focus,.brief-form select:focus{border-color:var(--acc)}
-.brief-form select option{color:#111}
-.fab{position:fixed;bottom:18px;inset-inline-end:18px;z-index:60;box-shadow:0 14px 34px rgba(0,0,0,.5)}
-@media(max-width:820px){.work-hero{grid-template-columns:1fr}}
-@media(max-width:640px){.fab{inset-inline:18px;justify-content:center}.nav>.btn{display:none}}
-.nav nav{gap:11px;font-size:.85rem}
-.mind-bubble{position:relative;display:inline-flex;align-items:center;gap:9px;margin-top:20px;padding:13px 24px;border-radius:999px;
- color:#eaffb0;font-weight:900;font-size:1rem;line-height:1.4;
- background:radial-gradient(circle at 28% 18%,rgba(255,255,255,.34),rgba(200,255,46,.16) 46%,rgba(200,255,46,.07) 78%);
- border:1.5px solid rgba(200,255,46,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
- box-shadow:0 14px 36px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.35),0 0 28px rgba(200,255,46,.15);
- animation:mindPop .7s cubic-bezier(.34,1.56,.64,1) both,mindFloat 4.5s ease-in-out .7s infinite;
- transition:border-color .3s,box-shadow .3s}
-.mind-bubble::before{content:"";position:absolute;inset:-7px;border-radius:999px;border:1px solid rgba(200,255,46,.35);
- animation:mindRing 3.2s ease-out infinite;pointer-events:none}
-.mind-bubble::after{content:"";position:absolute;bottom:-6px;left:38px;width:17px;height:17px;
- background:rgba(200,255,46,.14);border-right:1.5px solid rgba(200,255,46,.55);
- border-bottom:1.5px solid rgba(200,255,46,.55);transform:rotate(48deg);border-bottom-right-radius:5px}
-.mind-bubble small{font-size:.82rem;font-weight:800;color:var(--acc)}
-.mind-bubble:hover{border-color:rgba(200,255,46,.9);box-shadow:0 18px 42px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.4),0 0 40px rgba(200,255,46,.3)}
-@keyframes mindPop{from{opacity:0;transform:scale(.6) translateY(18px)}to{opacity:1;transform:scale(1) translateY(0)}}
-@keyframes mindFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
-@keyframes mindRing{0%{opacity:.8;transform:scale(.97)}70%{opacity:0;transform:scale(1.06)}100%{opacity:0;transform:scale(1.06)}}
-@media(prefers-reduced-motion:reduce){.mind-bubble,.mind-bubble::before{animation:none}}
-body{padding-bottom:86px}
-.prod-row{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:18px 0}
-.prod-row figure{margin:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:rgba(255,255,255,.025)}
-.prod-row img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;display:block}
-.prod-row figcaption{font-size:.78rem;color:var(--muted);padding:8px 10px;line-height:1.4}
-.reel-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin:16px 0}
-.reel-grid a{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:rgba(255,255,255,.025);color:var(--ink);text-decoration:none}
-.reel-grid img{width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;display:block}
-.reel-grid span{display:block;font-size:.85rem;font-weight:700;padding:10px 12px;line-height:1.45}
-@media(max-width:900px){.prod-row{grid-template-columns:repeat(3,1fr)}.reel-grid{grid-template-columns:repeat(3,1fr)}}</style>
+<link rel="stylesheet" href="/assets/site.css"><style>:root{--bg:#08070c;--bg2:#0e0c15;--ink:#f4f1ea;--muted:#cdc7de;--acc:#c8ff2e;--acc2:#7a5cff;--line:rgba(255,255,255,.09);--radius:22px;--maxw:1080px}body{background:var(--bg);color:var(--ink);font-family:'Cairo',system-ui,sans-serif;line-height:1.85;overflow-x:hidden;-webkit-font-smoothing:antialiased}.nav nav{display:flex;gap:16px;font-size:.92rem;color:var(--muted);flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 24px;border-radius:999px;font-weight:800;border:1px solid var(--line);transition:.25s;cursor:pointer;font-family:inherit;font-size:1rem}.kicker{color:var(--acc);font-weight:800;font-size:.85rem;margin-bottom:8px;text-transform:uppercase;letter-spacing:.08em}h1{font-size:clamp(1.9rem,5vw,3.1rem);line-height:1.3;font-weight:900}h2{font-size:clamp(1.35rem,3.4vw,1.9rem);font-weight:900;line-height:1.4;margin-bottom:14px}.card h3{margin-top:0}.tag{display:inline-block;border:1px solid rgba(200,255,46,.45);color:var(--acc);border-radius:999px;padding:3px 14px;font-size:.8rem;font-weight:800;margin-bottom:12px}.steps li{color:var(--muted);padding:10px 0;border-bottom:1px dashed rgba(255,255,255,.07);padding-inline-start:52px;position:relative}.work-hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:26px;align-items:start;margin:30px 0 6px}.work-hero img{width:100%;height:auto;border-radius:20px;border:1px solid var(--line);display:block}.brief-form{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:18px}.brief-form input,.brief-form select{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:999px;padding:12px 18px;color:var(--ink);font-family:inherit;font-size:.98rem;outline:none}.brief-form input:focus,.brief-form select:focus{border-color:var(--acc)}.brief-form select option{color:#111}.fab{position:fixed;bottom:18px;inset-inline-end:18px;z-index:60;box-shadow:0 14px 34px rgba(0,0,0,.5)}@media(max-width:820px){.work-hero{grid-template-columns:1fr}}@media(max-width:640px){.fab{inset-inline:18px;justify-content:center}.nav>.btn{display:none}}.nav nav{gap:11px;font-size:.85rem}.mind-bubble{position:relative;display:inline-flex;align-items:center;gap:9px;margin-top:20px;padding:13px 24px;border-radius:999px; color:#eaffb0;font-weight:900;font-size:1rem;line-height:1.4; background:radial-gradient(circle at 28% 18%,rgba(255,255,255,.34),rgba(200,255,46,.16) 46%,rgba(200,255,46,.07) 78%); border:1.5px solid rgba(200,255,46,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px); box-shadow:0 14px 36px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.35),0 0 28px rgba(200,255,46,.15); animation:mindPop .7s cubic-bezier(.34,1.56,.64,1) both,mindFloat 4.5s ease-in-out .7s infinite; transition:border-color .3s,box-shadow .3s}.mind-bubble::before{content:"";position:absolute;inset:-7px;border-radius:999px;border:1px solid rgba(200,255,46,.35); animation:mindRing 3.2s ease-out infinite;pointer-events:none}.mind-bubble::after{content:"";position:absolute;bottom:-6px;left:38px;width:17px;height:17px; background:rgba(200,255,46,.14);border-right:1.5px solid rgba(200,255,46,.55); border-bottom:1.5px solid rgba(200,255,46,.55);transform:rotate(48deg);border-bottom-right-radius:5px}.mind-bubble small{font-size:.82rem;font-weight:800;color:var(--acc)}.mind-bubble:hover{border-color:rgba(200,255,46,.9);box-shadow:0 18px 42px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.4),0 0 40px rgba(200,255,46,.3)}@keyframes mindPop{from{opacity:0;transform:scale(.6) translateY(18px)}to{opacity:1;transform:scale(1) translateY(0)}}@keyframes mindFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}@keyframes mindRing{0%{opacity:.8;transform:scale(.97)}70%{opacity:0;transform:scale(1.06)}100%{opacity:0;transform:scale(1.06)}}@media(prefers-reduced-motion:reduce){.mind-bubble,.mind-bubble::before{animation:none}}body{padding-bottom:86px}.reel-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin:16px 0}.reel-grid a{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:rgba(255,255,255,.025);color:var(--ink);text-decoration:none}.reel-grid img{width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;display:block}.reel-grid span{display:block;font-size:.85rem;font-weight:700;padding:10px 12px;line-height:1.45}@media(max-width:900px){.reel-grid{grid-template-columns:repeat(3,1fr)}}</style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-3476M00YE2"></script><script src="/assets/site.js" data-features="ga burger close yr"></script>
 <script defer src="/assets/meta-pixel.js"></script>
 </head>
@@ -116,21 +61,109 @@ body{padding-bottom:86px}
 <p><b>Social + Ads</b> — content and ads that sell. <b>Web + Photo</b> — websites and product photography, for brands in Egypt and the Gulf.</p>
 <div class="grid"><div class="card"><p><b>200+</b> projects and pieces delivered</p></div><div class="card"><p><b>9+</b> brands worked with</p></div><div class="card"><p><b>100%</b> PageSpeed scores on our flagship store</p></div><div class="card"><p><b>8</b> services under one identity</p></div></div>
 </div>
-<section id="cases"><div class="kicker">/ our work</div><h2>Our Work: An Emirati Hospitality Store</h2>
-<p>What we built for Mawaeen Al Malakiya in Abu Dhabi — from rebuilding the store to product photography and content.</p>
+<section id="cases" class="flagship-sec"><span id="work"></span>
+<div class="sec-head">
+<div class="sec-label">/ our work</div>
+<h2>Our Work: An Emirati Hospitality Store</h2>
+<p>What we built for Mawaeen Al Malakiya in Abu Dhabi, and what the client actually received — from rebuilding the store to product photography and content.</p>
+</div>
+<article class="flagship" id="mawaeen">
+<div class="flag-media">
+<figure class="flag-main">
+<img fetchpriority="high" src="/assets/img30-960.webp" srcset="/assets/img30-640.webp 640w, /assets/img30-960.webp 960w, /assets/img30.webp 1200w" sizes="(max-width:900px) 92vw, 620px" alt="Phone mockup with real screens from the Mawaeen Al Malakiya store: hospitality hero and Emirati heritage on the table, terracotta and gold identity" width="1200" height="750" decoding="async">
+<figcaption>The store on mobile — homepage and Emirati heritage in one identity</figcaption>
+</figure>
+</div>
+<div class="flag-body">
+<div class="flag-kicker">Shopify · Arabic-first · Abu Dhabi</div>
 <h3>Rebuilding a Shopify Store Around One Identity</h3>
-<ul class="tick">
-<li><b>One identity:</b> a complete Arabic-and-English store, 6 main departments.</li>
-<li><b>Selling tools:</b> gift assistant, barcode search, “complete your hospitality”.</li>
-<li><b>Clear delivery promise:</b> flat 40 AED shipping, free on orders of 400 AED or more.</li>
-<li><b>One-look imagery:</b> department and product photos, product as hero, white first image.</li>
-<li><b>Full Instagram content:</b> every photo, reel and AI video on @mawaeen.group is ours.</li>
+<p class="flag-short">An Arabic-and-English store, and every piece of Mawaeen's Instagram content — photos, reels and AI videos — produced by us.</p>
+<div class="psi-proof" aria-label="Google PageSpeed result for the Mawaeen store: mobile and desktop 100 in Performance, Accessibility, Best Practices and SEO">
+<div class="psi-head"><span class="psi-mark" aria-hidden="true">G</span><span><b>Google PageSpeed</b><small>Real result from the live store</small></span><span class="psi-device">Mobile &amp; desktop</span></div>
+<div class="psi-scores" dir="ltr">
+<span><i>100</i><small>Performance</small></span>
+<span><i>100</i><small>Accessibility</small></span>
+<span><i>100</i><small>Best Practices</small></span>
+<span><i>100</i><small>SEO</small></span>
+</div>
+</div>
+<a class="ig-proof" href="https://www.instagram.com/mawaeen.group/" target="_blank" rel="noopener" aria-label="See Mawaeen Al Malakiya on Instagram — every photo, reel and AI video produced by OWLVVL">
+<span class="ig-ring" aria-hidden="true"></span>
+<span class="ig-copy"><b>Full Instagram content, produced by us <span>@mawaeen.group</span></b>
+<p>Every photo, reel and AI video on the account is OWLVVL work.</p>
+<span class="ig-work"><i>Photos</i><i>Reels</i><i>AI videos</i><i>One identity</i></span></span>
+</a>
+<ul class="flag-list">
+<li><b>A complete store</b> in a “desert sunset” identity, 6 main departments, Arabic and English</li>
+<li><b>Selling tools</b>: gift assistant, barcode search, and “complete your hospitality”</li>
+<li><b>Clear delivery promise</b>: flat 40 AED shipping, free on orders of 400 AED or more</li>
+<li><b>One-look imagery</b>: departments, occasions and products, with the product as hero</li>
+<li><b>Full Instagram content</b>: every photo, reel and AI video on @mawaeen.group is ours</li>
 </ul>
-<div class="prod-row"><figure><img src="/assets/img02.webp" alt="Silver-and-gold Marjan dallah set with cups from the Mawaeen store" width="340" height="340" loading="lazy" decoding="async"><figcaption>Silver-and-gold Marjan dallah set with cups</figcaption></figure><figure><img src="/assets/img03.webp" alt="White dinner set with gold rim from the Mawaeen store" width="340" height="340" loading="lazy" decoding="async"><figcaption>White dinner set with gold rim</figcaption></figure><figure><img src="/assets/img04.webp" alt="Heritage brown incense burner with gold palm engraving from the Mawaeen store" width="340" height="340" loading="lazy" decoding="async"><figcaption>Heritage brown incense burner with gold palm engraving</figcaption></figure><figure><img src="/assets/img05.webp" alt="Amber serving box with clear lid from the Mawaeen store" width="340" height="340" loading="lazy" decoding="async"><figcaption>Amber serving box with clear lid</figcaption></figure><figure><img src="/assets/img06.webp" alt="Serving tray with stainless dome from the Mawaeen store" width="340" height="340" loading="lazy" decoding="async"><figcaption>Serving tray with stainless dome</figcaption></figure><figure><img src="/assets/img07.webp" alt="Three-piece wooden serving tray set from the Mawaeen store" width="340" height="340" loading="lazy" decoding="async"><figcaption>Three-piece wooden serving tray set</figcaption></figure></div><p><b>Google PageSpeed, live store:</b> 100 Performance, 100 Accessibility, 100 Best Practices, 100 SEO — mobile and desktop.</p>
-<div class="cta-row"><a class="btn btn-ghost" href="https://mawaeenshop.com" target="_blank" rel="noopener">See the Live Project ↗</a><a class="btn btn-acc" href="https://wa.me/201027745990?text=Hi%20OWLVVL%2C%20I%20want%20a%20result%20like%20Mawaeen%20for%20my%20brand" target="_blank" rel="noopener">Want a Result Like This? Send “Sample”</a></div>
-</section>
-<section id="work"><h2>More of Our Work</h2><div class="grid"><article class="wcard"><img src="/assets/img30.webp" srcset="/assets/img30-640.webp 640w, /assets/img30-960.webp 960w, /assets/img30.webp 1200w" sizes="(max-width:900px) 100vw, 640px" alt="Mawaeen Al Malakiya — Shopify Store, UAE" width="1200" height="750" loading="lazy" decoding="async"><div class="wb"><h3>Mawaeen Al Malakiya — Shopify Store, UAE</h3><p>Abu Dhabi hospitality store, Arabic-first, gift assistant and barcode search. PageSpeed 100, mobile and desktop.</p><a class="more" href="/en/library/mawaeen-store/" style="color:var(--acc);font-weight:800;font-size:.9rem;display:inline-block;margin-top:10px">See the work →</a></div></article><article class="wcard"><img src="/assets/img28.webp" srcset="/assets/img28-640.webp 640w, /assets/img28-960.webp 960w, /assets/img28.webp 1200w" sizes="(max-width:900px) 100vw, 640px" alt="AM8 — Menswear Store" width="1200" height="750" loading="lazy" decoding="async"><div class="wb"><h3>AM8 — Menswear Store</h3><p>Menswear store, 42 products, 8 categories: build your outfit piece by piece, find your size, share it, order on WhatsApp.</p><a class="more" href="/en/library/am8-store/" style="color:var(--acc);font-weight:800;font-size:.9rem;display:inline-block;margin-top:10px">See the work →</a></div></article><article class="wcard xwide"><img src="/assets/img25.webp" srcset="/assets/img25-640.webp 640w, /assets/img25.webp 900w" sizes="(max-width:900px) 100vw, 640px" alt="Laffa w Forn — Interactive Menu" width="900" height="428" loading="lazy" decoding="async"><div class="wb"><h3>Laffa w Forn — Interactive Menu</h3><p>Interactive menu, 72 items, 6 sections: build your sandwich layer by layer, then order on WhatsApp.</p><a class="more" href="/en/library/laffa-menu/" style="color:var(--acc);font-weight:800;font-size:.9rem;display:inline-block;margin-top:10px">See the work →</a></div></article><article class="wcard"><img src="/assets/img29.webp" srcset="/assets/img29-640.webp 640w, /assets/img29-960.webp 960w, /assets/img29.webp 1200w" sizes="(max-width:900px) 100vw, 640px" alt="MONTATO — Accessories Showcase" width="1200" height="750" loading="lazy" decoding="async"><div class="wb"><h3>MONTATO — Accessories Showcase</h3><p>3 sets photographed to show the stone's sparkle, reels, and an Instagram preview in one identity.</p><a class="more" href="/en/library/montato/" style="color:var(--acc);font-weight:800;font-size:.9rem;display:inline-block;margin-top:10px">See the work →</a></div></article></div>
-<div class="rel"><a href="/en/library/">Full Work Library</a><a href="/en/before-after/">Before / After Photography</a><a href="/en/tools/">Free Tools</a><a href="/en/fonts/">Arabic Fonts</a><a href="/en/ai-tools-guide/">AI Tools Guide</a></div>
+<div class="case-tags"><span>Shopify store</span><span>Product photography</span><span>Department imagery</span><span>Instagram</span><span>Reels &amp; AI</span><span>SEO</span></div>
+<div class="case-cta">
+<a class="btn btn-ghost" href="https://mawaeenshop.com" target="_blank" rel="noopener">See the Live Project ↗</a>
+<a class="btn btn-ghost" href="https://wa.me/201027745990?text=Hi%20OWLVVL%2C%20I%20want%20a%20result%20like%20Mawaeen%20for%20my%20brand" target="_blank" rel="noopener">Want a Result Like This? Send “Sample”</a>
+</div>
+</div>
+<div class="flag-products">
+<div class="flag-products-head"><b>Samples of the product photography we produced</b><span>First image unified on white, shots chosen to fit the store identity</span></div>
+<div class="flag-products-grid">
+<figure><img loading="lazy" src="/assets/img02.webp" alt="Silver-and-gold Marjan dallah set with cups from the Mawaeen store" width="340" height="340" decoding="async"><figcaption>Marjan dallahs</figcaption></figure>
+<figure><img loading="lazy" src="/assets/img03.webp" alt="White dinner set with gold rim from the Mawaeen store" width="340" height="340" decoding="async"><figcaption>Dinner set</figcaption></figure>
+<figure><img loading="lazy" src="/assets/img04.webp" alt="Heritage brown incense burner with gold palm engraving from the Mawaeen store" width="340" height="340" decoding="async"><figcaption>Heritage burner</figcaption></figure>
+<figure><img loading="lazy" src="/assets/img05.webp" alt="Amber serving box with clear lid from the Mawaeen store" width="340" height="340" decoding="async"><figcaption>Serving box</figcaption></figure>
+<figure><img loading="lazy" src="/assets/img06.webp" alt="Serving tray with stainless dome from the Mawaeen store" width="340" height="340" decoding="async"><figcaption>Serving dome</figcaption></figure>
+<figure><img loading="lazy" src="/assets/img07.webp" alt="Three-piece wooden serving tray set from the Mawaeen store" width="340" height="340" decoding="async"><figcaption>Wooden trays</figcaption></figure>
+</div>
+</div>
+</article>
+<article class="menu-case montato-case" id="montato">
+<figure class="menu-case-media"><img loading="lazy" src="/assets/img29-960.webp" srcset="/assets/img29-640.webp 640w, /assets/img29-960.webp 960w, /assets/img29.webp 1200w" sizes="(max-width:900px) 92vw, 560px" alt="Phone mockup with real screens from the MONTATO accessories showcase: homepage and sets section in navy and gold" width="1200" height="750" decoding="async"></figure>
+<div class="menu-case-body">
+<div class="menu-case-kicker"><span>Our work</span><i></i><span>Accessories &amp; jewellery</span></div>
+<h3>MONTATO — A Piece Nobody Sees Is a Piece Nobody Orders</h3>
+<p class="menu-case-lead">3 sets photographed to show the stone's sparkle, reels, and an Instagram preview in one identity.</p>
+<div class="menu-case-stats"><span><b>3</b><small>sets</small></span><span><b>Reels</b><small>stone sparkle</small></span><span><b>One</b><small>identity</small></span></div>
+<div class="menu-case-cta">
+<a class="btn menu-case-try" href="https://owlvvl.github.io/montato-portfolio/#sets" target="_blank" rel="noopener">See the Full Showcase ↗</a>
+<a class="btn btn-acc" href="https://wa.me/201027745990?text=Hi%20OWLVVL%2C%20I%20want%20an%20accessories%20showcase%20like%20MONTATO" target="_blank" rel="noopener">Want Your Piece Seen Like This? Send “Sample”</a>
+</div>
+</div>
+</article>
+<article class="menu-case" id="menu-demo">
+<figure class="menu-case-media"><img loading="lazy" src="/assets/img25-640.webp" srcset="/assets/img25-640.webp 640w, /assets/img25.webp 900w" sizes="(max-width:900px) 92vw, 560px" alt="Phone mockup with real screens from the Laffa w Forn interactive menu: sections and build-your-order" width="900" height="428" decoding="async"></figure>
+<div class="menu-case-body">
+<div class="menu-case-kicker"><span>Our work</span><i></i><span>Interactive menu</span></div>
+<h3>Laffa w Forn</h3>
+<p class="menu-case-lead">A menu that builds the order in front of the customer — they choose, and the layer lands on the food instantly. 72 items, 6 sections, then order on WhatsApp.</p>
+<div class="menu-case-stats"><span><b>72</b><small>items</small></span><span><b>6</b><small>sections</small></span><span><b>Layer</b><small>on layer</small></span></div>
+<div class="menu-case-cta">
+<a class="btn menu-case-try" href="https://owlvvl.github.io/menu/" target="_blank" rel="noopener">Try the Live Demo ↗</a>
+<a class="btn btn-acc" href="https://wa.me/201027745990?text=Hi%20OWLVVL%2C%20I%20want%20an%20interactive%20menu%20like%20Laffa%20w%20Forn" target="_blank" rel="noopener">Want a Menu Like This? Send “Sample”</a>
+</div>
+</div>
+</article>
+<article class="menu-case am8-case" id="am8">
+<figure class="menu-case-media"><img loading="lazy" src="/assets/img28-960.webp" srcset="/assets/img28-640.webp 640w, /assets/img28-960.webp 960w, /assets/img28.webp 1200w" sizes="(max-width:900px) 92vw, 560px" alt="Phone mockup with real screens from the AM8 menswear store: homepage and build-your-outfit board" width="1200" height="750" decoding="async"></figure>
+<div class="menu-case-body">
+<div class="menu-case-kicker"><span>Our work</span><i></i><span>Menswear store</span></div>
+<h3>AM8 — Dress Heavy</h3>
+<p class="menu-case-lead">A menswear store in black and orange: build your outfit piece by piece, find your size, and share your look with friends before ordering on WhatsApp.</p>
+<div class="menu-case-stats"><span><b>42</b><small>pieces</small></span><span><b>8</b><small>categories</small></span><span><b>Your outfit</b><small>build it yourself</small></span></div>
+<div class="menu-case-cta">
+<a class="btn menu-case-try" href="https://owlvvl.github.io/am8-demo/" target="_blank" rel="noopener">Try the Demo ↗</a>
+<a class="btn btn-acc" href="https://wa.me/201027745990?text=Hi%20OWLVVL%2C%20I%20want%20a%20store%20like%20AM8" target="_blank" rel="noopener">Want a Store Like This? Send “Sample”</a>
+</div>
+</div>
+</article>
+<div class="rel">
+<a href="/en/library/">Full Work Library</a>
+<a href="/en/before-after/">Before / After Photography</a>
+<a href="/en/tools/">Free Tools</a>
+<a href="/en/fonts/">Arabic Fonts</a>
+<a href="/en/ai-tools-guide/">AI Tools Guide</a>
+</div>
 <p><b>Before / after:</b> a phone photo becomes a clean e-commerce image and ad campaign — no photoshoot. <a href="/en/before-after/" style="color:var(--acc);font-weight:800">See it →</a></p>
 </section>
 <section id="reels"><div class="kicker">/ work</div><h2>Work That Speaks for Itself</h2>
