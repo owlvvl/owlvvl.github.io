@@ -145,6 +145,7 @@ header:has(nav.open){backdrop-filter:none;-webkit-backdrop-filter:none;backgroun
  background:rgba(200,255,46,.92);color:#141a05;font-size:1.5rem;padding-inline-start:4px;
  box-shadow:0 14px 34px rgba(0,0,0,.5);animation:sbFloat 4s ease-in-out infinite}
 @media(max-width:720px){.work-hero .play-wrap{max-width:360px;margin:0 auto;width:100%}}
+@media(max-width:640px){body{padding-bottom:86px}}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-3476M00YE2"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-3476M00YE2");document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a||typeof gtag!=="function")return;var h=a.getAttribute("href")||"";var p={link_url:h,link_text:(a.textContent||"").trim().slice(0,80),page_path:location.pathname};if(h.indexOf("wa.me/")>-1){gtag("event","whatsapp_click",p);gtag("event","generate_lead",p)}else if(a.classList.contains("btn")){gtag("event","cta_click",p)}else if(/^https?:/.test(h)&&h.indexOf(location.host)===-1){gtag("event","outbound_click",p)}})</script>
 <script defer src="/assets/meta-pixel.js"></script><style id="owl-menu-v2">
@@ -167,7 +168,24 @@ header nav.open a,header .links.open a{padding:7px 20px;border-radius:999px}
 header nav.open a:active,header .links.open a:active{background:rgba(200,255,46,.14);color:var(--acc)}
 }
 @media(prefers-reduced-motion:reduce){header nav.open,header .links.open{animation:none}}
-</style><style id="owl-menu-fast">header{transition:none!important}.burger{touch-action:manipulation;-webkit-tap-highlight-color:transparent}header nav.open,header .links.open{will-change:transform,opacity;box-shadow:0 18px 44px rgba(0,0,0,.5)!important}.aur{will-change:transform;transform:translateZ(0)}header.scrolled{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:rgba(8,7,12,.94)!important}html:has(header nav.open,header .links.open) .aur,html:has(header nav.open,header .links.open) .banner-track,html:has(header nav.open,header .links.open) .mq,html:has(header nav.open,header .links.open) .hscroll-inner,html:has(header nav.open,header .links.open) .owlw{animation-play-state:paused!important}</style></head>
+</style><style id="owl-menu-fast">header{transition:none!important}.burger{touch-action:manipulation;-webkit-tap-highlight-color:transparent}header nav.open,header .links.open{will-change:transform,opacity;box-shadow:0 18px 44px rgba(0,0,0,.5)!important}.aur{will-change:transform;transform:translateZ(0)}header.scrolled{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:rgba(8,7,12,.94)!important}html:has(header nav.open,header .links.open) .aur,html:has(header nav.open,header .links.open) .banner-track,html:has(header nav.open,header .links.open) .mq,html:has(header nav.open,header .links.open) .hscroll-inner,html:has(header nav.open,header .links.open) .owlw{animation-play-state:paused!important}</style><style id="owl-footer">
+footer .fcols{display:grid;grid-template-columns:1.5fr 1fr 1.3fr .8fr;gap:28px 36px;text-align:start}
+footer .fbrand .logo{margin-bottom:8px}
+footer .fbrand p{color:var(--muted,#cdc7de);font-size:.88rem;line-height:1.8;max-width:300px}
+footer .fcol h4{font-size:.8rem;font-weight:900;color:var(--acc,#c8ff2e);margin:2px 0 12px;letter-spacing:.02em}
+footer .fcol a{display:block;color:var(--muted,#cdc7de);font-size:.88rem;line-height:1.5;padding:3px 0;transition:color .2s}
+footer .fcol a:hover{color:var(--acc,#c8ff2e)}
+footer .fbot{border-top:1px solid var(--line,rgba(255,255,255,.09));margin-top:26px;padding-top:16px;color:var(--muted,#cdc7de);font-size:.82rem;text-align:start}
+@media(max-width:760px){
+ footer .fcols{grid-template-columns:1fr 1.25fr;gap:22px 26px}
+ footer .fbrand{grid-column:1/-1}
+ footer .fbrand p{max-width:none}
+ footer .fcol-contact{grid-column:1/-1}
+ footer .fcol-contact a{display:inline-block;margin-inline-end:22px}
+ footer .fbot{margin-top:20px}
+}
+</style>
+</head>
 <body>
 <header><div class="wrap nav">
 <a class="logo" href="/">OWL<i>V</i>VL</a>
@@ -214,9 +232,13 @@ header nav.open a:active,header .links.open a:active{background:rgba(200,255,46,
 
 </main>
 <footer><div class="wrap">
-<div class="logo">OWL<i>V</i>VL</div>
-<div>© 2026 OWLVVL — استوديو إبداعي وتسويق رقمي لبراندات مصر والخليج.</div>
-<div class="flinks"><a href="/">الرئيسية</a><a href="/#cases">من أعمالنا</a><a href="/library/">مكتبة الشغل</a><a href="/blog/">مقالات</a><a href="/me/">مين ورا OWLVVL</a><a href="/en/" hreflang="en" lang="en">English</a><a href="https://wa.me/201027745990?text=%D8%B9%D9%8A%D9%86%D8%A9%20%E2%80%94%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%B1%D9%8A%D9%84%20%D9%85%D8%AA%D8%AC%D8%B1%20%D8%B2%D9%8A%20%C2%AB%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%82%20%D8%B5%D8%A7%D8%B1%20%D8%A3%D8%B3%D9%87%D9%84%C2%BB%20%D9%84%D8%A8%D8%B1%D8%A7%D9%86%D8%AF%D9%8A" target="_blank" rel="noopener">واتساب</a></div><div class="flinks" style="margin-top:6px"><a href="/services/">الخدمات</a><a href="/shopify-store/">متاجر Shopify</a><a href="/ai-reels-ads/">ريلز إعلانية</a><a href="/digital-menu/">منيو رقمي</a><a href="/store-website-design/">تصميم مواقع</a><a href="/product-photography/">تصوير منتجات</a><a href="/social-media-management/">سوشيال ميديا</a><a href="/paid-ads/">إعلانات ممولة</a><a href="/brand-identity/">هوية بصرية</a></div>
+<div class="fcols">
+<div class="fbrand"><div class="logo">OWL<i>V</i>VL</div><p>استوديو إبداعي وتسويق رقمي لبراندات مصر والخليج — شوف شغلك بمعاينة حقيقية قبل ما تدفع.</p></div>
+<nav class="fcol" aria-label="الموقع"><h4>الموقع</h4><a href="/">الرئيسية</a><a href="/#cases">من أعمالنا</a><a href="/library/">مكتبة الشغل</a><a href="/blog/">مقالات</a><a href="/me/">مين ورا OWLVVL</a></nav>
+<nav class="fcol" aria-label="الخدمات"><h4>الخدمات</h4><a href="/services/">الخدمات</a><a href="/shopify-store/">متاجر Shopify</a><a href="/ai-reels-ads/">ريلز إعلانية</a><a href="/digital-menu/">منيو رقمي</a><a href="/store-website-design/">تصميم مواقع</a><a href="/product-photography/">تصوير منتجات</a><a href="/social-media-management/">سوشيال ميديا</a><a href="/paid-ads/">إعلانات ممولة</a><a href="/brand-identity/">هوية بصرية</a></nav>
+<nav class="fcol fcol-contact" aria-label="تواصل"><h4>تواصل</h4><a href="https://wa.me/201027745990?text=%D8%B9%D9%8A%D9%86%D8%A9%20%E2%80%94%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%B1%D9%8A%D9%84%20%D9%85%D8%AA%D8%AC%D8%B1%20%D8%B2%D9%8A%20%C2%AB%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%82%20%D8%B5%D8%A7%D8%B1%20%D8%A3%D8%B3%D9%87%D9%84%C2%BB%20%D9%84%D8%A8%D8%B1%D8%A7%D9%86%D8%AF%D9%8A" target="_blank" rel="noopener">واتساب</a><a href="/en/" hreflang="en" lang="en">English</a></nav>
+</div>
+<div class="fbot">© 2026 OWLVVL — استوديو إبداعي وتسويق رقمي لبراندات مصر والخليج.</div>
 </div></footer>
 <a class="fab btn btn-acc" href="https://wa.me/201027745990?text=%D8%B9%D9%8A%D9%86%D8%A9%20%E2%80%94%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%B1%D9%8A%D9%84%20%D9%85%D8%AA%D8%AC%D8%B1%20%D8%B2%D9%8A%20%C2%AB%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%82%20%D8%B5%D8%A7%D8%B1%20%D8%A3%D8%B3%D9%87%D9%84%C2%BB%20%D9%84%D8%A8%D8%B1%D8%A7%D9%86%D8%AF%D9%8A" target="_blank" rel="noopener">اطلب ريل زي ده واتساب</a>
 <script>(function(){var b=document.querySelector('.burger'),n=document.querySelector('.nav nav');if(!b||!n)return;b.addEventListener('click',function(){var o=n.classList.toggle('open');b.textContent=o?'✕':'☰';b.setAttribute('aria-expanded',o)});n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.textContent='☰'}})})();</script><script id="owl-menu-close">(function(){function close(){var n=document.querySelector('header nav.open,header .links.open'),b=document.querySelector('.burger');if(n)n.classList.remove('open');if(b){b.textContent='☰';b.setAttribute('aria-expanded','false')}}document.addEventListener('click',function(e){if(!e.target.closest('header nav,header .links,.burger'))close()});document.addEventListener('keydown',function(e){if(e.key==='Escape')close()})})();</script></body>

@@ -201,7 +201,24 @@ header nav.open a,header .links.open a{padding:7px 20px;border-radius:999px}
 header nav.open a:active,header .links.open a:active{background:rgba(200,255,46,.14);color:var(--acc)}
 }
 @media(prefers-reduced-motion:reduce){header nav.open,header .links.open{animation:none}}
-</style><style id="owl-menu-fast">header{transition:none!important}.burger{touch-action:manipulation;-webkit-tap-highlight-color:transparent}header nav.open,header .links.open{will-change:transform,opacity;box-shadow:0 18px 44px rgba(0,0,0,.5)!important}.aur{will-change:transform;transform:translateZ(0)}header.scrolled{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:rgba(8,7,12,.94)!important}html:has(header nav.open,header .links.open) .aur,html:has(header nav.open,header .links.open) .banner-track,html:has(header nav.open,header .links.open) .mq,html:has(header nav.open,header .links.open) .hscroll-inner,html:has(header nav.open,header .links.open) .owlw{animation-play-state:paused!important}</style></head>
+</style><style id="owl-menu-fast">header{transition:none!important}.burger{touch-action:manipulation;-webkit-tap-highlight-color:transparent}header nav.open,header .links.open{will-change:transform,opacity;box-shadow:0 18px 44px rgba(0,0,0,.5)!important}.aur{will-change:transform;transform:translateZ(0)}header.scrolled{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:rgba(8,7,12,.94)!important}html:has(header nav.open,header .links.open) .aur,html:has(header nav.open,header .links.open) .banner-track,html:has(header nav.open,header .links.open) .mq,html:has(header nav.open,header .links.open) .hscroll-inner,html:has(header nav.open,header .links.open) .owlw{animation-play-state:paused!important}</style><style id="owl-footer">
+footer .fcols{display:grid;grid-template-columns:1.5fr 1fr 1.3fr .8fr;gap:28px 36px;text-align:start}
+footer .fbrand .logo{margin-bottom:8px}
+footer .fbrand p{color:var(--muted,#cdc7de);font-size:.88rem;line-height:1.8;max-width:300px}
+footer .fcol h4{font-size:.8rem;font-weight:900;color:var(--acc,#c8ff2e);margin:2px 0 12px;letter-spacing:.02em}
+footer .fcol a{display:block;color:var(--muted,#cdc7de);font-size:.88rem;line-height:1.5;padding:3px 0;transition:color .2s}
+footer .fcol a:hover{color:var(--acc,#c8ff2e)}
+footer .fbot{border-top:1px solid var(--line,rgba(255,255,255,.09));margin-top:26px;padding-top:16px;color:var(--muted,#cdc7de);font-size:.82rem;text-align:start}
+@media(max-width:760px){
+ footer .fcols{grid-template-columns:1fr 1.25fr;gap:22px 26px}
+ footer .fbrand{grid-column:1/-1}
+ footer .fbrand p{max-width:none}
+ footer .fcol-contact{grid-column:1/-1}
+ footer .fcol-contact a{display:inline-block;margin-inline-end:22px}
+ footer .fbot{margin-top:20px}
+}
+</style>
+</head>
 <body>
 <header><div class="wrap nav">
 <a class="logo" href="/en/">OWL<i>V</i>VL</a>
@@ -299,9 +316,13 @@ header nav.open a:active,header .links.open a:active{background:rgba(200,255,46,
 </section>
 </main>
 <footer><div class="wrap">
-<div class="logo">OWL<i>V</i>VL</div>
-<div>© 2026 OWLVVL — AI creative studio for brands in Egypt and the Gulf.</div>
-<div class="flinks"><a href="/en/">Home</a><a href="/en/library/">Work Library</a><a href="/en/blog/">Articles</a><a href="/en/me/">Who's Behind OWLVVL</a><a href="/try/" hreflang="ar" lang="ar">العربية</a><a href="https://wa.me/201027745990?text=Hi%20OWLVVL%2C%20I%20want%20a%20menu%20or%20store%20for%20my%20brand" target="_blank" rel="noopener">WhatsApp</a></div>
+<div class="fcols">
+<div class="fbrand"><div class="logo">OWL<i>V</i>VL</div><p>AI creative studio and digital marketing for brands in Egypt and the Gulf — see a real preview before you pay.</p></div>
+<nav class="fcol" aria-label="Site"><h4>Site</h4><a href="/en/">Home</a><a href="/en/#work">Our Work</a><a href="/en/library/">Work Library</a><a href="/en/blog/">Articles</a><a href="/en/me/">Who's Behind OWLVVL</a></nav>
+<nav class="fcol" aria-label="Services"><h4>Services</h4><a href="/en/services/">Services</a><a href="/en/shopify-store/">Shopify Stores</a><a href="/en/ai-reels-ads/">AI Ad Reels</a><a href="/en/digital-menu/">Digital Menu</a><a href="/en/store-website-design/">Website Design</a><a href="/en/product-photography/">Product Photography</a><a href="/en/social-media-management/">Social Media</a><a href="/en/paid-ads/">Paid Ads</a><a href="/en/brand-identity/">Brand Identity</a></nav>
+<nav class="fcol fcol-contact" aria-label="Contact"><h4>Contact</h4><a href="https://wa.me/201027745990?text=Hi%20OWLVVL%2C%20I%20want%20a%20menu%20or%20store%20for%20my%20brand" target="_blank" rel="noopener">WhatsApp</a><a href="/" hreflang="ar" lang="ar">العربية</a></nav>
+</div>
+<div class="fbot">© 2026 OWLVVL — AI creative studio for brands in Egypt and the Gulf.</div>
 </div></footer>
 <script>
 (function(){

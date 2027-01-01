@@ -426,7 +426,8 @@ section{padding:58px 0}.sec-head{margin-bottom:26px}
 }
 a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:6px}
 section:not(.hero){content-visibility:auto;contain-intrinsic-size:auto 900px}body::before{filter:none}
-.hero .rv{transition-duration:.45s}</style>
+.hero .rv{transition-duration:.45s}@media(max-width:640px){body{padding-bottom:86px}}
+</style>
 
 <style>
 /* MONTATO case study */
@@ -541,7 +542,24 @@ header nav.open a,header .links.open a{padding:7px 20px;border-radius:999px}
 header nav.open a:active,header .links.open a:active{background:rgba(200,255,46,.14);color:var(--acc)}
 }
 @media(prefers-reduced-motion:reduce){header nav.open,header .links.open{animation:none}}
-</style><style id="owl-menu-fast">header{transition:none!important}.burger{touch-action:manipulation;-webkit-tap-highlight-color:transparent}header nav.open,header .links.open{will-change:transform,opacity;box-shadow:0 18px 44px rgba(0,0,0,.5)!important}.aur{will-change:transform;transform:translateZ(0)}</style></head>
+</style><style id="owl-menu-fast">header{transition:none!important}.burger{touch-action:manipulation;-webkit-tap-highlight-color:transparent}header nav.open,header .links.open{will-change:transform,opacity;box-shadow:0 18px 44px rgba(0,0,0,.5)!important}.aur{will-change:transform;transform:translateZ(0)}</style><style id="owl-footer">
+footer .fcols{display:grid;grid-template-columns:1.5fr 1fr 1.3fr .8fr;gap:28px 36px;text-align:start}
+footer .fbrand .logo{margin-bottom:8px}
+footer .fbrand p{color:var(--muted,#cdc7de);font-size:.88rem;line-height:1.8;max-width:300px}
+footer .fcol h4{font-size:.8rem;font-weight:900;color:var(--acc,#c8ff2e);margin:2px 0 12px;letter-spacing:.02em}
+footer .fcol a{display:block;color:var(--muted,#cdc7de);font-size:.88rem;line-height:1.5;padding:3px 0;transition:color .2s}
+footer .fcol a:hover{color:var(--acc,#c8ff2e)}
+footer .fbot{border-top:1px solid var(--line,rgba(255,255,255,.09));margin-top:26px;padding-top:16px;color:var(--muted,#cdc7de);font-size:.82rem;text-align:start}
+@media(max-width:760px){
+ footer .fcols{grid-template-columns:1fr 1.25fr;gap:22px 26px}
+ footer .fbrand{grid-column:1/-1}
+ footer .fbrand p{max-width:none}
+ footer .fcol-contact{grid-column:1/-1}
+ footer .fcol-contact a{display:inline-block;margin-inline-end:22px}
+ footer .fbot{margin-top:20px}
+}
+</style>
+</head>
 <body>
 <div class="aur a1"></div><div class="aur a2"></div><div class="aur a3"></div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><path id="ow" d="M0.0 0.0 16.0 25.9 36.8 48.1 60.4 66.2 89.0 81.5 176.0 109.8 239.1 124.8 316.2 138.8 336.3 148.0 354.4 171.9 460.2 353.0 568.6 167.8 586.0 146.7 604.4 138.8 672.7 126.6 738.2 111.5 832.3 81.2 859.6 66.5 884.8 47.1 905.3 24.9 920.7 1.4 919.0 0.0 851.8 33.1 802.0 50.8 730.3 68.9 586.4 96.2 563.9 103.4 551.9 111.2 540.7 123.5 459.5 257.2 381.0 125.2 360.6 105.4 337.4 96.9 221.7 75.7 118.7 50.8 65.5 31.7z"/><path id="oll" d="M36.5 84.3 36.5 309.4 252.8 382.7 222.7 328.8 82.9 279.7 82.9 107.8z"/><path id="olr" d="M883.8 84.3 837.8 107.8 837.8 279.4 697.9 328.8 667.6 382.7 884.2 309.0z"/><path id="ovl" d="M147.4 130.0 302.9 410.7 376.9 279.4 350.3 234.0 302.2 316.6 207.4 144.3z"/><path id="ovr" d="M773.0 129.6 713.9 144.6 618.4 316.6 570.3 234.0 544.1 278.7 617.8 410.7z"/><path id="ob" d="M399.8 325.1 374.9 367.4 460.5 512.7 545.4 367.0 520.9 325.1 463.2 426.0 459.5 429.1z"/><symbol id="owl" viewBox="0 0 921 513"><use href="#ow"/><use href="#oll"/><use href="#olr"/><use href="#ovl"/><use href="#ovr"/><use href="#ob"/></symbol><linearGradient id="lgrad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="513"><stop offset="0" stop-color="#F6E6D3"/><stop offset=".6" stop-color="#F6E6D3"/><stop offset="1" stop-color="#c8ff2e"/></linearGradient><radialGradient id="g"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#c8ff2e"/></radialGradient><radialGradient id="gl"><stop offset="0" stop-color="#c8ff2e" stop-opacity=".85"/><stop offset="1" stop-color="#c8ff2e" stop-opacity="0"/></radialGradient></defs></svg>
@@ -723,7 +741,7 @@ header nav.open a:active,header .links.open a:active{background:rgba(200,255,46,
         <p class="menu-case-lead">متجر ملابس بهوية سوداء وبرتقالية: ركّب طقمك قطعة قطعة، اعرف مقاسك، وشارك طقمك مع صحابك قبل ما تطلب واتساب.</p>
         <div class="menu-case-stats"><span><b>42</b><small>قطعة</small></span><span><b>8</b><small>أقسام</small></span><span><b>طقمك</b><small>ركّبه بنفسك</small></span></div>
         <div class="menu-case-cta">
-          <a class="btn menu-case-try" href="https://am8shop.myeasyorders.com/" target="_blank" rel="noopener">شوف المتجر لايف ↗</a>
+          <a class="btn menu-case-try" href="https://owlvvl.github.io/am8-demo/" target="_blank" rel="noopener">جرّب الديمو ↗</a>
           <a class="btn btn-acc" href="https://wa.me/201027745990?text=%D8%B9%D9%8A%D9%86%D8%A9%20%E2%80%94%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%85%D8%AA%D8%AC%D8%B1%20%D8%B2%D9%8A%20AM8" target="_blank" rel="noopener">عايز متجر زي ده؟ ابعت «عينة»</a>
         </div>
       </div>
@@ -787,24 +805,31 @@ header nav.open a:active,header .links.open a:active{background:rgba(200,255,46,
       <a class="btn btn-acc" href="https://wa.me/201027745990?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D9%88%D9%81%20%D9%85%D8%B9%D8%A7%D9%8A%D9%86%D8%A9%20%D9%85%D8%AA%D8%AC%D8%B1%D9%8A%20%D9%82%D8%A8%D9%84%20%D9%85%D8%A7%20%D8%A3%D8%AF%D9%81%D8%B9" target="_blank" rel="noopener">اطلب معاينة متجرك واتساب</a>
     </div>
     <style>
-    .svc-bubbles{margin-top:20px}
-    .svc-bubbles .sb-label{color:var(--muted);font-size:.85rem;font-weight:800;margin-bottom:10px}
-    .svc-bubbles .sb-row{display:flex;flex-wrap:wrap;gap:8px}
-    .svc-bubbles a{display:inline-flex;align-items:center;gap:7px;border:1px solid rgba(200,255,46,.28);
-      background:linear-gradient(135deg,rgba(200,255,46,.10),rgba(200,255,46,.02));
-      backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
-      border-radius:999px;padding:7px 14px;font-size:.85rem;font-weight:700;color:var(--ink);
-      animation:sbFloat 5s ease-in-out infinite;transition:border-color .25s,background .25s}
+    .svc-bubbles{margin-top:22px}
+    .svc-bubbles .sb-head{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+    .svc-bubbles .sb-label{color:var(--ink);font-size:.95rem;font-weight:900;white-space:nowrap}
+    .svc-bubbles .sb-head::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,rgba(200,255,46,.45),transparent)}
+    .svc-bubbles .sb-group{margin-bottom:16px}
+    .svc-bubbles .sb-glabel{color:var(--acc);font-size:.78rem;font-weight:900;margin-bottom:8px}
+    .svc-bubbles .sb-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+    .svc-bubbles a{display:flex;align-items:center;justify-content:center;gap:7px;text-align:center;
+      min-height:46px;padding:8px 10px;border:1px solid rgba(200,255,46,.25);border-radius:14px;
+      background:linear-gradient(135deg,rgba(200,255,46,.09),rgba(200,255,46,.02));
+      font-size:.84rem;font-weight:700;line-height:1.45;color:var(--ink);
+      transition:border-color .25s,background .25s,transform .25s}
     .svc-bubbles a::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--acc);flex:none;box-shadow:0 0 10px rgba(200,255,46,.8)}
-    .svc-bubbles a:nth-child(2n){animation-delay:-1.2s;border-color:rgba(255,255,255,.16);background:rgba(255,255,255,.04)}
-    .svc-bubbles a:nth-child(3n){animation-delay:-2.6s}
-    .svc-bubbles a:nth-child(4n){animation-delay:-3.8s}
-    .svc-bubbles a:hover{border-color:var(--acc);background:rgba(200,255,46,.16)}
-    @keyframes sbFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
-    @media(prefers-reduced-motion:reduce){.svc-bubbles a{animation:none}}
-    @media(max-width:640px){.svc-bubbles a{padding:6px 12px;font-size:.8rem}}
+    .svc-bubbles a:hover{border-color:var(--acc);background:rgba(200,255,46,.16);transform:translateY(-2px)}
+    .svc-bubbles .sb-tools a{border-color:rgba(255,255,255,.16);background:rgba(255,255,255,.04)}
+    .svc-bubbles .sb-tools a::before{background:rgba(255,255,255,.55);box-shadow:none}
+    .svc-bubbles .sb-tools a:hover{border-color:var(--acc);background:rgba(200,255,46,.12)}
+    @media(max-width:900px){.svc-bubbles .sb-grid{grid-template-columns:repeat(4,1fr)}}
+    @media(max-width:640px){
+      .svc-bubbles .sb-grid{grid-template-columns:repeat(3,1fr);gap:7px}
+      .svc-bubbles a{min-height:52px;padding:7px 6px;font-size:.78rem;border-radius:12px;flex-direction:column;gap:5px}
+    }
+    @media(prefers-reduced-motion:reduce){.svc-bubbles a{transition:none}.svc-bubbles a:hover{transform:none}}
     </style>
-    <div class="svc-bubbles rv"><div class="sb-label">صفحات الخدمات والمقالات</div><div class="sb-row"><a href="/services/">كل الخدمات</a><a href="/shopify-store/">متاجر Shopify</a><a href="/ai-reels-ads/">ريلز وإعلانات AI</a><a href="/before-after/">تصوير قبل / بعد</a><a href="/product-photography/">تصوير منتجات</a><a href="/social-media-management/">إدارة سوشيال ميديا</a><a href="/paid-ads/">إعلانات ممولة</a><a href="/brand-identity/">هوية بصرية</a><a href="/digital-menu/">منيو مطاعم رقمي</a><a href="/store-website-design/">تصميم متاجر ومواقع</a><a href="/blog/">مقالات وأدلة</a><a href="/library/">مكتبة الشغل</a><a href="/tools/">أدوات مجانية</a><a href="/try/">جرّب بنفسك</a><a href="/fonts/">خطوط عربية</a><a href="/ai-tools-guide/">دليل أدوات AI</a><a href="/me/">مين ورا OWLVVL</a></div></div>
+    <div class="svc-bubbles rv"><div class="sb-head"><div class="sb-label">صفحات الخدمات والمقالات</div></div><div class="sb-group"><div class="sb-glabel">الخدمات</div><div class="sb-grid "><a href="/services/">كل الخدمات</a><a href="/shopify-store/">متاجر Shopify</a><a href="/ai-reels-ads/">ريلز وإعلانات AI</a><a href="/before-after/">تصوير قبل / بعد</a><a href="/product-photography/">تصوير منتجات</a><a href="/social-media-management/">سوشيال ميديا</a><a href="/paid-ads/">إعلانات ممولة</a><a href="/brand-identity/">هوية بصرية</a><a href="/digital-menu/">منيو رقمي</a><a href="/store-website-design/">تصميم مواقع</a></div></div><div class="sb-group"><div class="sb-glabel">أدوات ومحتوى</div><div class="sb-grid sb-tools"><a href="/blog/">مقالات وأدلة</a><a href="/library/">مكتبة الشغل</a><a href="/tools/">أدوات مجانية</a><a href="/try/">جرّب بنفسك</a><a href="/fonts/">خطوط عربية</a><a href="/ai-tools-guide/">دليل أدوات AI</a><a href="/me/">مين ورا OWLVVL</a></div></div></div>
 
     
   </div>
@@ -923,13 +948,15 @@ header nav.open a:active,header .links.open a:active{background:rgba(200,255,46,
 #faq .faq p{font-size:.9rem;line-height:1.75;margin-top:8px}
 @media(max-width:900px){#faq{padding:34px 0 42px}#faq .faq{grid-template-columns:1fr;gap:10px}#faq .faq details{padding:12px 16px}}
 </style>
-<footer>
-  <div class="wrap fgrid">
-    <div class="logo"><svg class="lm" viewBox="0 0 921 513" aria-hidden="true"><use href="#owl"/></svg><span>OWL<i>V</i>VL</span></div>
-    <div class="muted">© 2026 OWLVVL — استوديو إبداعي وتسويق رقمي لبراندات مصر والخليج.</div>
-    <div class="flinks"><a href="/">الرئيسية</a><a href="/#cases">من أعمالنا</a><a href="/library/">مكتبة الشغل</a><a href="/blog/">مقالات</a><a href="/me/">مين ورا OWLVVL</a><a href="/en/" hreflang="en" lang="en">English</a><a href="https://wa.me/201027745990?text=%D8%B9%D9%8A%D9%86%D8%A9" target="_blank" rel="noopener">واتساب</a></div><div class="flinks" style="margin-top:6px"><a href="/services/">الخدمات</a><a href="/shopify-store/">متاجر Shopify</a><a href="/ai-reels-ads/">ريلز إعلانية</a><a href="/digital-menu/">منيو رقمي</a><a href="/store-website-design/">تصميم مواقع</a><a href="/product-photography/">تصوير منتجات</a><a href="/social-media-management/">سوشيال ميديا</a><a href="/paid-ads/">إعلانات ممولة</a><a href="/brand-identity/">هوية بصرية</a></div>
-  </div>
-</footer>
+<footer><div class="wrap">
+<div class="fcols">
+<div class="fbrand"><div class="logo"><svg class="lm" viewBox="0 0 921 513" aria-hidden="true"><use href="#owl"/></svg><span>OWL<i>V</i>VL</span></div><p>استوديو إبداعي وتسويق رقمي لبراندات مصر والخليج — شوف شغلك بمعاينة حقيقية قبل ما تدفع.</p></div>
+<nav class="fcol" aria-label="الموقع"><h4>الموقع</h4><a href="/">الرئيسية</a><a href="/#cases">من أعمالنا</a><a href="/library/">مكتبة الشغل</a><a href="/blog/">مقالات</a><a href="/me/">مين ورا OWLVVL</a></nav>
+<nav class="fcol" aria-label="الخدمات"><h4>الخدمات</h4><a href="/services/">الخدمات</a><a href="/shopify-store/">متاجر Shopify</a><a href="/ai-reels-ads/">ريلز إعلانية</a><a href="/digital-menu/">منيو رقمي</a><a href="/store-website-design/">تصميم مواقع</a><a href="/product-photography/">تصوير منتجات</a><a href="/social-media-management/">سوشيال ميديا</a><a href="/paid-ads/">إعلانات ممولة</a><a href="/brand-identity/">هوية بصرية</a></nav>
+<nav class="fcol fcol-contact" aria-label="تواصل"><h4>تواصل</h4><a href="https://wa.me/201027745990?text=%D8%B9%D9%8A%D9%86%D8%A9" target="_blank" rel="noopener">واتساب</a><a href="/en/" hreflang="en" lang="en">English</a></nav>
+</div>
+<div class="fbot">© 2026 OWLVVL — استوديو إبداعي وتسويق رقمي لبراندات مصر والخليج.</div>
+</div></footer>
 <a class="fab btn btn-acc" id="fab" href="https://wa.me/201027745990?text=%D8%B9%D9%8A%D9%86%D8%A9" target="_blank" rel="noopener">اطلب عينتك المجانية واتساب</a>
 
 <script>
